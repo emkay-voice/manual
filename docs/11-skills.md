@@ -1,0 +1,110 @@
+# 11. The skills
+
+Every skill emkay-voice makes, with its icon. Each is an ordinary OpenVoiceOS
+skill in its own repo, on PyPI, made for Emkay and working on any OVOS unless
+it says otherwise. The repo's README tells what to say to it and how to set it up.
+
+★ = comes with Emkay. The others are in the [Emkay store](https://store.emkay.ai) (when they are released) or can be installed from GitHub.
+
+Emkay also comes with OpenVoiceOS' own everyday skills – time and date, weather, alarms and timers (ovos-skill-alerts), Wikipedia, jokes, volume and more.
+
+<img src="../images/pictures/icons-overview.png" alt="All of emkay-voice's drawn icons" width="760">
+
+## Emkay itself
+
+The skills that are about Emkay and the device – the Emkay-family icons with the face.
+
+| | Skill | What it does |
+|---|---|---|
+| <img src="../images/icons/ovos-skill-about-emkay.png" width="44"> | **[About Emkay](https://github.com/emkay-voice/ovos-skill-about-emkay)** ★ | Who Emkay is and where it comes from – Mycroft, OpenVoiceOS, privacy, how a browser can be an assistant – told calmly, with pictures. Replaces ovos-skill-personal. |
+| <img src="../images/icons/ovos-skill-guardian.png" width="44"> | **[Guardian](https://github.com/emkay-voice/ovos-skill-guardian)** ★ | Privacy by voice: what was sent out today, who hears me, what just happened, go offline/online ([chapter 10](10-privacy.md)). |
+| <img src="../images/icons/ovos-skill-store.png" width="44"> | **[Skill store](https://github.com/emkay-voice/ovos-skill-store)** ★ | Find and install skills by voice, from one or more stores – each shown as a card with icon and examples. Asks before installing. |
+| <img src="../images/icons/ovos-skill-kiosk.png" width="44"> | **[Kiosk](https://github.com/emkay-voice/ovos-skill-kiosk)** ★ | Full screen, keep the screen on, install as an app – for an assistant that lives on a screen. |
+| <img src="../images/icons/ovos-skill-my-devices.png" width="44"> | **[My devices](https://github.com/emkay-voice/ovos-skill-my-devices)** ★ | Talks about your other Emkays: sync now, when did you last sync, which devices are you together with ([chapter 6](06-together.md)). |
+| <img src="../images/icons/ovos-skill-autovolume.png" width="44"> | **[Auto volume](https://github.com/emkay-voice/ovos-skill-autovolume)** ★ | The voice of the auto-volume plugin: turn it on and off, ask how it stands, make it forget what it learned. |
+
+## Teachers and music
+
+Emkay talks you through something, shows it on the screen and plays music along. The *teacher* icons: dark navy with colour. The exercise coach is the reference skill for how an emkay-voice skill should be made.
+
+| | Skill | What it does |
+|---|---|---|
+| <img src="../images/icons/ovos-skill-exercise-coach.png" width="44"> | **[Exercise coach](https://github.com/emkay-voice/ovos-skill-exercise-coach)** ★ | Guided exercises at home with moving pictures: chair exercises, an exercise band, light dumbbells, balance, stretching, an office break, morning exercises, calm breathing. The jam band plays along in time – radio-gymnastics piano, funk, jazz, waltz … – with a countdown on screen. Counts workouts across your Emkays. |
+| <img src="../images/icons/ovos-skill-dance-teacher.png" width="44"> | **[Dance teacher](https://github.com/emkay-voice/ovos-skill-dance-teacher)** | Learn to dance at home: footprints that light up on the beat, a dancing figure, the count, couples dances and square dances with Emkay as the caller. |
+| <img src="../images/icons/ovos-skill-music-teacher.png" width="44"> | **[Music teacher](https://github.com/emkay-voice/ovos-skill-music-teacher)** | Piano, guitar and bass: shows what to play and with which fingers, plays it, listens to you play it and tells you what was right. Scales, chords, songs and jams in many styles. |
+| <img src="../images/icons/ovos-skill-jamband.png" width="44"> | **[Jam band](https://github.com/emkay-voice/ovos-skill-jamband)** ★ | A band you lead with your voice: ask for drums, then a bass, then the whole band. Save and replay jams. Also plays background music for other skills over the bus. |
+| <img src="../images/icons/ovos-skill-karaoke.png" width="44"> | **[Karaoke](https://github.com/emkay-voice/ovos-skill-karaoke)** ★ | Emkay sings with its own voice, autotuned onto the melody, with a band – or you sing, with words, chords and melody on screen. Its own Emkay songs in every language. |
+
+## Reading aloud
+
+*"Read me a story"*. Most of these are **providers** for the [common reading pipeline](https://github.com/andlo/ovos-common-reading-pipeline-plugin): they find texts, the pipeline handles *read*, *pause* and *continue*. Providers fetch from their sources – emkay-voice doesn't bundle books – and each README says where its stories come from.
+
+| | Skill | What it does |
+|---|---|---|
+| <img src="../images/icons/ovos-skill-andersen-tales.png" width="44"> | **[Andersen Tales](https://github.com/emkay-voice/ovos-skill-andersen-tales)** ★ | Hans Christian Andersen's fairy tales (Wikisource where the original site can't be read). |
+| <img src="../images/icons/ovos-skill-grimm-tales.png" width="44"> | **[Grimm Tales](https://github.com/emkay-voice/ovos-skill-grimm-tales)** ★ | The Brothers Grimm's fairy tales. |
+| <img src="../images/icons/ovos-skill-1001-nights.png" width="44"> | **[1001 Nights](https://github.com/emkay-voice/ovos-skill-1001-nights)** ★ | Ali Baba, Aladdin, Sindbad and the rest of Scheherazade's tales. |
+| <img src="../images/icons/ovos-skill-andrew-lang-tales.png" width="44"> | **[Andrew Lang Tales](https://github.com/emkay-voice/ovos-skill-andrew-lang-tales)** | Andrew Lang's twelve "Coloured" Fairy Books. |
+| <img src="../images/icons/ovos-skill-bechstein-tales.png" width="44"> | **[Bechstein Tales](https://github.com/emkay-voice/ovos-skill-bechstein-tales)** | Ludwig Bechstein's German fairy tales. |
+| <img src="../images/icons/ovos-skill-cosquin-tales.png" width="44"> | **[Cosquin Tales](https://github.com/emkay-voice/ovos-skill-cosquin-tales)** | Emmanuel Cosquin's folk tales from Lorraine. |
+| <img src="../images/icons/ovos-skill-documents.png" width="44"> | **[Documents](https://github.com/emkay-voice/ovos-skill-documents)** ★ | Your own documents – text, Markdown, PDF, Word, OpenDocument, EPUB, HTML – from folders on the device and from links. |
+| <img src="../images/icons/ovos-skill-opds-books.png" width="44"> | **[OPDS Books](https://github.com/emkay-voice/ovos-skill-opds-books)** | Books from e-book catalogues (OPDS), such as Standard Ebooks. |
+| <img src="../images/icons/ovos-skill-365tomorrows-stories.png" width="44"> | **[365tomorrows Stories](https://github.com/emkay-voice/ovos-skill-365tomorrows-stories)** | Flash science fiction from 365tomorrows.com. |
+| <img src="../images/icons/ovos-skill-voices-of-tomorrow.png" width="44"> | **[Voices of Tomorrow](https://github.com/emkay-voice/ovos-skill-voices-of-tomorrow)** | Recorded readings of 365tomorrows stories (a media skill). |
+| <img src="../images/icons/ovos-skill-arxiv-papers.png" width="44"> | **[arXiv Papers](https://github.com/emkay-voice/ovos-skill-arxiv-papers)** | arXiv abstracts read aloud. |
+| <img src="../images/icons/ovos-skill-horoscope-readings.png" width="44"> | **[Horoscope Readings](https://github.com/emkay-voice/ovos-skill-horoscope-readings)** | Daily horoscopes. |
+
+## Knowing and learning
+
+Facts and practice that work without servers wherever possible. The *tile* icons – no face, because they are for any OpenVoiceOS.
+
+| | Skill | What it does |
+|---|---|---|
+| <img src="../images/icons/ovos-skill-wikidata.png" width="44"> | **[Wikidata](https://github.com/emkay-voice/ovos-skill-wikidata)** ★ | Short, current facts: who leads a country, capitals, population, ages, where places are (OpenStreetMap). One sentence per answer, through common query. |
+| <img src="../images/icons/ovos-skill-wiki-offline.png" width="44"> | **[Wiki Offline](https://github.com/emkay-voice/ovos-skill-wiki-offline)** ★ | A general-knowledge fallback with no network at all – *"who was Charlie Chaplin?"*. |
+| <img src="../images/icons/ovos-skill-calculator.png" width="44"> | **[Calculator](https://github.com/emkay-voice/ovos-skill-calculator)** ★ | *"What is 20 percent of 150?"* – offline, in every Emkay language. |
+| <img src="../images/icons/ovos-skill-convert.png" width="44"> | **[Unit Converter](https://github.com/emkay-voice/ovos-skill-convert)** ★ | Units, offline, with numbers as you say them. |
+| <img src="../images/icons/ovos-skill-geography.png" width="44"> | **[Geography](https://github.com/emkay-voice/ovos-skill-geography)** ★ | Capitals, regions, borders, area, currency and languages of the 194 UN member states – offline. |
+| <img src="../images/icons/ovos-skill-geography-practice.png" width="44"> | **[Geography Practice](https://github.com/emkay-voice/ovos-skill-geography-practice)** | Quizzes and teach-then-practice on capitals, regions and borders. |
+| <img src="../images/icons/ovos-skill-geometry.png" width="44"> | **[Geometry](https://github.com/emkay-voice/ovos-skill-geometry)** ★ | Terms, shapes and formulas, recited and calculated. |
+| <img src="../images/icons/ovos-skill-geometry-practice.png" width="44"> | **[Geometry Practice](https://github.com/emkay-voice/ovos-skill-geometry-practice)** | Quizzes on terms, area, perimeter and Pythagoras. |
+| <img src="../images/icons/ovos-skill-math-practice.png" width="44"> | **[Math Practice](https://github.com/emkay-voice/ovos-skill-math-practice)** | Counting, times tables and arithmetic quizzes for kids and anyone else. |
+| <img src="../images/icons/ovos-skill-nato-alphabet.png" width="44"> | **[NATO Alphabet](https://github.com/emkay-voice/ovos-skill-nato-alphabet)** | Spells a word with Alfa, Bravo, Charlie … |
+| <img src="../images/icons/ovos-skill-morse-code.png" width="44"> | **[Morse Code](https://github.com/emkay-voice/ovos-skill-morse-code)** | Plays text as Morse beeps. |
+| <img src="../images/icons/ovos-skill-science-practice.png" width="44"> | **[Science Practice](https://github.com/emkay-voice/ovos-skill-science-practice)** | *A design document, not a working skill yet.* |
+| <img src="../images/icons/ovos-skill-trivia-quiz.png" width="44"> | **[Trivia Quiz](https://github.com/emkay-voice/ovos-skill-trivia-quiz)** | *A design document, not a working skill yet.* |
+
+## Home and everyday
+
+| | Skill | What it does |
+|---|---|---|
+| <img src="../images/icons/ovos-skill-home.png" width="44"> | **[Home](https://github.com/emkay-voice/ovos-skill-home)** ★ | Lights, heat, blinds and what is happening, from every brand in one home ([chapter 9](09-the-home.md)). |
+| <img src="../images/icons/ovos-skill-calendar.png" width="44"> | **[Calendar](https://github.com/emkay-voice/ovos-skill-calendar)** | *"What are we doing today?"* – one answer from your own and the family's calendars. Reminders are set in ovos-skill-alerts, so alerts rings them. |
+| <img src="../images/icons/ovos-skill-lists.png" width="44"> | **[Lists](https://github.com/emkay-voice/ovos-skill-lists)** | The shopping list and other lists – shared in the house, ticked off on the screen. |
+| <img src="../images/icons/ovos-skill-schedule.png" width="44"> | **[Schedules](https://github.com/emkay-voice/ovos-skill-schedule)** | The school week, work shifts, training – anything that repeats in whole weeks. *"What does Emil have tomorrow?"* |
+| <img src="../images/icons/ovos-skill-intercom.png" width="44"> | **[Intercom](https://github.com/emkay-voice/ovos-skill-intercom)** | *"Send a message to the bedroom"* – a spoken message to another OVOS on the LAN, with an optional reply. |
+
+### How the calendar skills fit together
+
+The calendar, lists and schedules are one contract on the bus (`ovos.calendar.*`, `ovos.lists.*`)
+with a manager, [ovos-PHAL-plugin-calendar](https://github.com/emkay-voice/ovos-PHAL-plugin-calendar),
+and sources as plugins: your own (`my`, on the device – or on all your Emkays with
+[ovos-calendar-plugin-sync](https://github.com/emkay-voice/ovos-calendar-plugin-sync)), what
+ovos-skill-alerts holds, calendar addresses (ICS: the school, the bin collection – 
+[ovos-calendar-plugin-ics](https://github.com/emkay-voice/ovos-calendar-plugin-ics)), and later Home Assistant,
+CalDAV, Google and Microsoft. The family's calendars are the house's, lent to the Emkays with peers.
+A child's Emkay can see the family calendar and add to the shopping list without moving appointments, if the house says so.
+
+## Skills that teach skill-making
+
+The **example skills** are small, working skills that Emkay Dev and Emkay Blocks start from – meant to be copied and changed.
+Their icons are Emkay Dev's blue with a dashed frame. Each lives in its own repo, `emkay-voice/ovos-skill-<name>-example`,
+kept in step with Blocks by its CI ([chapter 13](13-making-skills.md)).
+
+<a href="https://github.com/emkay-voice/ovos-skill-hello-example" title="hello"><img src="../images/icons/ovos-skill-hello-example.png" width="44" alt="hello"></a> <a href="https://github.com/emkay-voice/ovos-skill-answers-example" title="answers"><img src="../images/icons/ovos-skill-answers-example.png" width="44" alt="answers"></a> <a href="https://github.com/emkay-voice/ovos-skill-own-answers-example" title="own-answers"><img src="../images/icons/ovos-skill-own-answers-example.png" width="44" alt="own-answers"></a> <a href="https://github.com/emkay-voice/ovos-skill-quiz-example" title="quiz"><img src="../images/icons/ovos-skill-quiz-example.png" width="44" alt="quiz"></a> <a href="https://github.com/emkay-voice/ovos-skill-number-quiz-example" title="number-quiz"><img src="../images/icons/ovos-skill-number-quiz-example.png" width="44" alt="number-quiz"></a> <a href="https://github.com/emkay-voice/ovos-skill-guess-the-number-example" title="guess-the-number"><img src="../images/icons/ovos-skill-guess-the-number-example.png" width="44" alt="guess-the-number"></a> <a href="https://github.com/emkay-voice/ovos-skill-hints-example" title="hints"><img src="../images/icons/ovos-skill-hints-example.png" width="44" alt="hints"></a> <a href="https://github.com/emkay-voice/ovos-skill-did-you-mean-example" title="did-you-mean"><img src="../images/icons/ovos-skill-did-you-mean-example.png" width="44" alt="did-you-mean"></a> <a href="https://github.com/emkay-voice/ovos-skill-pictures-example" title="pictures"><img src="../images/icons/ovos-skill-pictures-example.png" width="44" alt="pictures"></a> <a href="https://github.com/emkay-voice/ovos-skill-faces-example" title="faces"><img src="../images/icons/ovos-skill-faces-example.png" width="44" alt="faces"></a> <a href="https://github.com/emkay-voice/ovos-skill-radio-example" title="radio"><img src="../images/icons/ovos-skill-radio-example.png" width="44" alt="radio"></a> <a href="https://github.com/emkay-voice/ovos-skill-own-radio-example" title="own-radio"><img src="../images/icons/ovos-skill-own-radio-example.png" width="44" alt="own-radio"></a> <a href="https://github.com/emkay-voice/ovos-skill-music-example" title="music"><img src="../images/icons/ovos-skill-music-example.png" width="44" alt="music"></a> <a href="https://github.com/emkay-voice/ovos-skill-bedtime-stories-example" title="bedtime-stories"><img src="../images/icons/ovos-skill-bedtime-stories-example.png" width="44" alt="bedtime-stories"></a> <a href="https://github.com/emkay-voice/ovos-skill-common-reading-example" title="common-reading"><img src="../images/icons/ovos-skill-common-reading-example.png" width="44" alt="common-reading"></a> <a href="https://github.com/emkay-voice/ovos-skill-good-morning-example" title="good-morning"><img src="../images/icons/ovos-skill-good-morning-example.png" width="44" alt="good-morning"></a> <a href="https://github.com/emkay-voice/ovos-skill-nice-to-meet-you-example" title="nice-to-meet-you"><img src="../images/icons/ovos-skill-nice-to-meet-you-example.png" width="44" alt="nice-to-meet-you"></a> <a href="https://github.com/emkay-voice/ovos-skill-christmas-countdown-example" title="christmas-countdown"><img src="../images/icons/ovos-skill-christmas-countdown-example.png" width="44" alt="christmas-countdown"></a> <a href="https://github.com/emkay-voice/ovos-skill-egg-timer-example" title="egg-timer"><img src="../images/icons/ovos-skill-egg-timer-example.png" width="44" alt="egg-timer"></a> <a href="https://github.com/emkay-voice/ovos-skill-counter-example" title="counter"><img src="../images/icons/ovos-skill-counter-example.png" width="44" alt="counter"></a> <a href="https://github.com/emkay-voice/ovos-skill-dice-example" title="dice"><img src="../images/icons/ovos-skill-dice-example.png" width="44" alt="dice"></a> <a href="https://github.com/emkay-voice/ovos-skill-water-break-example" title="water-break"><img src="../images/icons/ovos-skill-water-break-example.png" width="44" alt="water-break"></a> <a href="https://github.com/emkay-voice/ovos-skill-air-quality-example" title="air-quality"><img src="../images/icons/ovos-skill-air-quality-example.png" width="44" alt="air-quality"></a> <a href="https://github.com/emkay-voice/ovos-skill-house-example" title="house"><img src="../images/icons/ovos-skill-house-example.png" width="44" alt="house"></a>
+
+## Retired
+
+| | Skill | What it does |
+|---|---|---|
+| <img src="../images/icons/ovos-skill-house-persona.png" width="44"> | **[The house's assistant (skill)](https://github.com/emkay-voice/ovos-skill-house-persona)** | The first way to ask the house's model, as a fallback skill. Replaced by [ovos-peer-persona-plugin](https://github.com/emkay-voice/ovos-peer-persona-plugin) ([chapter 8](08-sharing-and-lending.md#the-houses-assistant)). |

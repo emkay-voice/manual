@@ -1,0 +1,51 @@
+# 14. Words
+
+A small dictionary of the words this manual uses.
+
+| Word | Means |
+|---|---|
+| **Emkay** | OpenVoiceOS in a browser, with the Mark II face. Also: one device running it – "the kitchen Emkay". |
+| **Emkay Home**, **the house** | the house's own OpenVoiceOS, on an always-on machine ([chapter 7](07-emkay-home.md)) |
+| **My Emkay** | one person's Emkays as one assistant, synced ([chapter 6](06-together.md)) |
+| **Emkay Dev** | making skills: **Emkay Blocks** (blocks) and **Emkay Code** (VS Code) ([chapter 13](13-making-skills.md)) |
+| **emkay-voice** | the GitHub organisation, and the author of every Emkay skill and plugin |
+| **OpenVoiceOS**, **OVOS** | the open voice assistant Emkay is built on – Mycroft's successor |
+| **Mycroft** | the open voice assistant OVOS grew out of; the Mark 1 and Mark II were its devices |
+| **the bus**, **message bus** | where all parts of OVOS talk, in small messages ([chapter 2](02-openvoiceos.md)) |
+| **a message** | a type (`ovos.home.set`) and some data; a question is answered on `<type>.response` |
+| **a contract** | a set of messages and what they mean – anything that answers them can take part |
+| **skill** | a package that does one thing for you: tells the time, reads a story |
+| **intent** | a kind of sentence a skill understands |
+| **pipeline** | the order OVOS asks in: who should answer this? |
+| **common query** | questions anyone could answer; the best answer wins |
+| **fallback** | what answers when nobody understood |
+| **OCP** | OVOS Common Play – playing music, radio, podcasts |
+| **media provider** | a plugin that finds things to play |
+| **reading provider** | a skill that finds texts to read aloud, for the common reading pipeline |
+| **plugin** | changes how OVOS itself works |
+| **PHAL plugin** | does the part that depends on the device – volume, sensors, the home |
+| **STT** / **TTS** | speech to text (hearing) / text to speech (speaking) |
+| **wake word** | *"Hey Emkay"* |
+| **audio transformer** | a plugin that listens to the sound before it becomes text |
+| **persona** | an answer engine, often a language model, that OVOS can ask |
+| **HiveMind** | lets a device use an OVOS elsewhere as its brain |
+| **satellite** | a device whose thinking is done by the house |
+| **peers** | sharing and lending between devices that each think for themselves ([chapter 8](08-sharing-and-lending.md)) |
+| **lend / borrow** | one device lets another use a namespace of messages – the home, music, the calendar |
+| **offer** | what a device lends: a namespace, its messages, and who may do what |
+| **read / control / admin** | *may ask* / *may control* / *the house itself only* |
+| **the home** | the lights, heat and so on, from every brand, in one ([chapter 9](09-the-home.md)) |
+| **brand** | a plugin for one kind of smart-home hardware: IKEA, Hue, Shelly, Home Assistant |
+| **Guardian** | the privacy skill ([chapter 10](10-privacy.md)) |
+| **local only** | offline: nothing you say leaves the device |
+| **the network log** | every request a device makes – never what was said |
+| **control panel** | OVOS' settings page ([chapter 5](05-control-panel.md)) |
+| **`controlpanel.json`** | a page for the control panel, described as data |
+| **`settingsmeta.json`** | a skill's settings, shown as a form |
+| **`mycroft.conf`** | OVOS' configuration file |
+| **Pyodide** | Python in the browser – what Emkay runs on |
+| **JSPI** | a newer browser feature that lets Python wait without blocking the page |
+| **the store** | store.emkay.ai – skills that work in Emkay |
+| **Klondike** | ovos-klondike-mercantile – finds OVOS skills on GitHub; feeds the store |
+| **the house page** | Emkay Home's own front page |
+| **QR code** | how devices join anything: My Emkay, the house, Emkay Home – never a link in a mail |
