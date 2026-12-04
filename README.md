@@ -40,6 +40,7 @@ Read it on **[emkay.ai/manual](https://emkay.ai/manual/)** or right here on GitH
 - 12. [The plugins](docs/12-plugins.md) – every plugin, with its icon
 - 13. [Making skills](docs/13-making-skills.md) – Emkay Dev, Blocks, Code, the store and the house rules
 - 14. [Words](docs/14-words.md) – a small dictionary
+- 15. [Thanks](docs/15-thanks.md) – to Mycroft, OpenVoiceOS and everything Emkay stands on
 
 ## Keeping it true
 
