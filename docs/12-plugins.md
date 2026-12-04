@@ -74,6 +74,51 @@ Plugins for the managers above. Each is small, in its own repo, found by its ent
 | <img src="../images/icons/ovos-phal-plugin-quiet-hours-example.png" width="44"> | **[Quiet hours (example)](https://github.com/emkay-voice/ovos-phal-plugin-quiet-hours-example)** | A working PHAL plugin and a template: turns the voice down at 22:00 and back up at 07:00. |
 | <img src="../images/icons/design-emkay.png" width="44"> | **[ovos-routing-judge](https://github.com/emkay-voice/ovos-routing-judge)** | *Who took an utterance, and was it the skill that should have?* One judge for the tools that replay test sentences against OVOS (Klondike, the store's nightly test). Going to OpenVoiceOS. |
 
+## Also in Emkay – plugins by others
+
+Under Emkay's own plugins runs stock OpenVoiceOS. The parts that shape how
+Emkay understands, hears and plays – made by OpenVoiceOS and others:
+
+**Understanding**
+
+| Plugin | From | What it does |
+|---|---|---|
+| [ovos-padatious](https://pypi.org/project/ovos-padatious/) | OpenVoiceOS | intents learned from example sentences – pre-trained for Emkay in GitHub Actions |
+| [ovos-adapt-parser](https://pypi.org/project/ovos-adapt-parser/) | OpenVoiceOS | intents from keywords |
+| [ovos-m2v-pipeline](https://pypi.org/project/ovos-m2v-pipeline/) | OpenVoiceOS | a small model that sorts sentences to skills, one model per language |
+| [ovos-common-query-pipeline-plugin](https://pypi.org/project/ovos-common-query-pipeline-plugin/) | OpenVoiceOS | asks the question skills, keeps the best answer |
+| [ovos-ocp-pipeline-plugin](https://pypi.org/project/ovos-ocp-pipeline-plugin/) | OpenVoiceOS | *"play …"* – OVOS Common Play |
+| [ovos-common-reading-pipeline-plugin](https://pypi.org/project/ovos-common-reading-pipeline-plugin/) | andlo | *"read …"*, *"tell me a story"* – the reading providers' pipeline |
+| [ovos-good-manners-pipeline-plugin](https://pypi.org/project/ovos-good-manners-pipeline-plugin/) | OpenVoiceOS | good manners about what is said to the assistant |
+| [ovos-utterance-normalizer](https://pypi.org/project/ovos-utterance-normalizer/) | OpenVoiceOS | tidies up what was heard before the pipeline |
+| [ovos-utterance-corrections-plugin](https://pypi.org/project/ovos-utterance-corrections-plugin/) | OpenVoiceOS | fixes words speech recognition often gets wrong |
+| [ovos-utterance-plugin-cancel](https://pypi.org/project/ovos-utterance-plugin-cancel/) | OpenVoiceOS | *"… never mind"* cancels the sentence |
+| [ovos-typed-slots-transformer](https://pypi.org/project/ovos-typed-slots-transformer/) | OpenVoiceOS | numbers, dates and the like in intents |
+
+**Hearing, speaking and the screen**
+
+| Plugin | From | What it does |
+|---|---|---|
+| [ovos-ww-plugin-openwakeword](https://pypi.org/project/ovos-ww-plugin-openwakeword/) | OpenVoiceOS | the wake word plugin OVOS' config names for *"Hey Emkay"* – run in the page with openWakeWord's models |
+| [ovos-ww-plugin-precise-onnx](https://pypi.org/project/ovos-ww-plugin-precise-onnx/) | OpenVoiceOS | *"Hey Mycroft"* – run in the page with precise-onnx-js |
+| [ovos-stt-plugin-server](https://pypi.org/project/ovos-stt-plugin-server/) | OpenVoiceOS | OpenVoiceOS' public speech servers – only if chosen |
+| [ovos-tts-plugin-server](https://pypi.org/project/ovos-tts-plugin-server/) | OpenVoiceOS | OpenVoiceOS' public voice servers – only if chosen |
+| [ovos-gui](https://pypi.org/project/ovos-gui/) | OpenVoiceOS | the screen service, drawn by ovos-gui-visage |
+| [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage) | Oscillate Labs | the face |
+| [ovos-audio](https://pypi.org/project/ovos-audio/) | OpenVoiceOS | speech output, transformers and the media service |
+
+**Media and the rest**
+
+| Plugin | From | What it does |
+|---|---|---|
+| [ovos-media-provider-local](https://pypi.org/project/ovos-media-provider-local/) | OpenVoiceOS | your own music from a folder on the device |
+| [ovos-media-provider-news](https://pypi.org/project/ovos-media-provider-news/) | OpenVoiceOS | the news |
+| [ovos-media-provider-pyradios](https://pypi.org/project/ovos-media-provider-pyradios/) | OpenVoiceOS | internet radio |
+| [ovos-control-panel](https://pypi.org/project/ovos-control-panel/) | OpenVoiceOS | the control panel ([chapter 5](05-control-panel.md)) |
+| [ovos-persona](https://pypi.org/project/ovos-persona/) | OpenVoiceOS | personas – installed only when *Ask the house's assistant* is turned on |
+
+The exact lists are Emkay's [`requirements/`](https://github.com/emkay-voice/emkay/tree/main/requirements).
+
 ## The messages, in one place
 
 The contracts the plugins answer, so other devices can take part. Each links to where it is described.

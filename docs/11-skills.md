@@ -79,9 +79,9 @@ Facts and practice that work without servers wherever possible. The *tile* icons
 | | Skill | What it does |
 |---|---|---|
 | <img src="../images/icons/ovos-skill-home.png" width="44"> | **[Home](https://github.com/emkay-voice/ovos-skill-home)** ★ | Lights, heat, blinds and what is happening, from every brand in one home ([chapter 9](09-the-home.md)). |
-| <img src="../images/icons/ovos-skill-calendar.png" width="44"> | **[Calendar](https://github.com/emkay-voice/ovos-skill-calendar)** | *"What are we doing today?"* – one answer from your own and the family's calendars. Reminders are set in ovos-skill-alerts, so alerts rings them. |
-| <img src="../images/icons/ovos-skill-lists.png" width="44"> | **[Lists](https://github.com/emkay-voice/ovos-skill-lists)** | The shopping list and other lists – shared in the house, ticked off on the screen. |
-| <img src="../images/icons/ovos-skill-schedule.png" width="44"> | **[Schedules](https://github.com/emkay-voice/ovos-skill-schedule)** | The school week, work shifts, training – anything that repeats in whole weeks. *"What does Emil have tomorrow?"* |
+| <img src="../images/icons/ovos-skill-calendar.png" width="44"> | **[Calendar](https://github.com/emkay-voice/ovos-skill-calendar)** ★ | *"What are we doing today?"* – one answer from your own and the family's calendars. Reminders are set in ovos-skill-alerts, so alerts rings them. |
+| <img src="../images/icons/ovos-skill-lists.png" width="44"> | **[Lists](https://github.com/emkay-voice/ovos-skill-lists)** ★ | The shopping list and other lists – shared in the house, ticked off on the screen. |
+| <img src="../images/icons/ovos-skill-schedule.png" width="44"> | **[Schedules](https://github.com/emkay-voice/ovos-skill-schedule)** ★ | The school week, work shifts, training – anything that repeats in whole weeks. *"What does Emil have tomorrow?"* |
 | <img src="../images/icons/ovos-skill-intercom.png" width="44"> | **[Intercom](https://github.com/emkay-voice/ovos-skill-intercom)** | *"Send a message to the bedroom"* – a spoken message to another OVOS on the LAN, with an optional reply. |
 
 ### How the calendar skills fit together
@@ -94,6 +94,32 @@ ovos-skill-alerts holds, calendar addresses (ICS: the school, the bin collection
 [ovos-calendar-plugin-ics](https://github.com/emkay-voice/ovos-calendar-plugin-ics)), and later Home Assistant,
 CalDAV, Google and Microsoft. The family's calendars are the house's, lent to the Emkays with peers.
 A child's Emkay can see the family calendar and add to the shopping list without moving appointments, if the house says so.
+
+## Also in Emkay – skills by others
+
+Emkay doesn't only ship its own skills. These come with it too, made by
+OpenVoiceOS and others – most of them the skills any OVOS installed with
+ovos-installer gets. Thank you to their authors ([chapter 15](15-thanks.md)).
+
+| Skill | From | What it does |
+|---|---|---|
+| [ovos-skill-date-time](https://pypi.org/project/ovos-skill-date-time/) | OpenVoiceOS | the time, the date, the day of the week |
+| [ovos-skill-alerts](https://pypi.org/project/ovos-skill-alerts/) | OpenVoiceOS | alarms, timers, reminders and to-do lists – also what the calendar skills set reminders in |
+| [ovos-skill-weather](https://pypi.org/project/ovos-skill-weather/) | OpenVoiceOS | the weather |
+| [ovos-skill-wikipedia](https://pypi.org/project/ovos-skill-wikipedia/) | OpenVoiceOS | *"tell me about …"* from Wikipedia |
+| [ovos-skill-wikihow](https://pypi.org/project/ovos-skill-wikihow/) | OpenVoiceOS | *"how do I …"* from wikiHow |
+| [ovos-skill-icanhazdadjokes](https://pypi.org/project/ovos-skill-icanhazdadjokes/) | OpenVoiceOS | dad jokes |
+| [ovos-skill-volume](https://pypi.org/project/ovos-skill-volume/) | OpenVoiceOS | louder, quieter, mute |
+| [ovos-skill-count](https://pypi.org/project/ovos-skill-count/) | OpenVoiceOS | counting out loud |
+| [ovos-skill-spelling](https://pypi.org/project/ovos-skill-spelling/) | OpenVoiceOS | spelling a word |
+| [ovos-skill-parrot](https://pypi.org/project/ovos-skill-parrot/) | OpenVoiceOS | *"repeat after me"* |
+| [ovos-skill-randomness](https://pypi.org/project/ovos-skill-randomness/) | OpenVoiceOS | flip a coin, roll a die, pick a number |
+| [ovos-skill-naptime](https://pypi.org/project/ovos-skill-naptime/) | OpenVoiceOS | *"go to sleep"* – stop listening until woken |
+| [ovos-skill-fallback-unknown](https://pypi.org/project/ovos-skill-fallback-unknown/) | OpenVoiceOS | what Emkay says when nobody understood |
+| [ovos-skill-homescreen](https://pypi.org/project/ovos-skill-homescreen/) | OpenVoiceOS | the home screen with the clock |
+| [ovos-skill-ovosblog](https://pypi.org/project/ovos-skill-ovosblog/) | andlo | reads the OpenVoiceOS blog aloud (a reading provider) |
+
+Many more – by many authors – are in the [Emkay store](https://store.emkay.ai), which shows every OVOS skill that works in Emkay or Emkay Home.
 
 ## Skills that teach skill-making
 
