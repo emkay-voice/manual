@@ -26,7 +26,7 @@ and you're up. Nobody should see the word *HiveMind*, a key or a password.
 
 ## Getting it
 
-The ways in are equals – pick what suits the machine you have. Each has a
+The ways in are equals – pick what suits the machine you have. They all lead to the same house. Each has a
 step-by-step page on [emkay.ai/home](https://emkay.ai/home/).
 
 | Way | For | Repo |
@@ -34,6 +34,7 @@ step-by-step page on [emkay.ai/home](https://emkay.ai/home/).
 | **One line** – `curl -fsSL https://emkay.ai/home.sh \| bash` | any Linux: Pi, old PC, VM, Proxmox LXC | [emkay-home](https://github.com/emkay-voice/emkay-home) |
 | **A ready image** for an SD card, USB stick or disk | a Pi or a spare PC – start it and open `emkay-home.local` | [emkay-home-bootable](https://github.com/emkay-voice/emkay-home-bootable) |
 | **Portable** – unzip and double-click | the Windows, macOS or Linux computer you already have | [emkay-home-portable](https://github.com/emkay-voice/emkay-home-portable) |
+| **A Home Assistant app** (add-on) | a Home Assistant OS machine with power to spare – the house in Home Assistant's backups | [emkay-home](https://github.com/emkay-voice/emkay-home) – add it as a repository under Settings → Apps |
 | **Docker compose** by hand | people who like Docker | [emkay-home/compose](https://github.com/emkay-voice/emkay-home/tree/main/compose) |
 
 The one-line installer is quiet (one line per step, the rest in a log), speaks
