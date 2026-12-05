@@ -136,7 +136,7 @@ to the house with 🏠 *To the house*. The house page lists those skills, with
 
 **Connect to my Home Assistant** on the house page: log in on Home Assistant's
 own page, and the house gets a token of its own. With the
-[OpenVoiceOS integration](https://github.com/andlo/ha-ovos-integration) in
+[OpenVoiceOS integration](https://github.com/emkay-voice/ha-ovos-integration) in
 Home Assistant, the house and every paired Emkay show up as devices there – an
 automation can turn off listening in the bedroom at night. More in
 [chapter 9](09-the-home.md#home-assistant).
