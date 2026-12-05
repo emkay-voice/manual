@@ -79,6 +79,13 @@ runs a small lender that asks its providers, and the Emkay has a provider that
 asks the house. Streams come from the house's own https address, one track per
 token, so no share or Jellyfin key reaches the Emkay.
 
+*"Play Kim Larsen in the living room"* plays it on **the house's speaker**
+there instead: the house also lends its speakers (`ovos.media.output`) –
+Chromecasts and DLNA speakers it finds, Snapcast groups, Home Assistant's
+players – each in a room, set on the control panel's page *Speakers*. The
+speaker fetches the music from the house itself, and *"pause"* and *"stop"*
+said to the Emkay go there too.
+
 ### The calendar and lists
 
 The family calendar, the shopping list and the household's schedules are the
@@ -122,7 +129,7 @@ and [docs/LENDING.md](https://github.com/emkay-voice/ovos-PHAL-plugin-peers/blob
 ## In the menus
 
 - **Emkay ⚙ → Connections → The house** – join, and what the house lends:
-  *Home · Music · Calendar · Assistant*.
+  *Home · Music · Speakers · Calendar · Assistant*.
 - **Where should Emkay think?** – the assistant switch.
 - **The house page → Emkays in the house** – per Emkay, what it may do.
 - **Control panel → The house** – the same on any OVOS, with *Try it*.

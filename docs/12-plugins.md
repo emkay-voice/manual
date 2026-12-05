@@ -17,6 +17,8 @@ In Emkay most of them are already there. On another OVOS, `pip install` the pack
 | <img src="../images/icons/ovos-PHAL-plugin-peers.png" width="44"> | **[ovos-PHAL-plugin-peers](https://github.com/emkay-voice/ovos-PHAL-plugin-peers)** | **Sharing and lending** between devices on the LAN ([chapter 8](08-sharing-and-lending.md)). |
 | <img src="../images/icons/ovos-PHAL-plugin-sync.png" width="44"> | **[ovos-PHAL-plugin-sync](https://github.com/emkay-voice/ovos-PHAL-plugin-sync)** | **My Emkay**: your devices as one assistant, synced through a sealed storage ([chapter 6](06-together.md)). |
 | <img src="../images/icons/ovos-PHAL-plugin-home.png" width="44"> | **[ovos-PHAL-plugin-home](https://github.com/emkay-voice/ovos-PHAL-plugin-home)** | **The home** manager: every brand behind one contract, `ovos.home.*` ([chapter 9](09-the-home.md)). |
+| <img src="../images/icons/ovos-PHAL-plugin-media-output.png" width="44"> | **[ovos-PHAL-plugin-media-output](https://github.com/emkay-voice/ovos-PHAL-plugin-media-output)** | **The house's speakers**, room by room, behind one contract, `ovos.media.output.*`: *"play it in the living room"* on a Chromecast, a Snapcast group or a Home Assistant player – the speaker fetches the music itself. Kinds of speakers are plugins. |
+| <img src="../images/icons/ovos-PHAL-plugin-media-lender.png" width="44"> | **[ovos-PHAL-plugin-media-lender](https://github.com/emkay-voice/ovos-PHAL-plugin-media-lender)** | **A search of the house's music**, for other devices to play: it asks the house's media providers and gives each result an address of the house's ([chapter 8](08-sharing-and-lending.md#music)). |
 | <img src="../images/icons/ovos-PHAL-plugin-calendar.png" width="44"> | **[ovos-PHAL-plugin-calendar](https://github.com/emkay-voice/ovos-PHAL-plugin-calendar)** | The household's **calendars, lists and schedules** behind one contract, `ovos.calendar.*` and `ovos.lists.*`, with sources as plugins. |
 | <img src="../images/icons/ovos-PHAL-plugin-netpolicy.png" width="44"> | **[ovos-PHAL-plugin-netpolicy](https://github.com/emkay-voice/ovos-PHAL-plugin-netpolicy)** | Which services may reach the internet, **enforced in the device's firewall**, and *local only* – for Emkay Home and any OVOS on Linux ([chapter 10](10-privacy.md)). |
 | <img src="../images/icons/ovos-phal-plugin-ha-link.png" width="44"> | **[ovos-phal-plugin-ha-link](https://github.com/emkay-voice/ovos-phal-plugin-ha-link)** | Links the device to **Home Assistant**, so it shows up there with the OpenVoiceOS integration ([chapter 9](09-the-home.md#home-assistant)). |
@@ -41,6 +43,7 @@ How Emkay hears and speaks **on the device**, in the browser. The browser ones n
 | <img src="../images/icons/ovos-audio-plugin-browser.png" width="44"> | **[ovos-audio-plugin-browser](https://github.com/emkay-voice/ovos-audio-plugin-browser)** | An **audio backend** that plays music, radio and podcasts in the browser's `<audio>` element, over the bus – instead of mpv or VLC, which a browser can't start. |
 | <img src="../images/icons/ovos-ocp-tts-plugin.png" width="44"> | **[ovos-ocp-tts-plugin](https://github.com/emkay-voice/ovos-ocp-tts-plugin)** | Plays **text read aloud as media**: a `tts//…` address becomes that sentence in the device's own voice – so a fairy tale can be paused and continued like a song. |
 | <img src="../images/icons/ovos-media-provider-ha-music.png" width="44"> | **[ovos-media-provider-ha-music](https://github.com/emkay-voice/ovos-media-provider-ha-music)** | **Music Assistant through Home Assistant**: *"play Kim Larsen in the living room"*, on the room's speaker. |
+| <img src="../images/icons/ovos-media-provider-peer.png" width="44"> | **[ovos-media-provider-peer](https://github.com/emkay-voice/ovos-media-provider-peer)** | **The house's music as the Emkay's own results**, borrowed with peers and played on the Emkay – or, with a room said (*"… i stuen"*), on the house's speaker there. |
 | <img src="../images/icons/ovos-audio-transformer-plugin-autovolume.png" width="44"> | **[ovos-audio-transformer-plugin-autovolume](https://github.com/emkay-voice/ovos-audio-transformer-plugin-autovolume)** | **Auto volume**: listens to the room on the device and speaks up when it is noisy, softly when it is quiet – and learns from the times you set the volume yourself. |
 | <img src="../images/icons/ovos-audio-transformer-plugin-overheard-manners.png" width="44"> | **[ovos-audio-transformer-plugin-overheard-manners](https://github.com/emkay-voice/ovos-audio-transformer-plugin-overheard-manners)** | **Overheard manners**: someone in the room says *"av for helvede!"*, and Emkay gently remarks on it. Listens locally, sharing the listener's speech recognition; nothing is sent. |
 
@@ -53,7 +56,7 @@ Plugins that change who answers.
 | <img src="../images/icons/ovos-assist-pipeline-plugin.png" width="44"> | **[ovos-assist-pipeline-plugin](https://github.com/emkay-voice/ovos-assist-pipeline-plugin)** | A **pipeline step**: what Home Assistant's Assist recognizes goes to Home Assistant; everything else stays with OVOS. |
 | <img src="../images/icons/ovos-peer-persona-plugin.png" width="44"> | **[ovos-peer-persona-plugin](https://github.com/emkay-voice/ovos-peer-persona-plugin)** | **A persona another device lends, as your own**: the house's large model, asked only when nothing on the Emkay knew ([chapter 8](08-sharing-and-lending.md#the-houses-assistant)). |
 
-## Home brands and calendar sources
+## Home brands, speakers and calendar sources
 
 Plugins for the managers above. Each is small, in its own repo, found by its entry point.
 
@@ -64,6 +67,9 @@ Plugins for the managers above. Each is small, in its own repo, found by its ent
 | <img src="../images/icons/ovos-home-plugin-shelly.png" width="44"> | **[Shelly](https://github.com/emkay-voice/ovos-home-plugin-shelly)** | Relays, plugs, dimmers, covers and sensors – each Shelly on the LAN. |
 | <img src="../images/icons/ovos-home-plugin-homeassistant.png" width="44"> | **[Home Assistant (home)](https://github.com/emkay-voice/ovos-home-plugin-homeassistant)** | What Home Assistant exposes to voice assistants, as one more brand. |
 | <img src="../images/icons/ovos-home-plugin-demo.png" width="44"> | **[Demo house](https://github.com/emkay-voice/ovos-home-plugin-demo)** | A whole house that isn't there – for tests, the control panel and Emkay Dev. |
+| <img src="../images/icons/ovos-media-output-plugin-cast.png" width="44"> | **[Chromecast and DLNA](https://github.com/emkay-voice/ovos-media-output-plugin-cast)** | Chromecasts, Google and Nest speakers, TVs, and DLNA renderers like Sonos – found on the network. |
+| <img src="../images/icons/ovos-media-output-plugin-snapcast.png" width="44"> | **[Snapcast](https://github.com/emkay-voice/ovos-media-output-plugin-snapcast)** | A Snapcast server's groups: one room or many, in sync. |
+| <img src="../images/icons/ovos-media-output-plugin-ha.png" width="44"> | **[Home Assistant (speakers)](https://github.com/emkay-voice/ovos-media-output-plugin-ha)** | Every media player in Home Assistant, in its area, through the link to Home Assistant. |
 | <img src="../images/icons/ovos-calendar-plugin-ics.png" width="44"> | **[ICS calendars](https://github.com/emkay-voice/ovos-calendar-plugin-ics)** | Calendar addresses: the school, the sports club, the bin collection, holidays. |
 | <img src="../images/icons/ovos-calendar-plugin-sync.png" width="44"> | **[My calendars everywhere](https://github.com/emkay-voice/ovos-calendar-plugin-sync)** | Your own calendars, schedules and lists on every device of yours, through My Emkay. |
 
@@ -134,6 +140,8 @@ The contracts the plugins answer, so other devices can take part. Each links to 
 | `ovos.karaoke.sing` | sing a song | ovos-skill-karaoke |
 | `ovos.home.*` | the home ([chapter 9](09-the-home.md#the-contract)) | ovos-PHAL-plugin-home |
 | `ovos.calendar.*`, `ovos.lists.*` | calendars, lists, schedules | ovos-PHAL-plugin-calendar |
+| `ovos.media.search`, `ovos.media.featured` | a search of the house's music ([chapter 8](08-sharing-and-lending.md#music)) | ovos-PHAL-plugin-media-lender |
+| `ovos.media.output.*` | the house's speakers, room by room | ovos-PHAL-plugin-media-output |
 | `ovos.sync.*` | events and values across your devices ([chapter 6](06-together.md#for-skills-the-bus)) | ovos-PHAL-plugin-sync |
 | `ovos.peers.*` | sharing and lending ([chapter 8](08-sharing-and-lending.md#on-the-bus)) | ovos-PHAL-plugin-peers |
 | `ovos.attention*` | get the user's attention (notification, come to the front) | the browser plugin |
