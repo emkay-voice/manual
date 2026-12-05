@@ -83,6 +83,7 @@ Facts and practice that work without servers wherever possible. The *tile* icons
 | <img src="../images/icons/ovos-skill-lists.png" width="44"> | **[Lists](https://github.com/emkay-voice/ovos-skill-lists)** ★ | The shopping list and other lists – shared in the house, ticked off on the screen. |
 | <img src="../images/icons/ovos-skill-schedule.png" width="44"> | **[Schedules](https://github.com/emkay-voice/ovos-skill-schedule)** ★ | The school week, work shifts, training – anything that repeats in whole weeks. *"What does Emil have tomorrow?"* |
 | <img src="../images/icons/ovos-skill-intercom.png" width="44"> | **[Intercom](https://github.com/emkay-voice/ovos-skill-intercom)** | *"Send a message to the bedroom"* – a spoken message to another OVOS on the LAN, with an optional reply. |
+| <img src="../images/icons/ovos-skill-hygge.png" width="44"> | **[Hygge](https://github.com/emkay-voice/ovos-skill-hygge)** | Something cosy on the screen when nothing else is going on: xfishtank's original fish, a candle, the calendar candle, the advent wreath, snow, rain on the window, the night sky, northern lights, lava, an old Bornholm clock – changing with the season. Steps aside the moment you speak. *"Light a candle"*, *"blow out the candle"*. The scenes are drawn by the screen's own browser, so nothing goes over the bus while they run. |
 
 ### How the calendar skills fit together
 
