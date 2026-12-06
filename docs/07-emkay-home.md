@@ -125,6 +125,22 @@ turned on – with Ollama in the house or a model server you already have – th
 house lends its assistant to the Emkays, and each Emkay can choose to ask it
 when it doesn't know. More in [chapter 8](08-sharing-and-lending.md#the-houses-assistant).
 
+## Who is home, and the internet
+
+The house is the one place that can look at the house's network – a browser
+can't. On the control panel's page **On the network**, scan the network,
+press **Follow** on the phones and watches that go with a person, and give
+each the name the family uses ("Mum", "Sonia"). Then every Emkay can ask
+*"who is home?"*, *"is Mum home?"*, *"is the internet down?"* (and hear
+whether it is the router or the provider) and *"is the printer on the
+network?"*. A skill made in Emkay Blocks can start when someone comes home or
+leaves, or when the internet goes.
+
+Nothing is followed until someone does it, nothing is sent out, and a phone
+asleep in a pocket isn't taken for gone – someone counts as gone after ten
+minutes unseen. It is [ovos-PHAL-plugin-network-scanner](12-plugins.md#the-device)
+with its skill, [Network scanner](11-skills.md#home-and-everyday).
+
 ## Emkay and Blocks from the house
 
 The house fetches every new Emkay build (the release `site`) and serves it at

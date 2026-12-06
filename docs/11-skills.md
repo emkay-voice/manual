@@ -4,7 +4,7 @@ Every skill emkay-voice makes, with its icon. Each is an ordinary OpenVoiceOS
 skill in its own repo, on PyPI, made for Emkay and working on any OVOS unless
 it says otherwise. The repo's README tells what to say to it and how to set it up.
 
-★ = comes with Emkay. The others are in the [Emkay store](https://store.emkay.ai) (when they are released) or can be installed from GitHub.
+★ = comes with Emkay. 🏠 = comes with Emkay Home (it needs what a browser can't do). The others are in the [Emkay store](https://store.emkay.ai) (when they are released) or can be installed from GitHub.
 
 Emkay also comes with OpenVoiceOS' own everyday skills – time and date, weather, alarms and timers (ovos-skill-alerts), Wikipedia, jokes, volume and more.
 
@@ -107,6 +107,7 @@ Facts and practice that work without servers wherever possible. The *tile* icons
 | <img src="../images/icons/ovos-skill-calendar.png" width="44"> | **[Calendar](https://github.com/emkay-voice/ovos-skill-calendar)** ★ | *"What are we doing today?"* – one answer from your own and the family's calendars. Reminders are set in ovos-skill-alerts, so alerts rings them. |
 | <img src="../images/icons/ovos-skill-lists.png" width="44"> | **[Lists](https://github.com/emkay-voice/ovos-skill-lists)** ★ | The shopping list and other lists – shared in the house, ticked off on the screen. |
 | <img src="../images/icons/ovos-skill-schedule.png" width="44"> | **[Schedules](https://github.com/emkay-voice/ovos-skill-schedule)** ★ | The school week, work shifts, training – anything that repeats in whole weeks. *"What does Emil have tomorrow?"* |
+| <img src="../images/icons/ovos-skill-network-scanner.png" width="44"> | **[Network scanner](https://github.com/emkay-voice/ovos-skill-network-scanner)** 🏠 | *"Who is home?"*, *"is Mum home?"*, *"is the internet down?"* – and whether it is the router or the provider – and *"is the printer on the network?"*. Can say it out loud when someone comes home or leaves. The looking is done by [ovos-PHAL-plugin-network-scanner](12-plugins.md#the-device), so it needs a device on the network – it comes with Emkay Home ([chapter 7](07-emkay-home.md#who-is-home-and-the-internet)). |
 | <img src="../images/icons/ovos-skill-intercom.png" width="44"> | **[Intercom](https://github.com/emkay-voice/ovos-skill-intercom)** | *"Send a message to the bedroom"* – a spoken message to another OVOS on the LAN, with an optional reply. |
 | <img src="../images/icons/ovos-skill-hygge.png" width="44"> | **[Hygge](https://github.com/emkay-voice/ovos-skill-hygge)** | Something cosy on the screen when nothing else is going on: xfishtank's original fish, a candle, the calendar candle, the advent wreath, snow, rain on the window, the night sky, northern lights, lava, an old Bornholm clock – changing with the season. Steps aside the moment you speak. *"Light a candle"*, *"blow out the candle"*. The scenes are drawn by the screen's own browser, so nothing goes over the bus while they run. |
 
