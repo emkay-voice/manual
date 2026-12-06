@@ -60,5 +60,6 @@ builds and publishes it on every push to `main`.
 ## License
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
-Brand logos (IKEA, Philips Hue, Shelly, Home Assistant, Music Assistant) are
+Brand logos (IKEA, Philips Hue, Shelly, openHAB, Homey, Hubitat, Zigbee2MQTT,
+LK IHC, Home Assistant, Music Assistant) are
 their owners' trademarks, shown only to say what a plugin works with.

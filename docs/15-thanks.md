@@ -58,6 +58,9 @@ Three pieces Emkay could not do without, and the people behind them:
 | | |
 |---|---|
 | [Home Assistant](https://www.home-assistant.io) and the Open Home Foundation | the home, Assist, and [brands](https://github.com/home-assistant/brands) – and its libraries [aiohue](https://github.com/home-assistant-libs/aiohue) and [aioshelly](https://github.com/home-assistant-libs/aioshelly), which the Hue and Shelly plugins are built on |
+| [openHAB](https://www.openhab.org), [Zigbee2MQTT](https://www.zigbee2mqtt.io), Athom's [Homey](https://homey.app) and [Hubitat](https://hubitat.com) | open, documented local APIs a brand can be built on |
+| [ihcsdk](https://github.com/dingusdk/PythonIhcSdk) and Home Assistant's IHC integration | talking to LK IHC, and which LK product is what |
+| [aiomqtt](https://github.com/empicano/aiomqtt) | the MQTT broker, for Zigbee2MQTT |
 | [Music Assistant](https://www.music-assistant.io) | music in every room |
 | Mycroft's Common IoT Framework and [ovos-PHAL-plugin-commonIOT](https://github.com/OVOSHatchery/ovos-PHAL-plugin-commonIOT) | one home for a voice assistant – they were here first |
 | [Caddy](https://caddyserver.com) and [Docker](https://www.docker.com) | Emkay Home's address and its parts |

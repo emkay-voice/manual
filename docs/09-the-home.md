@@ -5,16 +5,17 @@
 ## The idea
 
 *"Turn off the light in the kitchen."* It should work whatever lamps you
-bought – IKEA, Philips Hue, Shelly behind the switches, or all of them – and
-**everything stays in the house**: no cloud, no account.
+bought – IKEA, Philips Hue, Shelly behind the switches, a hub you already
+have (openHAB, Homey, Hubitat, Zigbee2MQTT, the LK IHC in the walls), or all
+of them – and **everything stays in the house**: no cloud, no account.
 
 So the home is **one home** with many brands behind it, and one contract on
 the bus that skills, the control panel and the screen all use:
 
 ```
- skill ───────┐                                  ┌── IKEA DIRIGERA
- panel ───────┤                                  ├── Philips Hue
- screen ──────┼── ovos.home.* ── the manager ────┼── Shelly
+ skill ───────┐                                  ┌── IKEA DIRIGERA, Philips Hue, Shelly
+ panel ───────┤                                  ├── openHAB, Homey, Hubitat
+ screen ──────┼── ovos.home.* ── the manager ────┼── Zigbee2MQTT, LK IHC
  other Emkays ┘                (ovos-PHAL-       └── Home Assistant …
                                 plugin-home)        (one brand plugin each)
 ```
@@ -45,7 +46,7 @@ Heat and thermostats are in; locks are deliberately out.
 
 | Where | How |
 |---|---|
-| **Emkay Home** | runs the manager with every brand; **Home** in its control panel finds and pairs hubs (press the button on the hub) |
+| **Emkay Home** | runs the manager with every brand below already installed – you only connect what you have, on **Home** in its control panel |
 | **An Emkay that shares with the house** | borrows the house's home with peers ([chapter 8](08-sharing-and-lending.md)) – the home skill doesn't notice |
 | **Any OVOS device** | install `ovos-PHAL-plugin-home` and the brands you need |
 
@@ -53,15 +54,52 @@ In the control panel, the **Home** page lists every device by room with an
 on/off button, lets you rename and move devices, place each OVOS device in a
 room, and choose which events are said.
 
+## Connecting your own equipment
+
+Every brand comes with Emkay Home, so there is nothing to install – and
+nothing to type into a settings file. On **Home**, under *Brands*, the ones
+the house is connected to come first, then the rest to choose from. There are
+two ways in, and the brand decides which:
+
+- **Find and pair** – for hubs found on the network: IKEA DIRIGERA and Philips
+  Hue (then press the button on the hub), Shelly and openHAB (nothing to press).
+- **Connect a brand** – a small form for hubs that need to be told where they
+  are, or a key: choose the brand, and fill in its *address*, *user* and
+  *key or password* – the list says what each brand needs, e.g.
+  *Homey Pro (address, key)*. Press **Connect**, and the page says whether it
+  connected.
+
+What is filled in is kept in the house's own locked storage, readable only by
+the house – never in `mycroft.conf`, and a key is never shown again (an empty
+field keeps the one there). **Forget** on a brand's row forgets it again. A
+brand you haven't set up is not a problem – it is simply equipment the house
+doesn't have.
+
+For brand makers: a brand says which of the three fields it uses,
+`settings = {"address": "url", "key": "token"}`, and reads them back with
+`self.setting("url")` – see part 3.3 of the spec.
+
 ## The brands
 
-| | Brand | Talks to | Repo |
-|---|---|---|---|
-| <img src="../images/icons/ovos-home-plugin-dirigera.png" width="40"> | IKEA DIRIGERA | the hub, on the LAN – needs no internet | [ovos-home-plugin-dirigera](https://github.com/emkay-voice/ovos-home-plugin-dirigera) |
-| <img src="../images/icons/ovos-home-plugin-hue.png" width="40"> | Philips Hue | the bridge's local API, found by mDNS, not Philips' cloud | [ovos-home-plugin-hue](https://github.com/emkay-voice/ovos-home-plugin-hue) |
-| <img src="../images/icons/ovos-home-plugin-shelly.png" width="40"> | Shelly | each Shelly on the LAN, no hub, no cloud | [ovos-home-plugin-shelly](https://github.com/emkay-voice/ovos-home-plugin-shelly) |
-| <img src="../images/icons/ovos-home-plugin-homeassistant.png" width="40"> | Home Assistant | exactly what Home Assistant exposes to voice assistants, its areas as rooms | [ovos-home-plugin-homeassistant](https://github.com/emkay-voice/ovos-home-plugin-homeassistant) |
-| <img src="../images/icons/ovos-home-plugin-demo.png" width="40"> | A demo house | a whole house that isn't there – for tests, the panel and Emkay Dev | [ovos-home-plugin-demo](https://github.com/emkay-voice/ovos-home-plugin-demo) |
+| | Brand | Talks to | Connect with | Repo |
+|---|---|---|---|---|
+| <img src="../images/icons/ovos-home-plugin-dirigera.png" width="40"> | IKEA DIRIGERA | the hub, on the LAN – needs no internet | Find and pair | [ovos-home-plugin-dirigera](https://github.com/emkay-voice/ovos-home-plugin-dirigera) |
+| <img src="../images/icons/ovos-home-plugin-hue.png" width="40"> | Philips Hue | the bridge's local API, found by mDNS, not Philips' cloud | Find and pair | [ovos-home-plugin-hue](https://github.com/emkay-voice/ovos-home-plugin-hue) |
+| <img src="../images/icons/ovos-home-plugin-shelly.png" width="40"> | Shelly | each Shelly on the LAN, no hub, no cloud | Find and pair | [ovos-home-plugin-shelly](https://github.com/emkay-voice/ovos-home-plugin-shelly) |
+| <img src="../images/icons/ovos-home-plugin-openhab.png" width="40"> | openHAB | its REST API and event stream; its semantic model – locations, equipment, points – is the list | Find and pair (or a token) | [ovos-home-plugin-openhab](https://github.com/emkay-voice/ovos-home-plugin-openhab) |
+| <img src="../images/icons/ovos-home-plugin-homey.png" width="40"> | Homey Pro | its local Web API with an API key; zones as rooms | address, key | [ovos-home-plugin-homey](https://github.com/emkay-voice/ovos-home-plugin-homey) |
+| <img src="../images/icons/ovos-home-plugin-hubitat.png" width="40"> | Hubitat | Maker API and the hub's event socket – the devices you give Maker API, with its rooms | the Maker API link | [ovos-home-plugin-hubitat](https://github.com/emkay-voice/ovos-home-plugin-hubitat) |
+| <img src="../images/icons/ovos-home-plugin-zigbee2mqtt.png" width="40"> | Zigbee2MQTT | your MQTT broker – Zigbee without the vendors' bridges; `Stue/Loftlampe` puts a lamp in a room | broker address, user, password | [ovos-home-plugin-zigbee2mqtt](https://github.com/emkay-voice/ovos-home-plugin-zigbee2mqtt) |
+| <img src="../images/icons/ovos-home-plugin-ihc.png" width="40"> | LK IHC | the controller's own API; the IHC project's groups and products | address, user, password | [ovos-home-plugin-ihc](https://github.com/emkay-voice/ovos-home-plugin-ihc) |
+| <img src="../images/icons/ovos-home-plugin-homeassistant.png" width="40"> | Home Assistant | exactly what Home Assistant exposes to voice assistants, its areas as rooms | the house's Home Assistant login | [ovos-home-plugin-homeassistant](https://github.com/emkay-voice/ovos-home-plugin-homeassistant) |
+| <img src="../images/icons/ovos-home-plugin-demo.png" width="40"> | A demo house | a whole house that isn't there – for tests, the panel and Emkay Dev | – | [ovos-home-plugin-demo](https://github.com/emkay-voice/ovos-home-plugin-demo) |
+
+The hub brands follow the hub's own list, just as Home Assistant does: what is
+in openHAB's semantic model, what you give Hubitat's Maker API. Locks, garage
+doors and alarm systems never come along, whatever the brand. openHAB and
+Zigbee2MQTT are tested against a real openHAB and a real MQTT broker; Homey,
+Hubitat and IHC only against what their APIs give, until someone with one
+tries them.
 
 Brands use the brand's own logo – that is where people look for "the IKEA
 one". Each brand is built on an existing library (often Home Assistant's own),

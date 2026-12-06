@@ -35,7 +35,7 @@ A small dictionary of the words this manual uses.
 | **offer** | what a device lends: a namespace, its messages, and who may do what |
 | **read / control / admin** | *may ask* / *may control* / *the house itself only* |
 | **the home** | the lights, heat and so on, from every brand, in one ([chapter 9](09-the-home.md)) |
-| **brand** | a plugin for one kind of smart-home hardware: IKEA, Hue, Shelly, Home Assistant |
+| **brand** | a plugin for one kind of smart-home hardware or hub: IKEA, Hue, Shelly, openHAB, Homey, Hubitat, Zigbee2MQTT, LK IHC, Home Assistant |
 | **Guardian** | the privacy skill ([chapter 10](10-privacy.md)) |
 | **local only** | offline: nothing you say leaves the device |
 | **the network log** | every request a device makes – never what was said |

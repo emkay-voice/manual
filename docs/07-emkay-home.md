@@ -11,8 +11,9 @@ Emkays together.
 It is **optional**. Every Emkay runs fine on its own. Home is for when you want
 more than a browser can do:
 
-- **the home** – lights and heat from IKEA, Hue, Shelly and Home Assistant,
-  reached on the local network ([chapter 9](09-the-home.md));
+- **the home** – lights and heat from IKEA, Hue, Shelly, openHAB, Homey,
+  Hubitat, Zigbee2MQTT, LK IHC and Home Assistant, reached on the local
+  network and connected on one page ([chapter 9](09-the-home.md));
 - **one assistant for the house** – Emkays can let the house think for them;
 - **the heavy lifting** – on a strong machine the house can hear and speak for
   all the Emkays, or run a large language model;
