@@ -35,6 +35,30 @@ Emkay talks you through something, shows it on the screen and plays music along.
 | <img src="../images/icons/ovos-skill-jamband.png" width="44"> | **[Jam band](https://github.com/emkay-voice/ovos-skill-jamband)** ★ | A band you lead with your voice: ask for drums, then a bass, then the whole band. Save and replay jams. Also plays background music for other skills over the bus. |
 | <img src="../images/icons/ovos-skill-karaoke.png" width="44"> | **[Karaoke](https://github.com/emkay-voice/ovos-skill-karaoke)** ★ | Emkay sings with its own voice, autotuned onto the melody, with a band – or you sing, with words, chords and melody on screen. Its own Emkay songs in every language. |
 
+## Games and adventures
+
+Games you play by voice, with pictures on the screen and the jam band playing quietly along – on a phone standing up as well as on a screen lying down. While a game is on, what you say goes to the game first (so *down* moves Pixman instead of turning the screen down), *stop* saves it, and *play …* goes on where you were – on your other Emkays too, through [My Emkay](06-together.md#my-emkay). Each game has its own page in the control panel.
+
+| | Skill | What it does |
+|---|---|---|
+| <img src="../images/icons/ovos-skill-adventure.png" width="44"> | **[Adventures](https://github.com/emkay-voice/ovos-skill-adventure)** | The adventure engine: explore, pick things up and solve puzzles by voice – *"play Emkay in Space"*, *"take the torch"*, *"help"*. The adventures are plugins, installed from the store; you can make your own in [Emkay Blocks](13-making-skills.md#emkay-blocks). |
+| <img src="../images/icons/ovos-skill-pixman.png" width="44"> | **[Pixman](https://github.com/emkay-voice/ovos-skill-pixman)** | A maze game, turn by turn: you say *left*, Pixman walks and eats the golden dots, then the ghosts take their steps. Ask *where are the ghosts?* Golden stars turn them blue. |
+| <img src="../images/icons/ovos-skill-star-patrol.png" width="44"> | **[Star Patrol](https://github.com/emkay-voice/ovos-skill-star-patrol)** | The 1971 space game by voice: you command the starship Emkay against the Krakons – *shields 500*, *torpedo course 3*, *long range scan*, *nearest base*. The bridge's control panel glows on the screen. |
+
+**The adventures** – each its own plugin. Installing one installs the adventure engine too.
+
+| | Adventure | What it is |
+|---|---|---|
+| <img src="../images/icons/ovos-adventure-plugin-emkay-in-space.png" width="44"> | **[Emkay in Space](https://github.com/emkay-voice/ovos-adventure-plugin-emkay-in-space)** | You wake up alone on a spaceship whose computer does not want you to leave. Find Emkay, find a way out. |
+| <img src="../images/icons/ovos-adventure-plugin-emkays-quest.png" width="44"> | **[Emkay's Quest](https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest)** | The big one: old King Mark the First is fading and the fairy tales of Storyland are getting mixed up. Young Emkay must find the three treasures. |
+| <img src="../images/icons/ovos-adventure-plugin-sunken-ship.png" width="44"> | **[The Sunken Ship](https://github.com/emkay-voice/ovos-adventure-plugin-sunken-ship)** | Åke Forslund's Underwater Adventure – one of the first adventures on Mycroft – reworked. Where it all started. |
+| <img src="../images/icons/ovos-adventure-plugin-night-watch.png" width="44"> | **[The Night Watch](https://github.com/emkay-voice/ovos-adventure-plugin-night-watch)** | Your first night as the museum's night guard, and at midnight the exhibits wake up. |
+| <img src="../images/icons/ovos-adventure-plugin-dragons-egg.png" width="44"> | **[The Dragon's Egg](https://github.com/emkay-voice/ovos-adventure-plugin-dragons-egg)** | A lonely dragon has shut all the world's voices inside an egg. |
+| <img src="../images/icons/ovos-adventure-plugin-egg-hunt.png" width="44"> | **[The Great Egg Hunt](https://github.com/emkay-voice/ovos-adventure-plugin-egg-hunt)** | The golden Voice Egg was stolen by a company that wants every voice to go through its servers. |
+| <img src="../images/icons/ovos-adventure-plugin-hatchery.png" width="44"> | **[The Hatchery](https://github.com/emkay-voice/ovos-adventure-plugin-hatchery)** | You have just hatched as a brand new voice skill – catch the message bus and get installed. |
+| <img src="../images/icons/ovos-adventure-plugin-cloak-of-darkness.png" width="44"> | **[Cloak of Darkness](https://github.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness)** | A tiny adventure in an opera house – the classic first example of interactive fiction, after Roger Firth. |
+| <img src="../images/icons/ovos-adventure-plugin-colossal-cave.png" width="44"> | **[Colossal Cave](https://github.com/emkay-voice/ovos-adventure-plugin-colossal-cave)** | The first text adventure of them all, by Will Crowther and Don Woods – by voice. |
+
 ## Reading aloud
 
 *"Read me a story"*. Most of these are **providers** for the [common reading pipeline](https://github.com/andlo/ovos-common-reading-pipeline-plugin): they find texts, the pipeline handles *read*, *pause* and *continue*. Providers fetch from their sources – emkay-voice doesn't bundle books – and each README says where its stories come from.

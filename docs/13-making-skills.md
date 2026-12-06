@@ -41,6 +41,11 @@ second later. The blocks make plain Python, a real OVOS skill.
 - **The home**: *turn the kitchen off*, *when a door opens* – your own small
   automations, for any brand ([chapter 9](09-the-home.md)). Opened from Emkay
   Home, the blocks know the house's real names.
+- **An adventure**: rooms, the ways between them, things, what happens when you
+  look at, take or use something, and hints for *help* – with your own pictures
+  and music from the jam band. The skill hands it to the
+  [adventure engine](11-skills.md#games-and-adventures), so you play it like
+  *Emkay in Space* or *Emkay's Quest*: *"let's play"* and its title.
 - **Your own blocks**, made of blocks (or of a little Python when it gets advanced).
 - **"Show me how"**: Emkay explains while it builds, like a teacher.
 
@@ -56,6 +61,10 @@ Write a skill, save, and talk to it in the Emkay next to your code. *Emkay:
 New skill* starts from a template – the example skills, among them every
 Blocks example – and the view of what was heard, who answered and what was
 said is right there.
+
+Bigger games are plain OVOS skills too – open [Pixman](https://github.com/emkay-voice/ovos-skill-pixman)
+or [Star Patrol](https://github.com/emkay-voice/ovos-skill-star-patrol) in Emkay Code to see how a
+game takes what is said first (converse), draws its screen and plays the jam band underneath.
 
 Emkay Dev deliberately uses the standard VS Code: it introduces newcomers to
 the real developer universe rather than a toy of our own.
