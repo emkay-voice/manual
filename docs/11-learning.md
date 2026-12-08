@@ -1,0 +1,159 @@
+# 11. Learning with Emkay – the teachers
+
+Most of what a voice assistant does is answer a question and forget it.
+Emkay's **teachers** do something else: they *teach*. A child – or anyone –
+sits down with Emkay, and Emkay shows how, does one together with them, lets
+them practise, notices the mistake and explains it, and brings the topic back
+a few days later so it sticks. That is not entertainment with a school theme;
+it is real practice, laid out grade by grade, that parents and school teachers
+can look through and check.
+
+The teachers are used in three ways:
+
+- **A lesson** – *"teach me column addition"*, *"lær mig at læse"*, *"test me on my words"*: Emkay teaches, step by step, at the learner's own level.
+- **Homework help** – *"how do I work out 47 times 23?"*, *"3x plus 5 equals 20"*: the child says the problem from the book, and Emkay works it out *with* them, so the child finds the answer.
+- **Thorough answers** – *"what is a denominator?"*, *"what rhymes with cat?"*, *"do you send what I say to anyone?"*: asked of the assistant at any time, the teacher answers before Wikipedia and the calculator do – a teacher's answer, then *"shall I show you how?"*.
+
+> **Status, December 2026:** the teachers are *concepts* – built, released as
+> alphas on PyPI and tried out, but not yet used day to day and not yet in the
+> Emkay store. The exercise coach, the music teacher and the dance teacher are
+> further along.
+
+## The teachers
+
+| | Teacher | What it teaches |
+|---|---|---|
+| <img src="../images/icons/ovos-skill-math-teacher.png" width="44"> | **[Maths Teacher](https://github.com/emkay-voice/ovos-skill-math-teacher)** | From counting in pre-school to equations in grade 9: over 50 topics – adding in your head and in columns, times tables, telling the time on a clock face, money, fractions, percent, area and volume, probability, averages, equations … – each in levels. Homework help with the child's own problem, and words like *denominator* explained at the child's level. |
+| <img src="../images/icons/ovos-skill-reading-teacher.png" width="44"> | **[Reading Teacher](https://github.com/emkay-voice/ovos-skill-reading-teacher)** | Learning to read and spell in your own language. It starts with the **sound games** – rhymes, clapping syllables, first and last sounds, blending sounds into words, listening to a story – which need no screen at all (in the car, at bedtime). With a screen: letters, reading words and sentences aloud while Emkay listens, common words, dictation, spelling rules and reading comprehension. |
+| <img src="../images/icons/ovos-skill-language-teacher.png" width="44"> | **[Language Teacher](https://github.com/emkay-voice/ovos-skill-language-teacher)** | *Gloseforhør* – this week's words from school, heard both ways: the word said with the right language's voice and answered in your own, then the other way round, typed. A basic course theme by theme, example sentences, pictures, and *"how do you pronounce squirrel?"*, *"what is egern in English?"* from an offline dictionary. Not tied to Danish and English: a word list knows its two languages. |
+| <img src="../images/icons/ovos-skill-ai-teacher.png" width="44"> | **[AI Teacher](https://github.com/emkay-voice/ovos-skill-ai-teacher)** | Artificial intelligence, privacy and checking sources – with the assistant itself as the textbook. On Emkay the child watches live how it heard them and guessed (the x-ray). Three tracks: how AI works, privacy and life online, and information and knowledge – *is everything online true?* |
+| <img src="../images/icons/blocks.png" width="44"> | **[Code Teacher](https://github.com/emkay-voice/blocks/tree/main/learn)** | Learning to program by programming the assistant itself, in [Emkay Blocks](14-making-skills.md#emkay-blocks): a problem, only the blocks of the step, *Check my solution* – Emkay says the lesson's sentences to your skill and listens for what it answers. Thirteen block lessons (say something, roll a die, remember, a quiz with points, the seven times table …), then the same in Python in [Emkay Code](14-making-skills.md#emkay-code): functions, test sentences and pytest. |
+
+The teacher family started with the ones that get you moving – they teach the same
+way, by showing and doing it with you, and are described in [chapter 12](12-skills.md#teachers-and-music):
+
+| | Teacher | What it teaches |
+|---|---|---|
+| <img src="../images/icons/ovos-skill-exercise-coach.png" width="44"> | **[Exercise coach](https://github.com/emkay-voice/ovos-skill-exercise-coach)** | Exercises at home with moving pictures and the jam band counting along. |
+| <img src="../images/icons/ovos-skill-dance-teacher.png" width="44"> | **[Dance teacher](https://github.com/emkay-voice/ovos-skill-dance-teacher)** | Footprints that light up on the beat, a dancing figure, the count. |
+| <img src="../images/icons/ovos-skill-music-teacher.png" width="44"> | **[Music teacher](https://github.com/emkay-voice/ovos-skill-music-teacher)** | Piano, guitar and bass – it shows, plays, listens to you and tells you what was right. |
+| <img src="../images/icons/ovos-skill-drawing.png" width="44"> | **[Draw and Guess](https://github.com/emkay-voice/ovos-skill-drawing)** | *"Teach me to draw a cat"* – one part at a time, while you draw along on paper. |
+
+The older **practice** skills – maths, geography, geometry and science practice, and the trivia quiz – are quizzes rather than teachers; they are in [chapter 12](12-skills.md#knowing-and-learning).
+
+## How Emkay teaches
+
+Every teacher teaches the same way, so a child who knows one knows them all:
+
+1. **I show you** – Emkay solves one out loud, step by step.
+2. **We do one together** – Emkay asks the small questions on the way (*"let's fill up to ten first – how many more does 8 need?"*).
+3. **You practise** – a handful on your own. A wrong answer gets a hint or an explanation of the mistake (*"I think you forgot the carry"*); a second wrong answer gets the whole working.
+
+**Hearing and reading go together.** On a screen, everything the teacher says is
+written while it is said – the problem big at the top, the working under it, the
+line being said lit up. And it is written the way you write it by hand: a sum
+set out with the carry small above the next column, a fraction as a fraction,
+the time on a real clock face, a sentence lighting up word by word as it is read.
+
+<img src="../images/pictures/teachers/maths-column-addition.svg" alt="Column addition on the board: 361 + 55 set out, the tens column lit up, 'Write 1 and carry 1'" width="370"> <img src="../images/pictures/teachers/maths-clock.svg" alt="A clock face with the hour hand between 10 and 11: 'the hour is still 10'" width="370">
+
+<img src="../images/pictures/teachers/maths-fractions.svg" alt="A bar in five parts, three coloured, and ?/5 beside it" width="370"> <img src="../images/pictures/teachers/reading-sentence.svg" alt="The Reading Teacher: 'The dog ran after the ball', the word being read lit up" width="370">
+
+**Each child at their own level.** Four right out of five moves you up a level,
+two wrong in a row moves you down. A level you have mastered comes back after
+1, 3, 7 and 21 days, so it sticks. Each child has their own place – *"it's
+Sofie's turn"* switches – and a child is the same child in maths, reading and
+words. In a **quiz**, several children take turns, each at their own level.
+
+**Patience.** Children think at their own pace. After a question the teacher
+waits – a full minute by default, up to five – and listens on without the wake
+word, so a late answer is still heard. A long silence gets a kind *"take your
+time"* and the question again. This is done the OpenVoiceOS way, with the
+listener's hybrid mode, by
+[ovos-patient-listening](https://github.com/emkay-voice/ovos-patient-listening) –
+so it works on any OVOS device, not just Emkay, and the board games use it too.
+
+*"Hint"*, *"say it again"*, *"I don't know"* and *"stop"* work in every teacher.
+
+## For parents and school teachers
+
+**A grade-by-grade map.** Every teacher has a curriculum map: one ladder for all
+countries, by age, from pre-school (age 3) to grade 10. Each grade has goals,
+and each goal is practised on levels of the topics; things best done away from
+the screen (counting spoons in the drawer, singing nursery rhymes) are marked
+as *practical* or *oral* goals. The map is the teacher's own reading of what
+children of each age usually learn – **it is not an official national
+curriculum**, and it says so.
+
+**Guides to check it by.** The Maths and Reading Teachers each have a guide for
+teachers and parents – every topic with its levels, a worked example, the boards
+exactly as Emkay shows them, and the curriculum map – in the repo and as a PDF:
+[the maths guide](https://github.com/emkay-voice/ovos-skill-math-teacher/blob/main/docs/guide/README.md)
+([PDF](https://github.com/emkay-voice/ovos-skill-math-teacher/blob/main/docs/guide/emkay-maths-teacher-guide.pdf)) and
+[the reading guide](https://github.com/emkay-voice/ovos-skill-reading-teacher/blob/main/docs/guide/README.md)
+([PDF](https://github.com/emkay-voice/ovos-skill-reading-teacher/blob/main/docs/guide/emkay-reading-teacher-guide.pdf)).
+They are made from the teachers themselves, so they show what the teacher really does.
+
+**Seeing how it goes.** *"How am I doing in maths?"* gets a few sentences. The
+[control panel](05-control-panel.md) has a page per teacher with the learners and
+where each of them is, and the whole progress as a PDF for the parents.
+
+<img src="../images/pictures/teachers/progress.svg" alt="Sofie's progress: 25 steps mastered, 78 % right, a bar per topic" width="560">
+
+**Seeing it all.** *"Show me all the maths examples"* runs through every topic
+with one worked example; *"show me examples of percentages"* runs one topic from
+the easiest level to the hardest – nobody is asked anything and nothing is saved.
+Handy for a teacher who wants to see what it can do (and for filming it).
+
+## Private, like the rest of Emkay
+
+The learners and their progress are kept in one plain file on the device,
+shared by every teacher, and nothing is sent anywhere. The Language Teacher's
+dictionary, example sentences and pictures are **offline** packages installed
+with it; Emkay leaves OpenVoiceOS' translation plugins out on purpose, because
+they send what is said out of the house. The AI Teacher's answers about privacy
+come from how *this* device is set up right now – where speech is recognised,
+whether anything listens to the room – never from a fixed text.
+
+## Languages
+
+The teachers speak all of Emkay's languages. English and Danish are written by
+hand; the others are machine translated and only loosely read through –
+corrections from native speakers are very welcome, in the repos or in
+[OVOS Localize](https://openvoiceos.github.io/ovos-localize/). Engines never know
+the language: alphabets, letter sounds, word lists and the way a time is said
+(*"kvart over tre"*, *"halb vier"*) live in each language's own files, so a new
+language is content, not code.
+
+## How it is built
+
+<img src="../images/icons/ovos-teacher-core.png" width="44"> **[ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core)**
+is a shared library for OpenVoiceOS teacher skills. It holds everything a
+teacher needs that is not the school subject itself – the lesson, quick
+practice, homework help, the quiz and the demo; the levels and the curriculum
+maps (YAML); moving up and down and the reviews; the learners; the board; the
+progress report; the shared control-panel page and test helpers. So a new
+teacher is **engines plus content**: an engine makes one kind of problem, with
+its levels, worked steps, hints and typical mistakes, and checks an answer –
+right, wrong or *nearly*. It is light, pure Python, so it runs on small devices
+too. [How to make a teacher](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/new-teacher.md)
+walks through it with a small, whole example teacher of European capitals.
+
+<img src="../images/icons/ovos-patient-listening.png" width="44"> **[ovos-patient-listening](https://github.com/emkay-voice/ovos-patient-listening)**
+is the patient listening described above, as a library of its own.
+
+Data under other licences is kept out of the Apache-2.0 code, in packages of their own
+with their own credits:
+
+| Package | What it is |
+|---|---|
+| [ovos-teacher-data-wiktionary](https://github.com/emkay-voice/ovos-teacher-data-wiktionary) | words in every Emkay language from Wiktionary – translations, meanings, other words (CC BY-SA 4.0) |
+| [ovos-teacher-data-tatoeba](https://github.com/emkay-voice/ovos-teacher-data-tatoeba) | short example sentences with their translations, from Tatoeba (CC BY 2.0 FR) |
+| [ovos-teacher-data-pictures](https://github.com/emkay-voice/ovos-teacher-data-pictures) | about 1,900 small pictures (Twemoji) with their names, 1 MB, shared by Emkay's teachers and games (CC BY 4.0) |
+
+The Code Teacher lives in Emkay Blocks instead: its lessons are data and its
+test runner knows nothing of Blockly, so Emkay Code uses the same lessons, and
+CI checks that every lesson's model solution passes its own tests – and that
+the wrong ones don't ([blocks/learn](https://github.com/emkay-voice/blocks/blob/main/learn/README.md)).
+
+Every teacher is an ordinary OpenVoiceOS skill: made for Emkay, working on any OVOS.

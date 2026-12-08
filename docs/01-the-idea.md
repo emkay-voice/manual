@@ -65,7 +65,7 @@ can be used on its own.
 | <img src="../images/icons/design-kiosk.png" width="40"> | **Kiosk and Capsule** | guides for giving Emkay a screen of its own, and a 3D-printable stand | [emkay.ai/kiosk](https://emkay.ai/kiosk/) · [emkay-kiosk](https://github.com/emkay-voice/emkay-kiosk) · [emkay-capsule](https://github.com/emkay-voice/emkay-capsule) |
 
 And around them: the skills and plugins, each in its own repo, described in
-chapters [11](11-skills.md) and [12](12-plugins.md).
+chapters [12](12-skills.md) and [13](13-plugins.md).
 
 <img src="../images/pictures/kiosk-tablet.jpg" alt="A tablet on a kitchen wall showing Emkay's face" width="300"> <img src="../images/pictures/capsule.jpg" alt="The Emkay Capsule, a round stand for a phone" width="300">
 

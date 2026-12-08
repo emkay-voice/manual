@@ -1,4 +1,4 @@
-# 12. The plugins
+# 13. The plugins
 
 Plugins give OpenVoiceOS its ears, voice and hands ([chapter 2](02-openvoiceos.md#plugins)).
 Everything here is an ordinary OVOS plugin in its own repo, made for Emkay and usable on any OVOS
@@ -84,6 +84,8 @@ Plugins for the managers above. Each is small, in its own repo, found by its ent
 | | Plugin | What it does |
 |---|---|---|
 | <img src="../images/icons/ovos-phal-plugin-quiet-hours-example.png" width="44"> | **[Quiet hours (example)](https://github.com/emkay-voice/ovos-phal-plugin-quiet-hours-example)** | A working PHAL plugin and a template: turns the voice down at 22:00 and back up at 07:00. |
+| <img src="../images/icons/ovos-teacher-core.png" width="44"> | **[ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core)** | The shared library behind Emkay's teachers: lessons, levels, curriculum maps, learners, the board and the progress report – a new teacher is engines plus content ([chapter 11](11-learning.md#how-it-is-built)). |
+| <img src="../images/icons/ovos-patient-listening.png" width="44"> | **[ovos-patient-listening](https://github.com/emkay-voice/ovos-patient-listening)** | Hear a late answer without the wake word, the OVOS way (the listener's hybrid mode), with a kind "take your time" – for teachers, board games and quizzes. |
 | <img src="../images/icons/design-emkay.png" width="44"> | **[ovos-routing-judge](https://github.com/emkay-voice/ovos-routing-judge)** | *Who took an utterance, and was it the skill that should have?* One judge for the tools that replay test sentences against OVOS (Klondike, the store's nightly test). Going to OpenVoiceOS. |
 
 ## Also in Emkay – plugins by others

@@ -1,4 +1,4 @@
-# 13. Making skills
+# 14. Making skills
 
 <img src="../images/icons/dev.png" width="64" align="right">
 
@@ -44,7 +44,7 @@ second later. The blocks make plain Python, a real OVOS skill.
 - **An adventure**: rooms, the ways between them, things, what happens when you
   look at, take or use something, and hints for *help* – with your own pictures
   and music from the jam band. The skill hands it to the
-  [adventure engine](11-skills.md#games-and-adventures), so you play it like
+  [adventure engine](12-skills.md#games-and-adventures), so you play it like
   *Emkay in Space* or *Emkay's Quest*: *"let's play"* and its title.
 - **Your own blocks**, made of blocks (or of a little Python when it gets advanced).
 - **"Show me how"**: Emkay explains while it builds, like a teacher.

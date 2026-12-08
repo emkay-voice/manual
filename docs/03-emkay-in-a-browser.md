@@ -53,7 +53,7 @@ servers if you choose them.
 ### Skills Emkay comes with
 
 The installer's ordinary OVOS skills (time, weather, timers and alarms,
-Wikipedia, jokes, volume … – listed in [chapter 11](11-skills.md#also-in-emkay-skills-by-others)), minus the few that can't work in a browser, plus
+Wikipedia, jokes, volume … – listed in [chapter 12](12-skills.md#also-in-emkay-skills-by-others)), minus the few that can't work in a browser, plus
 Emkay's own choice:
 
 <img src="../images/icons/ovos-skill-exercise-coach.png" width="40" title="Exercise coach"> <img src="../images/icons/ovos-skill-andersen-tales.png" width="40" title="Andersen, Grimm, 1001 Nights"> <img src="../images/icons/ovos-skill-documents.png" width="40" title="Documents"> <img src="../images/icons/ovos-skill-karaoke.png" width="40" title="Karaoke"> <img src="../images/icons/ovos-skill-jamband.png" width="40" title="Jam band"> <img src="../images/icons/ovos-skill-calculator.png" width="40" title="Calculator"> <img src="../images/icons/ovos-skill-convert.png" width="40" title="Convert"> <img src="../images/icons/ovos-skill-geography.png" width="40" title="Geography"> <img src="../images/icons/ovos-skill-geometry.png" width="40" title="Geometry"> <img src="../images/icons/ovos-skill-wikidata.png" width="40" title="Wikidata"> <img src="../images/icons/ovos-skill-wiki-offline.png" width="40" title="Offline wiki"> <img src="../images/icons/ovos-skill-guardian.png" width="40" title="Guardian"> <img src="../images/icons/ovos-skill-home.png" width="40" title="Home"> <img src="../images/icons/ovos-skill-store.png" width="40" title="Store"> <img src="../images/icons/ovos-skill-kiosk.png" width="40" title="Kiosk"> <img src="../images/icons/ovos-skill-about-emkay.png" width="40" title="About Emkay"> <img src="../images/icons/ovos-skill-autovolume.png" width="40" title="Auto volume"> <img src="../images/icons/ovos-audio-transformer-plugin-overheard-manners.png" width="40" title="Overheard manners"> <img src="../images/icons/ovos-skill-my-devices.png" width="40" title="My devices"> <img src="../images/icons/ovos-skill-calendar.png" width="40" title="Calendar"> <img src="../images/icons/ovos-skill-lists.png" width="40" title="Lists"> <img src="../images/icons/ovos-skill-schedule.png" width="40" title="Schedules">
@@ -80,7 +80,7 @@ Emkay works around the browser only where it has to. The most important places:
 | has no native libraries | uses small pure-Python stand-ins (e.g. for `rapidfuzz`, `tokenizers`), checked against the real ones |
 | would take minutes to train intents | trains them in GitHub Actions, one job per language; the device loads the result |
 | can't play `http://` streams from an https page | plays music in an `<audio>` element; stations without https say so and OCP tries the next |
-| has no hardware plugin | gets [ovos-phal-plugin-browser](12-plugins.md#the-device): volume, location, power, sensors, camera, kiosk, local only – answered exactly as a device's plugins answer |
+| has no hardware plugin | gets [ovos-phal-plugin-browser](13-plugins.md#the-device): volume, location, power, sensors, camera, kiosk, local only – answered exactly as a device's plugins answer |
 | can't listen on a port | runs the control panel *inside* the worker, with a Service Worker as its network |
 | can't run `pip` | installs pure-Python wheels from PyPI into `~/.local`, through ovos-core's own installer |
 | may only fetch from sites that allow it (CORS) | prefers sources that do – Wikisource for fairy tales, Wikidata for facts |
@@ -95,7 +95,7 @@ The full list, with the reasons, is in the
   control panel changes it as on any device. *"Hey Emkay"* was trained with
   openWakeWord ([hey-emkay-wakeword](https://github.com/emkay-voice/hey-emkay-wakeword)).
 - **Speech to text** is whatever STT plugin OVOS is set to. Emkay's are
-  [Whisper in the browser](12-plugins.md#speech), with a model per language
+  [Whisper in the browser](13-plugins.md#speech), with a model per language
   ([stt-models](https://github.com/emkay-voice/stt-models) – Danish uses the
   national Røst model), or the browser's own recognition.
 - **Speaking** goes through ovos-audio's own steps: dialog transformers, the

@@ -138,8 +138,8 @@ leaves, or when the internet goes.
 
 Nothing is followed until someone does it, nothing is sent out, and a phone
 asleep in a pocket isn't taken for gone – someone counts as gone after ten
-minutes unseen. It is [ovos-PHAL-plugin-network-scanner](12-plugins.md#the-device)
-with its skill, [Network scanner](11-skills.md#home-and-everyday).
+minutes unseen. It is [ovos-PHAL-plugin-network-scanner](13-plugins.md#the-device)
+with its skill, [Network scanner](12-skills.md#home-and-everyday).
 
 ## Emkay and Blocks from the house
 

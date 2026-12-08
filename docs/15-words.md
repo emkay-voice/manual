@@ -1,4 +1,4 @@
-# 14. Words
+# 15. Words
 
 A small dictionary of the words this manual uses.
 
@@ -7,7 +7,7 @@ A small dictionary of the words this manual uses.
 | **Emkay** | OpenVoiceOS in a browser, with the Mark II face. Also: one device running it – "the kitchen Emkay". |
 | **Emkay Home**, **the house** | the house's own OpenVoiceOS, on an always-on machine ([chapter 7](07-emkay-home.md)) |
 | **My Emkay** | one person's Emkays as one assistant, synced ([chapter 6](06-together.md)) |
-| **Emkay Dev** | making skills: **Emkay Blocks** (blocks) and **Emkay Code** (VS Code) ([chapter 13](13-making-skills.md)) |
+| **Emkay Dev** | making skills: **Emkay Blocks** (blocks) and **Emkay Code** (VS Code) ([chapter 14](14-making-skills.md)) |
 | **emkay-voice** | the GitHub organisation, and the author of every Emkay skill and plugin |
 | **OpenVoiceOS**, **OVOS** | the open voice assistant Emkay is built on – Mycroft's successor |
 | **Mycroft** | the open voice assistant OVOS grew out of; the Mark 1 and Mark II were its devices |

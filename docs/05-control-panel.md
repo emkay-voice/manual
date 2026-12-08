@@ -113,4 +113,4 @@ Rules worth knowing:
 The exercise coach, dance and music teachers, **The house** (peers), **Home**
 (the home and its brands), **My devices** (sync), the calendar, the network
 policy, the browser device (sensors, camera), MIDI and more. Each is described
-with its skill or plugin in chapters [11](11-skills.md) and [12](12-plugins.md).
+with its skill or plugin in chapters [12](12-skills.md) and [13](13-plugins.md).

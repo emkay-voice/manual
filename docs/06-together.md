@@ -92,7 +92,7 @@ your library, get skills from the store, and change the skills' settings.
 next time it syncs (every minute, when it is on).
 
 Emkay Blocks and Emkay Code use it too: a finished skill can be sent to a
-chosen Emkay through My Emkay ([chapter 13](13-making-skills.md)).
+chosen Emkay through My Emkay ([chapter 14](14-making-skills.md)).
 
 ### For skills: the bus
 

@@ -91,7 +91,7 @@ said to the Emkay go there too.
 The family calendar, the shopping list and the household's schedules are the
 house's, lent with peers. Your own calendar is yours and follows you with My
 Emkay. *"What are we doing today?"* answers once, from both. More in
-[chapter 11](11-skills.md#home-and-everyday).
+[chapter 12](12-skills.md#home-and-everyday).
 
 ### The house's assistant
 

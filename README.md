@@ -34,13 +34,17 @@ Read it on **[emkay.ai/manual](https://emkay.ai/manual/)** or right here on GitH
 
 - 10. [Privacy you can check](docs/10-privacy.md) – Guardian, the network log and local only
 
+**Learning**
+
+- 11. [Learning with Emkay](docs/11-learning.md) – the teachers: maths, reading, languages, AI and code
+
 **Reference**
 
-- 11. [The skills](docs/11-skills.md) – every skill, with its icon
-- 12. [The plugins](docs/12-plugins.md) – every plugin, with its icon
-- 13. [Making skills](docs/13-making-skills.md) – Emkay Dev, Blocks, Code, the store and the house rules
-- 14. [Words](docs/14-words.md) – a small dictionary
-- 15. [Thanks](docs/15-thanks.md) – to Mycroft, OpenVoiceOS and everything Emkay stands on
+- 12. [The skills](docs/12-skills.md) – every skill, with its icon
+- 13. [The plugins](docs/13-plugins.md) – every plugin, with its icon
+- 14. [Making skills](docs/14-making-skills.md) – Emkay Dev, Blocks, Code, the store and the house rules
+- 15. [Words](docs/15-words.md) – a small dictionary
+- 16. [Thanks](docs/16-thanks.md) – to Mycroft, OpenVoiceOS and everything Emkay stands on
 
 ## Keeping it true
 

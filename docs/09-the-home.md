@@ -147,4 +147,4 @@ Home Assistant through these instead.
 Emkay Blocks has home blocks: *when in the home a door opens*, *turn the
 kitchen off*, *when the humidity of the bathroom goes above 70*. A small
 automation is a small skill – and opened from Emkay Home, Blocks knows the
-house's real names. See [chapter 13](13-making-skills.md).
+house's real names. See [chapter 14](14-making-skills.md).
