@@ -36,7 +36,7 @@ Read it on **[emkay.ai/manual](https://emkay.ai/manual/)** or right here on GitH
 
 **Learning**
 
-- 11. [Learning with Emkay](docs/11-learning.md) – the teachers: maths, reading, languages, AI and code
+- 11. [Learning with Emkay](docs/11-learning.md) – the teachers: school subjects, talks about me and others, safe and calm
 
 **Reference**
 

@@ -16,8 +16,10 @@ The teachers are used in three ways:
 
 > **Status, December 2026:** the teachers are *concepts* – built, released as
 > alphas on PyPI and tried out, but not yet used day to day and not yet in the
-> Emkay store. The exercise coach, the music teacher and the dance teacher are
-> further along.
+> Emkay store. The teachers that talk about religion, rights, the brain and the
+> body are also waiting to be **reviewed** by people who know the field – until
+> then they are for trying out only. The exercise coach, the music teacher and
+> the dance teacher are further along.
 
 ## The teachers
 
@@ -27,7 +29,25 @@ The teachers are used in three ways:
 | <img src="../images/icons/ovos-skill-reading-teacher.png" width="44"> | **[Reading Teacher](https://github.com/emkay-voice/ovos-skill-reading-teacher)** | Learning to read and spell in your own language. It starts with the **sound games** – rhymes, clapping syllables, first and last sounds, blending sounds into words, listening to a story – which need no screen at all (in the car, at bedtime). With a screen: letters, reading words and sentences aloud while Emkay listens, common words, dictation, spelling rules and reading comprehension. |
 | <img src="../images/icons/ovos-skill-language-teacher.png" width="44"> | **[Language Teacher](https://github.com/emkay-voice/ovos-skill-language-teacher)** | *Gloseforhør* – this week's words from school, heard both ways: the word said with the right language's voice and answered in your own, then the other way round, typed. A basic course theme by theme, example sentences, pictures, and *"how do you pronounce squirrel?"*, *"what is egern in English?"* from an offline dictionary. Not tied to Danish and English: a word list knows its two languages. |
 | <img src="../images/icons/ovos-skill-ai-teacher.png" width="44"> | **[AI Teacher](https://github.com/emkay-voice/ovos-skill-ai-teacher)** | Artificial intelligence, privacy and checking sources – with the assistant itself as the textbook. On Emkay the child watches live how it heard them and guessed (the x-ray). Three tracks: how AI works, privacy and life online, and information and knowledge – *is everything online true?* |
-| <img src="../images/icons/blocks.png" width="44"> | **[Code Teacher](https://github.com/emkay-voice/blocks/tree/main/learn)** | Learning to program by programming the assistant itself, in [Emkay Blocks](14-making-skills.md#emkay-blocks): a problem, only the blocks of the step, *Check my solution* – Emkay says the lesson's sentences to your skill and listens for what it answers. Thirteen block lessons (say something, roll a die, remember, a quiz with points, the seven times table …), then the same in Python in [Emkay Code](14-making-skills.md#emkay-code): functions, test sentences and pytest. |
+| <img src="../images/icons/ovos-skill-code-teacher.png" width="44"> | **[Code Teacher](https://github.com/emkay-voice/ovos-skill-code-teacher)** | Programming: what a program is, steps in order, loops, if and else, variables, events, functions and lists – and from 4th grade reading real Python on the screen (*"how many times does Emkay say hi?"*). *"What is a loop?"* gets an answer from the assistant's own world, then *"shall we try it in Emkay Blocks?"* with a QR code that opens the lesson. In [Emkay Blocks](14-making-skills.md#emkay-blocks) the learner then builds it: a problem, only the blocks of the step, *Check my solution* – Emkay says the lesson's sentences to the skill and listens for what it answers. Thirteen block lessons, then the same in Python in [Emkay Code](14-making-skills.md#emkay-code). |
+| <img src="../images/icons/ovos-skill-copyright-teacher.png" width="44"> | **[Copyright Teacher](https://github.com/emkay-voice/ovos-skill-copyright-teacher)** | Who owns what you make, *"may I use it?"*, public domain, the Creative Commons marks and *gratis* vs. *free* – then the four freedoms, copyleft and permissive licences, from GNU to Mycroft, and licence compatibility for developers. *"May I use a CC BY-NC picture on t-shirts I sell?"* is worked out, not looked up, and every answer says where in the world it applies. |
+| <img src="../images/icons/ovos-skill-religion-teacher.png" width="44"> | **[Religion Teacher](https://github.com/emkay-voice/ovos-skill-religion-teacher)** | Religions and worldviews side by side – Judaism, Christianity, Islam, Hinduism, Buddhism and humanism: festivals, symbols, buildings, and the same story in three religions. No religion is put at the centre and none is ranked; it describes, never preaches – *"which religion is the right one?"* – the teacher doesn't choose; it suggests talking about it with your family and others you trust, and never asks about the child's own faith. And the calendar: *"when is Ramadan this year?"* *Not reviewed yet.* |
+
+### Talks: me and the people around me
+
+Some things are not learnt with right and wrong answers. These teachers hold
+**talks**: a few calm sentences and small *"what would you do?"* or *"what do
+you think?"* questions, where the teacher kindly explains whatever the child
+chose – nobody is ever wrong, and only *"talked about"* is kept. They follow
+official sources and will not go in the store until people who work with
+children (and, for the brain teacher, professionals and patient organisations)
+have read them through.
+
+| | Teacher | What it talks about |
+|---|---|---|
+| <img src="../images/icons/ovos-skill-brain-teacher.png" width="44"> | **[Brain Teacher](https://github.com/emkay-voice/ovos-skill-brain-teacher)** | *Me and my brain*: what the brain does, sleep, breaks and moving, feelings, and that all brains are different – then autism and ADHD at a child's level, strengths and what helps, being a good friend. Parts for teenagers, for parents and for adults with their own diagnosis. About **all** brains, so no child is labelled by using it; *"do I have ADHD?"* gets how an assessment goes, never an answer. Built on official Danish sources. |
+| <img src="../images/icons/ovos-skill-rights-teacher.png" width="44"> | **[Rights Teacher](https://github.com/emkay-voice/ovos-skill-rights-teacher)** | Children's rights for children, in four levels: *"my body is mine"*, good and bad secrets and safe grown-ups (4–8); the UN Convention on the Rights of the Child, bullying and where to get help (9–12); rights in society (13–17); and for grown-ups: how to talk about boundaries, and what to do if a child tells you something. |
+| <img src="../images/icons/ovos-skill-body-teacher.png" width="44"> | **[Body Teacher](https://github.com/emkay-voice/ovos-skill-body-teacher)** (working name) | The body, boundaries and families – later puberty and relationships – right for the child's age, as in school (in Denmark the compulsory *sundheds- og seksualundervisning*), following the WHO Europe and UNESCO standards. **Off until a parent turns it on** in the control panel and chooses the highest level; until then it answers nothing about the subject. A draft for internal testing. |
 
 The teacher family started with the ones that get you moving – they teach the same
 way, by showing and doing it with you, and are described in [chapter 12](12-skills.md#teachers-and-music):
@@ -75,6 +95,23 @@ so it works on any OVOS device, not just Emkay, and the board games use it too.
 
 *"Hint"*, *"say it again"*, *"I don't know"* and *"stop"* work in every teacher.
 
+## Safe and calm
+
+**A safety layer in every teacher.** If a child tells something serious – in
+the middle of a maths lesson too – the teacher stays calm and kind (*it was
+good that you told me, and it's not your fault*), never asks questions or
+promises to keep it secret, points to a grown-up the child feels safe with and
+gives the helpline of the child's country, stops the lesson, and keeps nothing
+about it. It can't be turned off, and *"I need help"* works even in a teacher
+that is switched off ([safety.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/safety.md)).
+
+**Calm mode.** Some children need the teachers to be calmer and more
+predictable – children with autism or ADHD, many without any diagnosis, and a
+tired child at the end of the day. A parent turns it on per learner in the
+control panel: short sentences, the same words each time, quiet praise, the
+plan said and shown at the start, how many are left, more time to think – and
+*"I need a break"* works for everyone ([calm.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/calm.md)).
+
 ## For parents and school teachers
 
 **A grade-by-grade map.** Every teacher has a curriculum map: one ladder for all
@@ -96,7 +133,10 @@ They are made from the teachers themselves, so they show what the teacher really
 
 **Seeing how it goes.** *"How am I doing in maths?"* gets a few sentences. The
 [control panel](05-control-panel.md) has a page per teacher with the learners and
-where each of them is, and the whole progress as a PDF for the parents.
+where each of them is, and the whole progress as a PDF for the parents. The
+**staff room** (*lærerværelset*) puts it together: one overview per child with
+a section from every teacher – what has been practised, what is due for review
+and the mistakes that keep coming back – as one PDF ([staffroom.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/staffroom.md)).
 
 <img src="../images/pictures/teachers/progress.svg" alt="Sofie's progress: 25 steps mastered, 78 % right, a bar per topic" width="560">
 
@@ -130,9 +170,10 @@ language is content, not code.
 <img src="../images/icons/ovos-teacher-core.png" width="44"> **[ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core)**
 is a shared library for OpenVoiceOS teacher skills. It holds everything a
 teacher needs that is not the school subject itself – the lesson, quick
-practice, homework help, the quiz and the demo; the levels and the curriculum
+practice, homework help, the quiz, the demo and the talk; the levels and the curriculum
 maps (YAML); moving up and down and the reviews; the learners; the board; the
-progress report; the shared control-panel page and test helpers. So a new
+progress report and the staff room; the safety layer and calm mode; the shared
+control-panel page and test helpers. So a new
 teacher is **engines plus content**: an engine makes one kind of problem, with
 its levels, worked steps, hints and typical mistakes, and checks an answer –
 right, wrong or *nearly*. It is light, pure Python, so it runs on small devices
@@ -151,7 +192,7 @@ with their own credits:
 | [ovos-teacher-data-tatoeba](https://github.com/emkay-voice/ovos-teacher-data-tatoeba) | short example sentences with their translations, from Tatoeba (CC BY 2.0 FR) |
 | [ovos-teacher-data-pictures](https://github.com/emkay-voice/ovos-teacher-data-pictures) | about 1,900 small pictures (Twemoji) with their names, 1 MB, shared by Emkay's teachers and games (CC BY 4.0) |
 
-The Code Teacher lives in Emkay Blocks instead: its lessons are data and its
+The Code Teacher's hands-on part lives in Emkay Blocks: its lessons are data and its
 test runner knows nothing of Blockly, so Emkay Code uses the same lessons, and
 CI checks that every lesson's model solution passes its own tests – and that
 the wrong ones don't ([blocks/learn](https://github.com/emkay-voice/blocks/blob/main/learn/README.md)).
