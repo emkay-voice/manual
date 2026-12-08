@@ -122,14 +122,25 @@ as *practical* or *oral* goals. The map is the teacher's own reading of what
 children of each age usually learn – **it is not an official national
 curriculum**, and it says so.
 
-**Guides to check it by.** The Maths and Reading Teachers each have a guide for
-teachers and parents – every topic with its levels, a worked example, the boards
-exactly as Emkay shows them, and the curriculum map – in the repo and as a PDF:
-[the maths guide](https://github.com/emkay-voice/ovos-skill-math-teacher/blob/main/docs/guide/README.md)
-([PDF](https://github.com/emkay-voice/ovos-skill-math-teacher/blob/main/docs/guide/emkay-maths-teacher-guide.pdf)) and
-[the reading guide](https://github.com/emkay-voice/ovos-skill-reading-teacher/blob/main/docs/guide/README.md)
-([PDF](https://github.com/emkay-voice/ovos-skill-reading-teacher/blob/main/docs/guide/emkay-reading-teacher-guide.pdf)).
-They are made from the teachers themselves, so they show what the teacher really does.
+**Guides to check it by.** Most of the teachers have a guide for teachers and
+parents, in the repo and as a PDF: what the teacher is and is not, how a lesson
+or a talk goes, every topic with the boards exactly as Emkay shows them, and the
+curriculum map. They are made from the teachers themselves, so they show what
+the teacher really says and does. The guides for the teachers that are not
+reviewed yet say so, and are also what the reviewers read.
+
+| Guide | | What else is in it |
+|---|---|---|
+| [Maths Teacher](https://github.com/emkay-voice/ovos-skill-math-teacher/blob/main/docs/guide/README.md) | [PDF](https://github.com/emkay-voice/ovos-skill-math-teacher/blob/main/docs/guide/emkay-maths-teacher-guide.pdf) | every topic with its levels and a worked example, homework help, and a sample progress report |
+| [Reading Teacher](https://github.com/emkay-voice/ovos-skill-reading-teacher/blob/main/docs/guide/README.md) | [PDF](https://github.com/emkay-voice/ovos-skill-reading-teacher/blob/main/docs/guide/emkay-reading-teacher-guide.pdf) | every game with its levels, the boards, and the questions it answers |
+| [AI Teacher](https://github.com/emkay-voice/ovos-skill-ai-teacher/blob/main/docs/guide/README.md) | [PDF](https://github.com/emkay-voice/ovos-skill-ai-teacher/blob/main/docs/guide/emkay-ai-teacher-guide.pdf) | the x-ray and the live demos on a big screen, a lesson plan per level with discussion questions, and worksheets with the key |
+| [Copyright Teacher](https://github.com/emkay-voice/ovos-skill-copyright-teacher/blob/main/docs/guide/README.md) | [PDF](https://github.com/emkay-voice/ovos-skill-copyright-teacher/blob/main/docs/guide/emkay-copyright-teacher-guide.pdf) | a lesson as it really goes, lesson plans, and every topic |
+| [Religion Teacher](https://github.com/emkay-voice/ovos-skill-religion-teacher/blob/main/docs/guide/README.md) | [PDF](https://github.com/emkay-voice/ovos-skill-religion-teacher/blob/main/docs/guide/emkay-religion-teacher-guide.pdf) | the comparison table, the calendar, and the questions it answers |
+| [Brain Teacher](https://github.com/emkay-voice/ovos-skill-brain-teacher/blob/main/docs/guide/README.md) | [PDF](https://github.com/emkay-voice/ovos-skill-brain-teacher/blob/main/docs/guide/en/brain-teacher-guide.pdf) | every talk sentence by sentence with its source, the parts for grown-ups, and the review sheet – also [in Danish](https://github.com/emkay-voice/ovos-skill-brain-teacher/blob/main/docs/guide/da/README.md) |
+| [Rights Teacher](https://github.com/emkay-voice/ovos-skill-rights-teacher/blob/main/docs/guide/README.md) | [PDF](https://github.com/emkay-voice/ovos-skill-rights-teacher/blob/main/docs/guide/emkay-rights-teacher-guide.pdf) | how a talk goes, every topic, and the facts with their sources |
+| [Body Teacher](https://github.com/emkay-voice/ovos-skill-body-teacher/blob/main/docs/guide/README.md) | [PDF](https://github.com/emkay-voice/ovos-skill-body-teacher/blob/main/docs/guide/emkay-body-teacher-guide.pdf) | turning it on, a lesson word for word, the safety layer, and talking with your child yourself |
+
+The Language and Code Teachers don't have a guide yet.
 
 **Seeing how it goes.** *"How am I doing in maths?"* gets a few sentences. The
 [control panel](05-control-panel.md) has a page per teacher with the learners and
