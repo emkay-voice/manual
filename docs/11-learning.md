@@ -15,11 +15,12 @@ The teachers are used in three ways:
 - **Thorough answers** – *"what is a denominator?"*, *"what rhymes with cat?"*, *"do you send what I say to anyone?"*: asked of the assistant at any time, the teacher answers before Wikipedia and the calculator do – a teacher's answer, then *"shall I show you how?"*.
 
 > **Status, December 2026:** the teachers are *concepts* – built, released as
-> alphas on PyPI and tried out, but not yet used day to day and not yet in the
-> Emkay store. The teachers that talk about religion, rights, the brain and the
-> body are also waiting to be **reviewed** by people who know the field – until
-> then they are for trying out only. The exercise coach, the music teacher and
-> the dance teacher are further along.
+> alphas on PyPI and tried out, but not yet used day to day. Most of them are
+> in the Emkay store. The teachers that talk about religion, rights, the brain
+> and the body, and the Cooking Teacher's kitchen safety and nutrition, are
+> also waiting to be **reviewed** by people who know the field. Until then
+> they are for trying out only, and the store marks them *not reviewed yet*.
+> The exercise coach, the music teacher and the dance teacher are further along.
 
 ## The teachers
 
@@ -32,6 +33,7 @@ The teachers are used in three ways:
 | <img src="../images/icons/ovos-skill-code-teacher.png" width="44"> | **[Code Teacher](https://github.com/emkay-voice/ovos-skill-code-teacher)** | Programming: what a program is, steps in order, loops, if and else, variables, events, functions and lists – and from 4th grade reading real Python on the screen (*"how many times does Emkay say hi?"*). *"What is a loop?"* gets an answer from the assistant's own world, then *"shall we try it in Emkay Blocks?"* with a QR code that opens the lesson. In [Emkay Blocks](14-making-skills.md#emkay-blocks) the learner then builds it: a problem, only the blocks of the step, *Check my solution* – Emkay says the lesson's sentences to the skill and listens for what it answers. Thirteen block lessons, then the same in Python in [Emkay Code](14-making-skills.md#emkay-code). |
 | <img src="../images/icons/ovos-skill-copyright-teacher.png" width="44"> | **[Copyright Teacher](https://github.com/emkay-voice/ovos-skill-copyright-teacher)** | Who owns what you make, *"may I use it?"*, public domain, the Creative Commons marks and *gratis* vs. *free* – then the four freedoms, copyleft and permissive licences, from GNU to Mycroft, and licence compatibility for developers. *"May I use a CC BY-NC picture on t-shirts I sell?"* is worked out, not looked up, and every answer says where in the world it applies. |
 | <img src="../images/icons/ovos-skill-religion-teacher.png" width="44"> | **[Religion Teacher](https://github.com/emkay-voice/ovos-skill-religion-teacher)** | Religions and worldviews side by side – Judaism, Christianity, Islam, Hinduism, Buddhism and humanism: festivals, symbols, buildings, and the same story in three religions. No religion is put at the centre and none is ranked; it describes, never preaches – *"which religion is the right one?"* – the teacher doesn't choose; it suggests talking about it with your family and others you trust, and never asks about the child's own faith. And the calendar: *"when is Ramadan this year?"* *Not reviewed yet.* |
+| <img src="../images/icons/ovos-skill-cooking-teacher.png" width="44"> | **[Cooking Teacher](https://github.com/emkay-voice/ovos-skill-cooking-teacher)** | Cooking with a grown-up: safe in the kitchen (knives, the hob, a fat fire), clean hands and raw meat, the food groups, measuring and converting (*"how many teaspoons are in a tablespoon?"*), the knife and the whisk – and then cooking a real recipe together, step by step, with the [Recipe Helper's](12-skills.md#teachers-and-music) cookbooks: *"let's make pancakes together"*. *"How much protein is in an egg?"* is answered per 100 g and per piece from the national food table nearest your language (Sweden, Norway, the UK, France) or the USDA's, always saying where the numbers are from. The safety advice is the country's own food agency's. *Not reviewed yet* – the safety and nutrition texts, and 12 of its 14 languages, which were translated without a native speaker. |
 
 ### Talks: me and the people around me
 
@@ -39,9 +41,9 @@ Some things are not learnt with right and wrong answers. These teachers hold
 **talks**: a few calm sentences and small *"what would you do?"* or *"what do
 you think?"* questions, where the teacher kindly explains whatever the child
 chose – nobody is ever wrong, and only *"talked about"* is kept. They follow
-official sources and will not go in the store until people who work with
-children (and, for the brain teacher, professionals and patient organisations)
-have read them through.
+official sources, and until people who work with children (and, for the brain
+teacher, professionals and patient organisations) have read them through, the
+store marks them *not reviewed yet*.
 
 | | Teacher | What it talks about |
 |---|---|---|
@@ -140,7 +142,7 @@ reviewed yet say so, and are also what the reviewers read.
 | [Rights Teacher](https://github.com/emkay-voice/ovos-skill-rights-teacher/blob/main/docs/guide/README.md) | [PDF](https://github.com/emkay-voice/ovos-skill-rights-teacher/blob/main/docs/guide/emkay-rights-teacher-guide.pdf) | how a talk goes, every topic, and the facts with their sources |
 | [Body Teacher](https://github.com/emkay-voice/ovos-skill-body-teacher/blob/main/docs/guide/README.md) | [PDF](https://github.com/emkay-voice/ovos-skill-body-teacher/blob/main/docs/guide/emkay-body-teacher-guide.pdf) | turning it on, a lesson word for word, the safety layer, and talking with your child yourself |
 
-The Language and Code Teachers don't have a guide yet.
+The Language, Code and Cooking Teachers don't have a guide yet.
 
 **Seeing how it goes.** *"How am I doing in maths?"* gets a few sentences. The
 [control panel](05-control-panel.md) has a page per teacher with the learners and

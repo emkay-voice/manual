@@ -25,7 +25,7 @@ The skills that are about Emkay and the device – the Emkay-family icons with t
 
 ## Teachers and music
 
-Emkay talks you through something, shows it on the screen and plays music along. The school teachers – maths, reading, languages, AI, code, copyright and religion, and the talks about the brain, rights and the body – and how they teach have a chapter of their own: [chapter 11](11-learning.md). The *teacher* icons: dark navy with colour. The exercise coach is the reference skill for how an emkay-voice skill should be made.
+Emkay talks you through something, shows it on the screen and plays music along. The school teachers – maths, reading, languages, AI, code, copyright, religion and cooking, and the talks about the brain, rights and the body – and how they teach have a chapter of their own: [chapter 11](11-learning.md). The *teacher* icons: dark navy with colour. The exercise coach is the reference skill for how an emkay-voice skill should be made.
 
 | | Skill | What it does |
 |---|---|---|
@@ -36,6 +36,7 @@ Emkay talks you through something, shows it on the screen and plays music along.
 | <img src="../images/icons/ovos-skill-code-teacher.png" width="44"> | **[Code Teacher](https://github.com/emkay-voice/ovos-skill-code-teacher)** | Programming by voice – loops, if, variables, functions, reading Python – and the lesson opened in Emkay Blocks ([chapter 11](11-learning.md)). *Concept.* |
 | <img src="../images/icons/ovos-skill-copyright-teacher.png" width="44"> | **[Copyright Teacher](https://github.com/emkay-voice/ovos-skill-copyright-teacher)** | Copyright, licences and free software: *"may I use it?"*, Creative Commons, gratis vs. free ([chapter 11](11-learning.md)). *Concept.* |
 | <img src="../images/icons/ovos-skill-religion-teacher.png" width="44"> | **[Religion Teacher](https://github.com/emkay-voice/ovos-skill-religion-teacher)** | Religions and worldviews side by side – festivals, symbols, stories – describing, never preaching ([chapter 11](11-learning.md)). *Concept, not reviewed.* |
+| <img src="../images/icons/ovos-skill-cooking-teacher.png" width="44"> | **[Cooking Teacher](https://github.com/emkay-voice/ovos-skill-cooking-teacher)** | Safe in the kitchen, clean hands, the food groups, measuring – and a recipe from the Recipe Helper cooked together, step by step ([chapter 11](11-learning.md)). *Concept, not reviewed.* |
 | <img src="../images/icons/ovos-skill-brain-teacher.png" width="44"> | **[Brain Teacher](https://github.com/emkay-voice/ovos-skill-brain-teacher)** | *Me and my brain* – sleep, feelings, all brains are different, autism and ADHD at a child's level ([chapter 11](11-learning.md#talks-me-and-the-people-around-me)). *Concept, not reviewed.* |
 | <img src="../images/icons/ovos-skill-rights-teacher.png" width="44"> | **[Rights Teacher](https://github.com/emkay-voice/ovos-skill-rights-teacher)** | Children's rights for children: my body is mine, secrets, safe grown-ups, the UN Convention ([chapter 11](11-learning.md#talks-me-and-the-people-around-me)). *Concept, not reviewed.* |
 | <img src="../images/icons/ovos-skill-body-teacher.png" width="44"> | **[Body Teacher](https://github.com/emkay-voice/ovos-skill-body-teacher)** | The body, boundaries and families, as in school – off until a parent turns it on ([chapter 11](11-learning.md#talks-me-and-the-people-around-me)). *Draft.* |
