@@ -5,6 +5,8 @@ This turns it into plain HTML pages in Emkay's look, in site/:
 
     site/index.html          README.md (the contents)
     site/<chapter>.html      docs/<chapter>.md
+    site/terminal-<cmd>.html docs/terminal/<cmd>.md (Emkay Terminal's man pages,
+                             opened as a popup from chapter 15)
     site/images/             images/, copied
 
 Links between chapters (docs/x.md, x.md, ../README.md) become links between
@@ -73,6 +75,15 @@ hr { border:0; border-top:1px solid var(--line); margin:30px 0; }
 .pager a.next { text-align:right; }
 .langnote { background:#0c1a26; border:1px solid #1f3a52; border-radius:12px; padding:10px 14px; font-size:15px; margin:0 0 6px; }
 footer { color:var(--muted); font-size:14px; margin-top:40px; }
+dialog.man { background:var(--bg); color:var(--ink); border:1px solid var(--line); border-radius:16px;
+             width:min(860px, 94vw); max-height:88vh; padding:0; overflow:hidden; }
+dialog.man::backdrop { background:rgba(0,0,0,.65); }
+dialog.man .bar { display:flex; justify-content:space-between; align-items:center; gap:12px;
+                  padding:10px 16px; background:var(--card); border-bottom:1px solid var(--line); font-size:14px; }
+dialog.man .bar button { background:none; border:0; color:var(--soft); font-size:22px; cursor:pointer; line-height:1; }
+dialog.man .body { padding:4px 26px 22px; overflow:auto; max-height:calc(88vh - 48px); }
+dialog.man h1 { font-size:28px; }
+dialog.man h2 { font-size:15px; letter-spacing:.08em; border:0; margin:22px 0 6px; color:var(--accent); }
 @media (max-width:860px) {
   .wrap { grid-template-columns:1fr; gap:0; }
   nav.toc { position:static; max-height:none; padding-bottom:0; }
@@ -111,6 +122,47 @@ NOTE_JS = """<script>
 </script>"""
 
 
+# Emkay Terminal's man pages (chapter 15) open in a popup; the page itself is
+# there too, for a link, a new tab or a browser without JavaScript.
+MAN_JS = """<script>
+(function () {
+  var box;
+  function show(href) {
+    fetch(href).then(function (r) { return r.text(); }).then(function (text) {
+      var doc = new DOMParser().parseFromString(text, "text/html");
+      var main = doc.querySelector("main");
+      main.querySelectorAll("footer, .pager, .langnote, hr, hr ~ p").forEach(function (e) { e.remove(); });
+      if (!box) {
+        box = document.createElement("dialog");
+        box.className = "man";
+        box.innerHTML = '<div class="bar"><a class="page">Open as a page</a><button type="button" aria-label="Close">×</button></div><div class="body"></div>';
+        box.querySelector("button").onclick = function () { box.close(); };
+        box.addEventListener("click", function (e) { if (e.target === box) box.close(); });
+        document.body.appendChild(box);
+      }
+      box.querySelector(".page").href = href;
+      box.querySelector(".body").innerHTML = main.innerHTML;
+      box.querySelector(".body").scrollTop = 0;
+      if (!box.open) box.showModal();
+    }).catch(function () { location.href = href; });
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="terminal-"]');
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button || !window.fetch || !window.HTMLDialogElement) return;
+    if (a.classList.contains("page")) return;
+    e.preventDefault();
+    show(a.getAttribute("href"));
+  });
+})();
+</script>"""
+
+
+def man_pages():
+    """Emkay Terminal's man pages: (markdown path, page name, title)."""
+    folder = ROOT / "docs" / "terminal"
+    return [(p, f"terminal-{p.stem}.html", p.stem) for p in sorted(folder.glob("*.md"))] if folder.exists() else []
+
+
 def chapters():
     """The chapters in order: (markdown path, page name, title)."""
     out = []
@@ -125,7 +177,14 @@ def fix_links(text):
     text = text.replace("../images/", "images/")
     text = re.sub(r"\]\((?:\.\./)?README\.md(#[^)]*)?\)", r"](index.html\1)", text)
     text = re.sub(r'(\]\(|href=")(?:docs/)?(\d\d-[a-z0-9-]+)\.md', r"\1\2.html", text)
+    text = re.sub(r"\]\((?:docs/)?terminal/([a-z0-9_+-]+)\.md\)", r"](terminal-\1.html)", text)
     return text
+
+
+def fix_man_links(text):
+    """A man page's links: to the others beside it, and back to its chapter."""
+    text = text.replace("](../15-terminal.md)", "](15-terminal.html)")
+    return re.sub(r"\]\(([a-z0-9_+-]+)\.md\)", r"](terminal-\1.html)", text)
 
 
 def page(title, body, here, pages, prev=None, nxt=None):
@@ -164,6 +223,7 @@ def page(title, body, here, pages, prev=None, nxt=None):
 </main>
 </div>
 {NOTE_JS % json.dumps(LANG_NOTE, ensure_ascii=False)}
+{MAN_JS}
 </body>
 </html>
 """
@@ -192,6 +252,11 @@ def main():
         nxt = pages[i + 1] if i + 1 < len(pages) else None
         body = render(path.read_text(encoding="utf-8"))
         (SITE / name).write_text(page(title, body, name, nav, prev, nxt), encoding="utf-8")
+    terminal = next((n for _, n, _ in pages if n.startswith("15-")), None)
+    man = man_pages()
+    for path, name, cmd in man:
+        body = render(fix_man_links(path.read_text(encoding="utf-8")))
+        (SITE / name).write_text(page(f"{cmd} – Emkay Terminal", body, terminal, nav), encoding="utf-8")
 
     # Every local link and picture must exist.
     missing = []
@@ -204,7 +269,7 @@ def main():
     if missing:
         print("Missing:\n  " + "\n  ".join(missing))
         sys.exit(1)
-    print(f"Built {len(pages) + 1} pages in {SITE}")
+    print(f"Built {len(pages) + 1} pages and {len(man)} man pages in {SITE}")
 
 
 if __name__ == "__main__":
