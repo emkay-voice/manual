@@ -133,7 +133,7 @@ below is made from the terminal's own words (see *Keeping it true* at the end).
 | `ls-skills` | the installed skills | `ls-skills` |
 | `ologs` (`ovos-logs`) | the logs (-f keeps following) | `ologs` |
 | `ovos-commands` | what you can say to each skill | `ovos-commands` |
-| `ovos-config` | show, get or set a setting | `ovos-config show` |
+| `ovos-config` | show, get, set or check the settings | `ovos-config show` |
 | `ovos-listen` | listen, as after the wake word | `ovos-listen` |
 | `ovos-say-to` | a sentence to the assistant, as if it were spoken | `ovos-say-to "what time is it"` |
 | `ovos-speak` | the assistant says it | `ovos-speak "Hello there"` |
@@ -295,6 +295,18 @@ pull request.
 
 A skill from GitHub works the same way: `git clone github.com/owner/repo`,
 change it, `emkay skills load .`.
+
+### Settings files: mycroft.conf
+
+`nano ~/.config/mycroft/mycroft.conf` changes your own settings. They are
+kept like everything in `~/.config`, so they are still there after a restart.
+JSON is easy to break with a missing comma, so nano checks the file when you
+save it: it says where the problem is in plain words, goes there and asks
+before saving it anyway. **Alt+Y** shows the file as YAML, which is easier to
+type, and **Alt+J** shows it as JSON again – it is always saved as JSON.
+`ovos-config check` checks every layer of mycroft.conf. Should a broken file
+slip through anyway, Emkay keeps it as `mycroft.conf.broken` and tells you,
+instead of writing over it.
 
 ## Making your own commands
 
