@@ -80,23 +80,28 @@ below is made from the terminal's own words (see *Keeping it true* at the end).
 
 | Command | What it does | For example |
 |---|---|---|
+| [`basename`](terminal/basename.md) | the last part of a path | `basename /opt/emkay/skills/hello/__init__.py .py` |
 | [`cat`](terminal/cat.md) | show a file | `cat notes.txt` |
 | [`cd`](terminal/cd.md) | go to a folder | `cd /opt/emkay/skills` |
+| [`chmod`](terminal/chmod.md) | make a file runnable (+x), or not | `chmod +x hello.sh && ./hello.sh` |
 | [`cp`](terminal/cp.md) | copy | `cp notes.txt notes-copy.txt` |
+| [`dirname`](terminal/dirname.md) | the folder part of a path | `dirname /opt/emkay/skills/hello/__init__.py` |
 | [`download`](terminal/download.md) | download a file to this device | `download notes.txt` |
 | [`file`](terminal/file.md) | what kind of file | `file *` |
 | [`find`](terminal/find.md) | find files by name | `find . -name '*.dialog'` |
 | [`less`](terminal/less.md) (`more`) | read a file a page at a time | `less /opt/emkay/skills/<skill>/__init__.py` |
 | [`ls`](terminal/ls.md) | list a folder | `ls` |
 | [`mkdir`](terminal/mkdir.md) | make a folder | `mkdir projects` |
-| [`mount`](terminal/mount.md) (`myfolder`) | My folder: a folder from this device, under /mnt | `mount` |
+| [`mount`](terminal/mount.md) | what is mounted; -p mounts a folder from this device | `mount` |
 | [`mv`](terminal/mv.md) | move or rename | `mv old-name.txt new-name.txt` |
+| [`myfolder`](terminal/myfolder.md) | mount a folder from this device (as mount -p) | `myfolder` |
 | [`nano`](terminal/nano.md) (`edit`) | edit a file | `nano notes.txt` |
 | [`pwd`](terminal/pwd.md) | the folder you are in | `pwd` |
 | [`rm`](terminal/rm.md) | remove | `rm notes-copy.txt` |
 | [`stat`](terminal/stat.md) | about a file | `stat notes.txt` |
 | [`touch`](terminal/touch.md) | make an empty file | `touch notes.txt` |
 | [`tree`](terminal/tree.md) | a folder as a tree | `tree` |
+| [`umount`](terminal/umount.md) (`unmount`) | take a mounted folder away again | `umount /mnt/my-skills` |
 | [`upload`](terminal/upload.md) | upload files from this device | `upload` |
 
 #### Text
@@ -108,13 +113,16 @@ below is made from the terminal's own words (see *Keeping it true* at the end).
 | [`cut`](terminal/cut.md) | pick columns | `cut -d , -f 1 people.csv` |
 | [`diff`](terminal/diff.md) | compare two files | `diff old.txt new.txt` |
 | [`echo`](terminal/echo.md) | write some text | `echo Hello` |
+| [`expr`](terminal/expr.md) | count: expr 6 \* 7 | `expr 6 \* 7` |
 | [`grep`](terminal/grep.md) | lines with a word or pattern | `grep hello *.dialog` |
 | [`head`](terminal/head.md) | the first lines | `head notes.txt` |
 | [`jq`](terminal/jq.md) | pick things out of JSON | `jq .lang settings.json` |
 | [`nl`](terminal/nl.md) | number the lines | `nl notes.txt` |
 | [`paste`](terminal/paste.md) (`pbpaste`) | what is on the clipboard | `paste` |
+| [`printf`](terminal/printf.md) | write with a format: %s %d \n | `printf '%s has %d skills\n' Emkay 43` |
 | [`rev`](terminal/rev.md) | lines backwards | `echo emkay &#124; rev` |
 | [`sed`](terminal/sed.md) | replace text (s/old/new/g) | `sed 's/Hello/Hi/' hello.dialog` |
+| [`seq`](terminal/seq.md) | count: seq 5, seq 2 10, seq 0 5 100 | `seq 5` |
 | [`sort`](terminal/sort.md) | sort lines | `sort names.txt` |
 | [`tail`](terminal/tail.md) | the last lines (-f keeps following) | `tail -n 20 notes.txt` |
 | [`tee`](terminal/tee.md) | write to a file and pass it on | `ologs &#124; tee log.txt` |
@@ -133,6 +141,7 @@ below is made from the terminal's own words (see *Keeping it true* at the end).
 | Command | What it does | For example |
 |---|---|---|
 | [`docs-community`](terminal/docs-community.md) (`docs-messages`, `docs-technical`) | where OpenVoiceOS' docs are | `docs-community` |
+| [`journalctl`](terminal/journalctl.md) | the OVOS services' logs (-u one, -f follows) | `journalctl -u ovos-core` |
 | [`ls-skills`](terminal/ls-skills.md) | the installed skills | `ls-skills` |
 | [`ologs`](terminal/ologs.md) (`ovos-logs`) | the logs (-f keeps following) | `ologs` |
 | [`ovos-commands`](terminal/ovos-commands.md) | what you can say to each skill | `ovos-commands` |
@@ -158,6 +167,7 @@ below is made from the terminal's own words (see *Keeping it true* at the end).
 | [`cal`](terminal/cal.md) | a calendar | `cal` |
 | [`date`](terminal/date.md) | the date and time | `date` |
 | [`df`](terminal/df.md) | storage | `df` |
+| [`dmesg`](terminal/dmesg.md) | how the machine started (-w keeps following) | `dmesg` |
 | [`du`](terminal/du.md) | how much each folder takes | `du -sh *` |
 | [`free`](terminal/free.md) (`mem`) | memory | `free -h` |
 | [`hostname`](terminal/hostname.md) | the machine's name | `hostname` |
@@ -167,7 +177,7 @@ below is made from the terminal's own words (see *Keeping it true* at the end).
 | [`reboot`](terminal/reboot.md) | start the assistant again | `reboot` |
 | [`systemctl`](terminal/systemctl.md) | the services | `systemctl status` |
 | [`top`](terminal/top.md) | live: memory, the bus, the busiest messages | `top` |
-| [`uname`](terminal/uname.md) | what it runs on | `uname -a` |
+| [`uname`](terminal/uname.md) | what it runs on (-a: everything) | `uname` |
 | [`uptime`](terminal/uptime.md) | how long it has run | `uptime` |
 | [`whoami`](terminal/whoami.md) | who you are | `whoami` |
 
@@ -194,19 +204,30 @@ below is made from the terminal's own words (see *Keeping it true* at the end).
 
 | Command | What it does | For example |
 |---|---|---|
+| `[` | check something (as test) | `if [ -d ~/hello ]; then echo cloned; fi` |
 | [`alias`](terminal/alias.md) | a short name for a command | `alias ll='ls -l'` |
 | [`autostart`](terminal/autostart.md) | run a script when the assistant starts | `autostart on` |
+| [`break`](terminal/break.md) | leave a loop | `for f in *; do [ -d "$f" ] && break; done` |
 | [`clear`](terminal/clear.md) | clear the screen | `clear` |
+| [`continue`](terminal/continue.md) | on to the loop's next turn | `for i in $(seq 5); do [ $i = 3 ] && continue; echo $i; done` |
 | [`env`](terminal/env.md) (`printenv`) | the variables | `env` |
 | [`exit`](terminal/exit.md) (`logout`) | close the terminal | `exit` |
 | [`export`](terminal/export.md) | set a variable | `export NAME=Emkay` |
+| [`false`](terminal/false.md) | fail (exit status 1) | `false &#124;&#124; echo it failed` |
 | [`help`](terminal/help.md) (`ovos-help`) | show the commands | `help` |
 | [`history`](terminal/history.md) | the commands typed before | `history` |
+| [`local`](terminal/local.md) | a variable in a function | `greet() { local who=$1; echo "hi $who"; }` |
 | [`man`](terminal/man.md) | help for a command | `man ls` |
+| [`read`](terminal/read.md) | read a line into a variable | `read -p 'Your name? ' name; echo "Hi $name"` |
+| [`return`](terminal/return.md) | leave a function | `is_big() { [ $1 -gt 10 ]; return; }` |
+| [`set`](terminal/set.md) | show the variables | `set &#124; grep HOME` |
 | [`sh`](terminal/sh.md) (`bash`) | run a script (cd and export in it don't stay) | `sh my-script.sh` |
+| [`shift`](terminal/shift.md) | move the script's arguments one on | `shift; echo "the rest: $@"` |
 | [`sleep`](terminal/sleep.md) | wait a while | `sleep 5` |
 | [`source`](terminal/source.md) (`.`) | run a script here (cd, export and alias stay) | `source ~/.emkayrc` |
+| [`test`](terminal/test.md) | check something: a file, a word, a number | `test -f notes.txt && echo there` |
 | [`time`](terminal/time.md) | how long a command takes | `time ls -R /opt/emkay/skills` |
+| [`true`](terminal/true.md) | succeed (exit status 0) | `while true; do date; sleep 1; done` |
 | [`unalias`](terminal/unalias.md) | remove a short name | `unalias ll` |
 | [`unset`](terminal/unset.md) | remove a variable | `unset NAME` |
 | [`watch`](terminal/watch.md) | run a command again and again | `watch -n 5 emkay status` |
@@ -243,9 +264,19 @@ A few of them, a little closer:
   forum, `emkay debug | pastebin` puts it on paste.gg – cleaned the same way,
   asked first, gone after 7 days – and puts the link on the clipboard.
 - **The clipboard and your files** – `clip` and `paste`, `download`, `upload`,
-  and `mount`, which puts a real folder from your computer under `/mnt`.
-- **Scripts** – `sh`, `source`, `~/.emkayrc` when the terminal opens, and
-  `autostart`, a script of your own each time the assistant starts.
+  and `mount -p` (or `myfolder`), which puts a real folder from your computer
+  under `/mnt`; `umount` takes it away again.
+- **An almost real system** – `cat /etc/os-release`, `/proc/meminfo`,
+  `uname -a`, `mount` (what is mounted), `dmesg` (how Emkay started) and
+  `journalctl -u ovos-core -f`: OVOS' logs are in `~/.local/state/mycroft`,
+  where they are on any OVOS.
+- **Programs you install** – `pip install ovos-tui-client`, then `ovos-tui`:
+  a program a package installs is a command, and a Textual app gets the whole
+  window.
+- **Scripts** – as sh has them: `if`, `for`, `while`, `case`, functions,
+  `$( … )` and `$(( … ))`, `test` and `[ … ]`. `chmod +x hello.sh` and
+  `./hello.sh` runs one; `sh`, `source`, `~/.emkayrc` when the terminal opens,
+  and `autostart`, a script of your own each time the assistant starts.
 
 <img src="../images/pictures/terminal-say-to.svg" alt="ovos-say-to &quot;what time is it&quot;: the skill that answered and what it said, then emkay status" width="640">
 

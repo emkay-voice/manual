@@ -7,7 +7,7 @@ Also: `bash`
 ## SYNOPSIS
 
 ```
-sh <file> [arguments…]
+sh <file> [arguments…] | sh -c "commands"
 ```
 
 ## DESCRIPTION
