@@ -99,7 +99,7 @@ room (auto volume, good manners) also stay on the device – the menu says so.
 
 ### ⚙ Emkay's settings
 
-<img src="../images/pictures/settings-menu.jpg" alt="Emkay's settings: sound with microphone and speaker, screen, skill store, control panel and About Emkay" width="300" align="right">
+<img src="../images/pictures/settings-menu.jpg" alt="Emkay's settings: connections (My Emkay, the house), sound with microphone and speaker, screen with the face, skill store, control panel, About Emkay and the backup line" width="300" align="right">
 
 - **Connections** – **My Emkay** (your Emkays as one) and **The house**
   (borrow the lights and more from the house's devices). Joining is as easy as
