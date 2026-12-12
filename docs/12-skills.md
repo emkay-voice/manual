@@ -159,8 +159,12 @@ with a manager, [ovos-PHAL-plugin-calendar](https://github.com/emkay-voice/ovos-
 and sources as plugins: your own (`my`, on the device – or on all your Emkays with
 [ovos-calendar-plugin-sync](https://github.com/emkay-voice/ovos-calendar-plugin-sync)), what
 ovos-skill-alerts holds, calendar addresses (ICS: the school, the bin collection – 
-[ovos-calendar-plugin-ics](https://github.com/emkay-voice/ovos-calendar-plugin-ics)), and later Home Assistant,
-CalDAV, Google and Microsoft. The family's calendars are the house's, lent to the Emkays with peers.
+[ovos-calendar-plugin-ics](https://github.com/emkay-voice/ovos-calendar-plugin-ics)),
+a CalDAV server such as Nextcloud, iCloud or Fastmail
+([ovos-calendar-plugin-caldav](https://github.com/emkay-voice/ovos-calendar-plugin-caldav)),
+and Home Assistant's calendars and to-do lists – and with them whatever Home Assistant brings, like Google,
+Microsoft 365, Todoist and Bring!
+([ovos-calendar-plugin-homeassistant](https://github.com/emkay-voice/ovos-calendar-plugin-homeassistant)). The family's calendars are the house's, lent to the Emkays with peers.
 A child's Emkay can see the family calendar and add to the shopping list without moving appointments, if the house says so.
 
 ## Also in Emkay – skills by others
@@ -185,13 +189,12 @@ ovos-installer gets. Thank you to their authors ([chapter 16](16-thanks.md)).
 | [ovos-skill-naptime](https://pypi.org/project/ovos-skill-naptime/) | OpenVoiceOS | *"go to sleep"* – stop listening until woken |
 | [ovos-skill-fallback-unknown](https://pypi.org/project/ovos-skill-fallback-unknown/) | OpenVoiceOS | what Emkay says when nobody understood |
 | [ovos-skill-homescreen](https://pypi.org/project/ovos-skill-homescreen/) | OpenVoiceOS | the home screen with the clock |
-| [ovos-skill-ovosblog](https://pypi.org/project/ovos-skill-ovosblog/) | andlo | reads the OpenVoiceOS blog aloud (a reading provider) |
 
 Many more – by many authors – are in the [Emkay store](https://store.emkay.ai), which shows every OVOS skill that works in Emkay or Emkay Home.
 
 ## Skills that teach skill-making
 
-The **example skills** are small, working skills that Emkay Dev and Emkay Blocks start from – meant to be copied and changed.
+The **example skills** are small, working skills that Emkay Blocks and Emkay Code start from – meant to be copied and changed.
 Their icons are Emkay Dev's blue with a dashed frame. Each lives in its own repo, `emkay-voice/ovos-skill-<name>-example`,
 kept in step with Blocks by its CI ([chapter 14](14-making-skills.md)).
 

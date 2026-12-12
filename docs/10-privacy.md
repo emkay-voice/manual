@@ -53,7 +53,7 @@ privacy. It reads the log and asks the device to switch:
 
 | Say | Guardian answers |
 |---|---|
-| *"What did you send out today?"* | *"Wikipedia 3 times, the voice 2 times and blog.openvoiceos.org once."* |
+| *"What did you send out today?"* | *"Wikipedia 3 times, the voice 2 times and the weather once."* |
 | *"Who hears what I say?"* | where speech recognition happens: on the device, the browser's service, a server |
 | *"What just happened?"* | what was heard, which skill took it, what it answered, and what went out meanwhile |
 | *"Go offline"* / *"Go online"* / *"Are you online?"* | switches local only |

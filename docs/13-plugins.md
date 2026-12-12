@@ -77,6 +77,8 @@ Plugins for the managers above. Each is small, in its own repo, found by its ent
 | <img src="../images/icons/ovos-media-output-plugin-snapcast.png" width="44"> | **[Snapcast](https://github.com/emkay-voice/ovos-media-output-plugin-snapcast)** | A Snapcast server's groups: one room or many, in sync. |
 | <img src="../images/icons/ovos-media-output-plugin-ha.png" width="44"> | **[Home Assistant (speakers)](https://github.com/emkay-voice/ovos-media-output-plugin-ha)** | Every media player in Home Assistant, in its area, through the link to Home Assistant. |
 | <img src="../images/icons/ovos-calendar-plugin-ics.png" width="44"> | **[ICS calendars](https://github.com/emkay-voice/ovos-calendar-plugin-ics)** | Calendar addresses: the school, the sports club, the bin collection, holidays. |
+| <img src="../images/icons/ovos-calendar-plugin-caldav.png" width="44"> | **[CalDAV calendars](https://github.com/emkay-voice/ovos-calendar-plugin-caldav)** | Calendars and task lists straight from a CalDAV server – Nextcloud, iCloud, Fastmail, Radicale, Baïkal, mailbox.org – for a house without Home Assistant. |
+| <img src="../images/icons/ovos-calendar-plugin-homeassistant.png" width="44"> | **[Home Assistant (calendars)](https://github.com/emkay-voice/ovos-calendar-plugin-homeassistant)** | Every calendar and to-do list in Home Assistant – and so Google Calendar, Microsoft 365, Todoist, Bring!, its local calendar and shopping list. |
 | <img src="../images/icons/ovos-calendar-plugin-sync.png" width="44"> | **[My calendars everywhere](https://github.com/emkay-voice/ovos-calendar-plugin-sync)** | Your own calendars, schedules and lists on every device of yours, through My Emkay. |
 
 ## For developers
