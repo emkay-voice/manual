@@ -34,12 +34,29 @@ Tapping the face starts listening, just like saying *"Hey Emkay"*.
 
 <img src="../images/icons/ovos-skill-guardian.png" width="48" align="right">
 
-A short story of the last thing you said, lane by lane: what Emkay **heard**,
-how it **understood** it (which skill took it, or that nobody did), what it
-**answered**, and what went out on the **network** meanwhile. It is the same
+One card per question, live, as it happens: what Emkay **heard**, how it
+**understood** it (which skill took it, or that nobody did), what it
+**answered**, and what left the device meanwhile. It is the same
 thing [ovos-tui-client](https://github.com/OpenVoiceOS/ovos-tui-client) shows
 in a terminal, for everyone – and very useful when making skills. Guardian
 can say it out loud too: *"What just happened?"*.
+
+#### X-ray: how Emkay understood it
+
+At the bottom of the cards, **X-ray** goes one level deeper, sentence by
+sentence (‹ › for the one before and after). It shows every step of OVOS'
+pipeline the sentence went through – stop, conversation, Adapt, Padatious, m2v,
+questions, music, Home Assistant, last resort – each with a line on what it
+does, how sure it had to be (*must be very sure*, *may guess*), which skill it
+guessed and who **won**. What was tidied up before the pipeline, what left the
+house, and what Emkay said are there too.
+
+For the curious there is more: **Show the code** opens the function in the
+skill that did the work, with the lines that answer marked, and **Follow the
+code** steps through it line by line, with its variables – slowly, or a step
+at a time. It is what the [AI Teacher](11-learning.md) uses as its textbook, and
+what [Emkay Terminal's](15-terminal.md#what-happened-with-that-question-xray)
+`xray` command prints.
 
 ### The listening icon: where does Emkay hear, speak and think?
 
@@ -65,8 +82,15 @@ Opening it gives one menu per job, the same shape each time:
   - **Here on this device** (the default). Under it, the switches that stay
     with Emkay's own brain: **In My Emkay**, **Share with the house**,
     **Ask the house's assistant when I don't know**, and the link to Home Assistant.
-  - **Emkay Home** – the house thinks; this device is its satellite.
+  - **Emkay Home** – the house thinks; this device listens and speaks as its
+    satellite, and starts in seconds.
   - **Home Assistant thinks** – Emkay is an Assist device in your Home Assistant.
+- **Emkay Light** – for a device with little memory: lighter speech, and the
+  offline Wikipedia and listening to the room left out. Emkay turns it on by
+  itself if the device runs out of memory while it learns to hear, and says so;
+  switching starts Emkay again. Better recognition can be had with the
+  browser's own – but then the sound goes to the browser's maker, and the
+  menu says that too.
 - **Local only** – go offline: nothing you say leaves the device ([chapter 10](10-privacy.md)).
 - **What was sent out?** – the network log, day by day.
 
@@ -80,28 +104,65 @@ room (auto volume, good manners) also stay on the device – the menu says so.
 - **Connections** – **My Emkay** (your Emkays as one) and **The house**
   (borrow the lights and more from the house's devices). Joining is as easy as
   scanning a QR code.
-- **Sound** – which microphone and which speaker.
-- **Screen** – full screen, keep the screen on, install as an app.
+- **Sound** – which microphone and which speaker. If the chosen one is
+  unplugged, Emkay uses the device's own and says so – and goes back when it returns.
+- **Screen** – full screen, keep the screen on, install as an app, and which
+  **face** Emkay has. Only the whole face is chosen here; its colours and parts
+  are in the control panel.
 - **Skill store** – find and add more skills.
 - **Control panel** – language, voice, wake word, skills and everything else.
 - **About Emkay** – who made it and what it stands on, the version, and for
-  developers: skills installed **From GitHub** and **Show log**.
+  developers: skills installed **From GitHub**, the **Terminal**
+  ([chapter 15](15-terminal.md)) and **Show log**.
+
+At the bottom a small line tells whether Emkay's files are **kept on this
+device**, or whether the browser may clear them – then keep a backup (control
+panel → Backup).
+
+A few things are offered once, beside ⚙, when they make sense: **install as an
+app** (on an iPhone: Share → Add to Home Screen), your **music folder** (the
+browser asks once per start before Emkay may play from it), and **tap to allow**
+when a skill wants a sensor such as the camera or motion.
 
 <br clear="all">
 
-## One code for everything
+## The settings lock
 
-The control panel can have an **access code** (its token). When it is set,
-Emkay's own settings ask for the same code – so an Emkay in a reception or a
-child's room can't be changed by anyone passing by. Two things never need
-the code: **going offline and online**, and Guardian asking *"shall I go
-online and try again?"*. Privacy must always be one tap away.
+The control panel can have an **access code** (its token). When it is set, the
+**settings are locked** – so an Emkay in a reception or a child's room can't be
+changed by anyone passing by. One code, one unlock: unlocking in Emkay's menu
+also unlocks the control panel, and the other way round.
+
+- Unlocked, the settings lock again by themselves after **10 minutes** – unless
+  you tick **Keep settings unlocked**. **Lock** locks them at once.
+- Only what can do harm is locked. The **screen** is never locked (full screen,
+  keep it on, the face), and neither is the listening icon's *what is chosen*.
+- **Going offline and online** never needs the code, nor does Guardian asking
+  *"shall I go online and try again?"*. Privacy must always be one tap away.
+- The [terminal](15-terminal.md) sits behind the lock too.
 
 ## The first start
 
-The first screen offers two buttons: **Start** on the defaults, or **Set up**
-with the control panel's own setup guide (limited to what works in a browser).
-Either way, everything can be changed later.
+The first screen tells in one line what the defaults are – your device's
+language, speech and a voice on the device, *"Hey Emkay"* – and offers two
+buttons: **Start** on the defaults, or **Set up**: first where Emkay should
+think, then the control panel's own setup guide (limited to what works in a
+browser). On a device with little memory it also says that this one runs
+**Emkay Light**. Either way, everything can be changed later.
+
+## When something goes wrong: versions and safe mode
+
+[app.emkay.ai/boot](https://app.emkay.ai/boot/) is the way in when Emkay won't
+start, or a new version doesn't work on your device:
+
+- **Choose a version** – the newest (updated often), the newest **stable**
+  release, or one of a few earlier ones Emkay keeps. *Just this once*, or *Stay
+  on this version* so Emkay doesn't move on by itself. A version that crashed
+  on this device is marked so. Test builds of changes that aren't in Emkay yet
+  are there too, for those who help test.
+- **Safe mode** starts Emkay without the skills you installed, on default
+  settings, and saves nothing – for when a skill gets in the way. A button on
+  the face says *start normally* when you are done.
 
 ## By voice
 
@@ -119,5 +180,10 @@ Where it is in the code: [`web/app.js`](https://github.com/emkay-voice/emkay/blo
 [`privacy.js`](https://github.com/emkay-voice/emkay/blob/main/web/privacy.js),
 [`connections.js`](https://github.com/emkay-voice/emkay/blob/main/web/connections.js),
 [`happened.js`](https://github.com/emkay-voice/emkay/blob/main/web/happened.js),
+[`activity.js`](https://github.com/emkay-voice/emkay/blob/main/web/activity.js),
+[`xray.js`](https://github.com/emkay-voice/emkay/blob/main/web/xray.js),
+[`lock.js`](https://github.com/emkay-voice/emkay/blob/main/web/lock.js),
+[`face.js`](https://github.com/emkay-voice/emkay/blob/main/web/face.js),
+[`boot/`](https://github.com/emkay-voice/emkay/tree/main/web/boot),
 [`brains/`](https://github.com/emkay-voice/emkay/tree/main/web/brains); the words in
 [`locale/`](https://github.com/emkay-voice/emkay/tree/main/locale).
