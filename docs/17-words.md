@@ -1,4 +1,4 @@
-# 16. Words
+# 17. Words
 
 A small dictionary of the words this manual uses.
 
@@ -49,3 +49,4 @@ A small dictionary of the words this manual uses.
 | **Klondike** | ovos-klondike-mercantile – finds OVOS skills on GitHub; feeds the store |
 | **the house page** | Emkay Home's own front page |
 | **QR code** | how devices join anything: My Emkay, the house, Emkay Home – never a link in a mail |
+| **profile** | a ready-made Emkay in a small file – one link starts it ([chapter 16](16-profiles.md)); *Emkay Light* is the built-in profile for small devices |
