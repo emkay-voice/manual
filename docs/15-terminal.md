@@ -77,144 +77,144 @@ below is made from the terminal's own words (see *Keeping it true* at the end).
 
 | Command | What it does | For example |
 |---|---|---|
-| `cat` | show a file | `cat notes.txt` |
-| `cd` | go to a folder | `cd /opt/emkay/skills` |
-| `cp` | copy | `cp notes.txt notes-copy.txt` |
-| `download` | download a file to this device | `download notes.txt` |
-| `file` | what kind of file | `file *` |
-| `find` | find files by name | `find . -name '*.dialog'` |
-| `less` (`more`) | read a file a page at a time | `less /opt/emkay/skills/<skill>/__init__.py` |
-| `ls` | list a folder | `ls` |
-| `mkdir` | make a folder | `mkdir projects` |
-| `mount` (`myfolder`) | My folder: a folder from this device, under /mnt | `mount` |
-| `mv` | move or rename | `mv old-name.txt new-name.txt` |
-| `nano` (`edit`) | edit a file | `nano notes.txt` |
-| `pwd` | the folder you are in | `pwd` |
-| `rm` | remove | `rm notes-copy.txt` |
-| `stat` | about a file | `stat notes.txt` |
-| `touch` | make an empty file | `touch notes.txt` |
-| `tree` | a folder as a tree | `tree` |
-| `upload` | upload files from this device | `upload` |
+| [`cat`](terminal/cat.md) | show a file | `cat notes.txt` |
+| [`cd`](terminal/cd.md) | go to a folder | `cd /opt/emkay/skills` |
+| [`cp`](terminal/cp.md) | copy | `cp notes.txt notes-copy.txt` |
+| [`download`](terminal/download.md) | download a file to this device | `download notes.txt` |
+| [`file`](terminal/file.md) | what kind of file | `file *` |
+| [`find`](terminal/find.md) | find files by name | `find . -name '*.dialog'` |
+| [`less`](terminal/less.md) (`more`) | read a file a page at a time | `less /opt/emkay/skills/<skill>/__init__.py` |
+| [`ls`](terminal/ls.md) | list a folder | `ls` |
+| [`mkdir`](terminal/mkdir.md) | make a folder | `mkdir projects` |
+| [`mount`](terminal/mount.md) (`myfolder`) | My folder: a folder from this device, under /mnt | `mount` |
+| [`mv`](terminal/mv.md) | move or rename | `mv old-name.txt new-name.txt` |
+| [`nano`](terminal/nano.md) (`edit`) | edit a file | `nano notes.txt` |
+| [`pwd`](terminal/pwd.md) | the folder you are in | `pwd` |
+| [`rm`](terminal/rm.md) | remove | `rm notes-copy.txt` |
+| [`stat`](terminal/stat.md) | about a file | `stat notes.txt` |
+| [`touch`](terminal/touch.md) | make an empty file | `touch notes.txt` |
+| [`tree`](terminal/tree.md) | a folder as a tree | `tree` |
+| [`upload`](terminal/upload.md) | upload files from this device | `upload` |
 
 #### Text
 
 | Command | What it does | For example |
 |---|---|---|
-| `clip` (`clipboard`, `pbcopy`, `xclip`) | copy to the clipboard | `ologs -l error &#124; clip` |
-| `column` | line up in columns (-t) | `column -t -s , people.csv` |
-| `cut` | pick columns | `cut -d , -f 1 people.csv` |
-| `diff` | compare two files | `diff old.txt new.txt` |
-| `echo` | write some text | `echo Hello` |
-| `grep` | lines with a word or pattern | `grep hello *.dialog` |
-| `head` | the first lines | `head notes.txt` |
-| `jq` | pick things out of JSON | `jq .lang settings.json` |
-| `nl` | number the lines | `nl notes.txt` |
-| `paste` (`pbpaste`) | what is on the clipboard | `paste` |
-| `rev` | lines backwards | `echo emkay &#124; rev` |
-| `sed` | replace text (s/old/new/g) | `sed 's/Hello/Hi/' hello.dialog` |
-| `sort` | sort lines | `sort names.txt` |
-| `tail` | the last lines (-f keeps following) | `tail -n 20 notes.txt` |
-| `tee` | write to a file and pass it on | `ologs &#124; tee log.txt` |
-| `tr` | swap or delete characters | `echo hello &#124; tr a-z A-Z` |
-| `uniq` | drop repeated lines (-c counts) | `sort words.txt &#124; uniq -c` |
-| `wc` | count lines, words and bytes | `wc -l notes.txt` |
+| [`clip`](terminal/clip.md) (`clipboard`, `pbcopy`, `xclip`) | copy to the clipboard | `ologs -l error &#124; clip` |
+| [`column`](terminal/column.md) | line up in columns (-t) | `column -t -s , people.csv` |
+| [`cut`](terminal/cut.md) | pick columns | `cut -d , -f 1 people.csv` |
+| [`diff`](terminal/diff.md) | compare two files | `diff old.txt new.txt` |
+| [`echo`](terminal/echo.md) | write some text | `echo Hello` |
+| [`grep`](terminal/grep.md) | lines with a word or pattern | `grep hello *.dialog` |
+| [`head`](terminal/head.md) | the first lines | `head notes.txt` |
+| [`jq`](terminal/jq.md) | pick things out of JSON | `jq .lang settings.json` |
+| [`nl`](terminal/nl.md) | number the lines | `nl notes.txt` |
+| [`paste`](terminal/paste.md) (`pbpaste`) | what is on the clipboard | `paste` |
+| [`rev`](terminal/rev.md) | lines backwards | `echo emkay &#124; rev` |
+| [`sed`](terminal/sed.md) | replace text (s/old/new/g) | `sed 's/Hello/Hi/' hello.dialog` |
+| [`sort`](terminal/sort.md) | sort lines | `sort names.txt` |
+| [`tail`](terminal/tail.md) | the last lines (-f keeps following) | `tail -n 20 notes.txt` |
+| [`tee`](terminal/tee.md) | write to a file and pass it on | `ologs &#124; tee log.txt` |
+| [`tr`](terminal/tr.md) | swap or delete characters | `echo hello &#124; tr a-z A-Z` |
+| [`uniq`](terminal/uniq.md) | drop repeated lines (-c counts) | `sort words.txt &#124; uniq -c` |
+| [`wc`](terminal/wc.md) | count lines, words and bytes | `wc -l notes.txt` |
 
 #### git
 
 | Command | What it does | For example |
 |---|---|---|
-| `git` | clone, pull, status and diff over GitHub's API | `git clone github.com/emkay-voice/ovos-skill-hello-example` |
+| [`git`](terminal/git.md) | clone, pull, status and diff over GitHub's API | `git clone github.com/emkay-voice/ovos-skill-hello-example` |
 
 #### OpenVoiceOS
 
 | Command | What it does | For example |
 |---|---|---|
-| `docs-community` (`docs-messages`, `docs-technical`) | where OpenVoiceOS' docs are | `docs-community` |
-| `ls-skills` | the installed skills | `ls-skills` |
-| `ologs` (`ovos-logs`) | the logs (-f keeps following) | `ologs` |
-| `ovos-commands` | what you can say to each skill | `ovos-commands` |
-| `ovos-config` | show, get, set or check the settings | `ovos-config show` |
-| `ovos-listen` | listen, as after the wake word | `ovos-listen` |
-| `ovos-say-to` | a sentence to the assistant, as if it were spoken | `ovos-say-to "what time is it"` |
-| `ovos-speak` | the assistant says it | `ovos-speak "Hello there"` |
-| `pip` | install or remove a package | `pip list` |
-| `python` (`python3`) | a Python prompt in the OVOS that is running | `python` |
-| `why` | why a skill didn't take a sentence | `why "hello" ovos-skill-hello-example.emkay-voice` |
-| `xray` | what happened with a question | `xray "what time is it"` |
+| [`docs-community`](terminal/docs-community.md) (`docs-messages`, `docs-technical`) | where OpenVoiceOS' docs are | `docs-community` |
+| [`ls-skills`](terminal/ls-skills.md) | the installed skills | `ls-skills` |
+| [`ologs`](terminal/ologs.md) (`ovos-logs`) | the logs (-f keeps following) | `ologs` |
+| [`ovos-commands`](terminal/ovos-commands.md) | what you can say to each skill | `ovos-commands` |
+| [`ovos-config`](terminal/ovos-config.md) | show, get, set or check the settings | `ovos-config show` |
+| [`ovos-listen`](terminal/ovos-listen.md) | listen, as after the wake word | `ovos-listen` |
+| [`ovos-say-to`](terminal/ovos-say-to.md) | a sentence to the assistant, as if it were spoken | `ovos-say-to "what time is it"` |
+| [`ovos-speak`](terminal/ovos-speak.md) | the assistant says it | `ovos-speak "Hello there"` |
+| [`pip`](terminal/pip.md) | install or remove a package | `pip list` |
+| [`python`](terminal/python.md) (`python3`) | a Python prompt in the OVOS that is running | `python` |
+| [`why`](terminal/why.md) | why a skill didn't take a sentence | `why "hello" ovos-skill-hello-example.emkay-voice` |
+| [`xray`](terminal/xray.md) | what happened with a question | `xray "what time is it"` |
 
 #### The bus
 
 | Command | What it does | For example |
 |---|---|---|
-| `bus` | watch, listen to or send messages on the bus | `bus watch` |
+| [`bus`](terminal/bus.md) | watch, listen to or send messages on the bus | `bus watch` |
 
 #### What's going on
 
 | Command | What it does | For example |
 |---|---|---|
-| `cal` | a calendar | `cal` |
-| `date` | the date and time | `date` |
-| `df` | storage | `df` |
-| `du` | how much each folder takes | `du -sh *` |
-| `free` (`mem`) | memory | `free -h` |
-| `hostname` | the machine's name | `hostname` |
-| `kill` | stop a skill until the next start | `kill <skill>` |
-| `nproc` | how many cores | `nproc` |
-| `ps` | what is running | `ps` |
-| `reboot` | start the assistant again | `reboot` |
-| `systemctl` | the services | `systemctl status` |
-| `top` | live: memory, the bus, the busiest messages | `top` |
-| `uname` | what it runs on | `uname -a` |
-| `uptime` | how long it has run | `uptime` |
-| `whoami` | who you are | `whoami` |
+| [`cal`](terminal/cal.md) | a calendar | `cal` |
+| [`date`](terminal/date.md) | the date and time | `date` |
+| [`df`](terminal/df.md) | storage | `df` |
+| [`du`](terminal/du.md) | how much each folder takes | `du -sh *` |
+| [`free`](terminal/free.md) (`mem`) | memory | `free -h` |
+| [`hostname`](terminal/hostname.md) | the machine's name | `hostname` |
+| [`kill`](terminal/kill.md) | stop a skill until the next start | `kill <skill>` |
+| [`nproc`](terminal/nproc.md) | how many cores | `nproc` |
+| [`ps`](terminal/ps.md) | what is running | `ps` |
+| [`reboot`](terminal/reboot.md) | start the assistant again | `reboot` |
+| [`systemctl`](terminal/systemctl.md) | the services | `systemctl status` |
+| [`top`](terminal/top.md) | live: memory, the bus, the busiest messages | `top` |
+| [`uname`](terminal/uname.md) | what it runs on | `uname -a` |
+| [`uptime`](terminal/uptime.md) | how long it has run | `uptime` |
+| [`whoami`](terminal/whoami.md) | who you are | `whoami` |
 
 #### The net
 
 | Command | What it does | For example |
 |---|---|---|
-| `curl` | fetch a web address | `curl -I https://emkay.ai` |
-| `discuss` | a new GitHub discussion, filled in | `ologs &#124; discuss "How do I…"` |
-| `ip` (`ifconfig`) | the network | `ip` |
-| `issue` | a new GitHub issue, filled in | `emkay debug &#124; issue "It doesn't answer"` |
-| `open` (`xdg-open`) | open an address in a new tab | `open emkay.ai` |
-| `ping` | is a site reachable, and how fast | `ping github.com` |
-| `wget` | download a file | `wget https://emkay.ai/icon.png` |
+| [`curl`](terminal/curl.md) | fetch a web address | `curl -I https://emkay.ai` |
+| [`discuss`](terminal/discuss.md) | a new GitHub discussion, filled in | `ologs &#124; discuss "How do I…"` |
+| [`ip`](terminal/ip.md) (`ifconfig`) | the network | `ip` |
+| [`issue`](terminal/issue.md) | a new GitHub issue, filled in | `emkay debug &#124; issue "It doesn't answer"` |
+| [`open`](terminal/open.md) (`xdg-open`) | open an address in a new tab | `open emkay.ai` |
+| [`ping`](terminal/ping.md) | is a site reachable, and how fast | `ping github.com` |
+| [`wget`](terminal/wget.md) | download a file | `wget https://emkay.ai/icon.png` |
 
 #### Emkay
 
 | Command | What it does | For example |
 |---|---|---|
-| `emkay` | Emkay's own: status, skills, diff, reset, export | `emkay status` |
+| [`emkay`](terminal/emkay.md) | Emkay's own: status, skills, diff, reset, export | `emkay status` |
 
 #### The terminal
 
 | Command | What it does | For example |
 |---|---|---|
-| `alias` | a short name for a command | `alias ll='ls -l'` |
-| `autostart` | run a script when the assistant starts | `autostart on` |
-| `clear` | clear the screen | `clear` |
-| `env` (`printenv`) | the variables | `env` |
-| `exit` (`logout`) | close the terminal | `exit` |
-| `export` | set a variable | `export NAME=Emkay` |
-| `help` (`ovos-help`) | show the commands | `help` |
-| `history` | the commands typed before | `history` |
-| `man` | help for a command | `man ls` |
-| `sh` (`bash`) | run a script (cd and export in it don't stay) | `sh my-script.sh` |
-| `sleep` | wait a while | `sleep 5` |
-| `source` (`.`) | run a script here (cd, export and alias stay) | `source ~/.emkayrc` |
-| `time` | how long a command takes | `time ls -R /opt/emkay/skills` |
-| `unalias` | remove a short name | `unalias ll` |
-| `unset` | remove a variable | `unset NAME` |
-| `watch` | run a command again and again | `watch -n 5 emkay status` |
-| `which` (`type`) | what a command is | `which ls` |
+| [`alias`](terminal/alias.md) | a short name for a command | `alias ll='ls -l'` |
+| [`autostart`](terminal/autostart.md) | run a script when the assistant starts | `autostart on` |
+| [`clear`](terminal/clear.md) | clear the screen | `clear` |
+| [`env`](terminal/env.md) (`printenv`) | the variables | `env` |
+| [`exit`](terminal/exit.md) (`logout`) | close the terminal | `exit` |
+| [`export`](terminal/export.md) | set a variable | `export NAME=Emkay` |
+| [`help`](terminal/help.md) (`ovos-help`) | show the commands | `help` |
+| [`history`](terminal/history.md) | the commands typed before | `history` |
+| [`man`](terminal/man.md) | help for a command | `man ls` |
+| [`sh`](terminal/sh.md) (`bash`) | run a script (cd and export in it don't stay) | `sh my-script.sh` |
+| [`sleep`](terminal/sleep.md) | wait a while | `sleep 5` |
+| [`source`](terminal/source.md) (`.`) | run a script here (cd, export and alias stay) | `source ~/.emkayrc` |
+| [`time`](terminal/time.md) | how long a command takes | `time ls -R /opt/emkay/skills` |
+| [`unalias`](terminal/unalias.md) | remove a short name | `unalias ll` |
+| [`unset`](terminal/unset.md) | remove a variable | `unset NAME` |
+| [`watch`](terminal/watch.md) | run a command again and again | `watch -n 5 emkay status` |
+| [`which`](terminal/which.md) (`type`) | what a command is | `which ls` |
 
 #### Just for fun
 
 | Command | What it does | For example |
 |---|---|---|
-| `cowsay` (`emkaysay`) | Emkay says it | `cowsay Hello` |
-| `fortune` | a saying | `fortune` |
-| `sl` | Emkay drives by | `sl` |
+| [`cowsay`](terminal/cowsay.md) (`emkaysay`) | Emkay says it | `cowsay Hello` |
+| [`fortune`](terminal/fortune.md) | a saying | `fortune` |
+| [`sl`](terminal/sl.md) | Emkay drives by | `sl` |
 
 <!-- /commands -->
 
