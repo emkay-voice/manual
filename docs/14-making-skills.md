@@ -65,6 +65,9 @@ said is right there.
 Bigger games are plain OVOS skills too – open [Pixman](https://github.com/emkay-voice/ovos-skill-pixman)
 or [Star Patrol](https://github.com/emkay-voice/ovos-skill-star-patrol) in Emkay Code to see how a
 game takes what is said first (converse), draws its screen and plays the jam band underneath.
+[Light Trails](https://github.com/emkay-voice/ovos-skill-light-trails) and
+[The Worm](https://github.com/emkay-voice/ovos-skill-worm) show a game that keeps on going: a
+clock of its own, and the listener kept listening without the wake word while you play.
 
 Emkay Dev deliberately uses the standard VS Code: it introduces newcomers to
 the real developer universe rather than a toy of our own.
