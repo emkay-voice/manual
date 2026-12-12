@@ -123,8 +123,8 @@ ovos.peers.test             {} -> {"ok"}: ask every lender something harmless
 An **offer** names a namespace, its requests by group, its events, and
 optionally which message answers a request (`answers`), how long it may take
 (`timeout`) and whether a device must turn it on first (`opt_in` – the
-assistant is). The full design: [SPEC.md](https://github.com/emkay-voice/ovos-PHAL-plugin-peers/blob/dev/SPEC.md)
-and [docs/LENDING.md](https://github.com/emkay-voice/ovos-PHAL-plugin-peers/blob/dev/docs/LENDING.md).
+assistant is). The full design: [SPEC.md](https://github.com/emkay-voice/ovos-PHAL-plugin-peers/blob/main/SPEC.md)
+and [docs/LENDING.md](https://github.com/emkay-voice/ovos-PHAL-plugin-peers/blob/main/docs/LENDING.md).
 
 ## In the menus
 
