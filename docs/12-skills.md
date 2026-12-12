@@ -171,7 +171,7 @@ A child's Emkay can see the family calendar and add to the shopping list without
 
 Emkay doesn't only ship its own skills. These come with it too, made by
 OpenVoiceOS and others – most of them the skills any OVOS installed with
-ovos-installer gets. Thank you to their authors ([chapter 16](16-thanks.md)).
+ovos-installer gets. Thank you to their authors ([chapter 17](17-thanks.md)).
 
 | Skill | From | What it does |
 |---|---|---|

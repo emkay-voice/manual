@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="744" height="480" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15">
+<rect width="100%" height="100%" rx="8" fill="#000000"/>
+<text x="12" y="26" fill="#5fd787" xml:space="preserve">emkay@app</text>
+<text x="93" y="26" fill="#e6e6e6" xml:space="preserve">:</text>
+<text x="102" y="26" fill="#00afff" xml:space="preserve">~</text>
+<text x="111" y="26" fill="#e6e6e6" xml:space="preserve">$ ovos-say-to &quot;what time is it&quot;</text>
+<text x="12" y="45" fill="#8a8a8a" xml:space="preserve">answered by TimeSkill.handle_query_time</text>
+<text x="12" y="64" fill="#00afff" xml:space="preserve">»</text>
+<text x="21" y="64" fill="#e6e6e6" xml:space="preserve"> It&#x27;s twenty past two.</text>
+<text x="12" y="83" fill="#5fd787" xml:space="preserve">emkay@app</text>
+<text x="93" y="83" fill="#e6e6e6" xml:space="preserve">:</text>
+<text x="102" y="83" fill="#00afff" xml:space="preserve">~</text>
+<text x="111" y="83" fill="#e6e6e6" xml:space="preserve">$ emkay status</text>
+<text x="30" y="102" fill="#8a8a8a" xml:space="preserve">Version</text>
+<text x="156" y="102" fill="#e6e6e6" xml:space="preserve">Emkay 2026.12 · build 5123</text>
+<text x="30" y="121" fill="#8a8a8a" xml:space="preserve">Profile</text>
+<text x="156" y="121" fill="#e6e6e6" xml:space="preserve">full</text>
+<text x="30" y="140" fill="#8a8a8a" xml:space="preserve">Language</text>
+<text x="156" y="140" fill="#e6e6e6" xml:space="preserve">en</text>
+<text x="30" y="159" fill="#8a8a8a" xml:space="preserve">Python</text>
+<text x="156" y="159" fill="#e6e6e6" xml:space="preserve">3.15.2</text>
+<text x="30" y="178" fill="#8a8a8a" xml:space="preserve">Skills</text>
+<text x="156" y="178" fill="#e6e6e6" xml:space="preserve">8</text>
+<text x="30" y="197" fill="#8a8a8a" xml:space="preserve">Terminal</text>
+<text x="156" y="197" fill="#e6e6e6" xml:space="preserve">0.1.0a15</text>
+<text x="30" y="216" fill="#8a8a8a" xml:space="preserve">Your changes</text>
+<text x="156" y="216" fill="#e6e6e6" xml:space="preserve">0</text>
+<text x="12" y="235" fill="#5fd787" xml:space="preserve">emkay@app</text>
+<text x="93" y="235" fill="#e6e6e6" xml:space="preserve">:</text>
+<text x="102" y="235" fill="#00afff" xml:space="preserve">~</text>
+<text x="111" y="235" fill="#e6e6e6" xml:space="preserve">$</text>
+</svg>

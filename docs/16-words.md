@@ -1,4 +1,4 @@
-# 15. Words
+# 16. Words
 
 A small dictionary of the words this manual uses.
 

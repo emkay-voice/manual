@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="744" height="480" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15">
+<rect width="100%" height="100%" rx="8" fill="#000000"/>
+<rect x="12" y="12" width="720" height="19" fill="#e6e6e6"/>
+<text x="12" y="26" fill="#000000" xml:space="preserve">  nano  /opt/emkay/skills/ovos-skill-hello-example.emkay-voice/__init__.py      </text>
+<text x="12" y="45" fill="#87d787" xml:space="preserve">&quot;&quot;&quot;Says hello – the smallest skill there is.&quot;&quot;&quot;</text>
+<text x="12" y="64" fill="#d75fd7" xml:space="preserve">from</text>
+<text x="48" y="64" fill="#e6e6e6" xml:space="preserve"> ovos_workshop.decorators</text>
+<text x="282" y="64" fill="#d75fd7" xml:space="preserve">import</text>
+<text x="336" y="64" fill="#e6e6e6" xml:space="preserve"> intent_handler</text>
+<text x="12" y="83" fill="#d75fd7" xml:space="preserve">from</text>
+<text x="48" y="83" fill="#e6e6e6" xml:space="preserve"> ovos_workshop.skills</text>
+<text x="246" y="83" fill="#d75fd7" xml:space="preserve">import</text>
+<text x="300" y="83" fill="#e6e6e6" xml:space="preserve"> OVOSSkill</text>
+<text x="12" y="140" fill="#d75fd7" xml:space="preserve">class</text>
+<text x="66" y="140" fill="#00afff" xml:space="preserve">HelloSkill</text>
+<text x="156" y="140" fill="#e6e6e6" xml:space="preserve">(OVOSSkill):</text>
+<text x="12" y="159" fill="#ffd75f" xml:space="preserve">    @intent_handler</text>
+<text x="183" y="159" fill="#e6e6e6" xml:space="preserve">(</text>
+<text x="192" y="159" fill="#87d787" xml:space="preserve">&quot;hello.intent&quot;</text>
+<text x="318" y="159" fill="#e6e6e6" xml:space="preserve">)</text>
+<text x="48" y="178" fill="#d75fd7" xml:space="preserve">def</text>
+<text x="84" y="178" fill="#00afff" xml:space="preserve">handle_hello</text>
+<text x="192" y="178" fill="#e6e6e6" xml:space="preserve">(</text>
+<text x="201" y="178" fill="#00afff" xml:space="preserve">self</text>
+<text x="237" y="178" fill="#e6e6e6" xml:space="preserve">, message):</text>
+<text x="84" y="197" fill="#8a8a8a" xml:space="preserve"># one of the lines in locale/&lt;lang&gt;/hello.dialog, said out loud</text>
+<text x="84" y="216" fill="#00afff" xml:space="preserve">self</text>
+<text x="120" y="216" fill="#e6e6e6" xml:space="preserve">.speak_dialog(</text>
+<text x="246" y="216" fill="#87d787" xml:space="preserve">&quot;hello&quot;</text>
+<text x="309" y="216" fill="#e6e6e6" xml:space="preserve">)</text>
+<text x="84" y="235" fill="#00afff" xml:space="preserve">self</text>
+<text x="120" y="235" fill="#e6e6e6" xml:space="preserve">.log.info(</text>
+<text x="210" y="235" fill="#87d787" xml:space="preserve">&quot;said hello %d times&quot;</text>
+<text x="399" y="235" fill="#e6e6e6" xml:space="preserve">,</text>
+<text x="417" y="235" fill="#ff875f" xml:space="preserve">1</text>
+<text x="426" y="235" fill="#e6e6e6" xml:space="preserve">)</text>
+<text x="12" y="425" fill="#8a8a8a" xml:space="preserve">11 lines – ^G for the keys</text>
+<text x="12" y="444" fill="#8a8a8a" xml:space="preserve">^S Save  ^X Exit  ^K Cut line  ^U Paste</text>
+<text x="12" y="463" fill="#8a8a8a" xml:space="preserve">^F Search  ^G Keys  ←↑↓→ PgUp PgDn Home End</text>
+</svg>
