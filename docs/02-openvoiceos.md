@@ -36,7 +36,9 @@ that is the contract: anything that sends or answers those messages can take par
    speaker plays it. The face moves its mouth.
 
 Each step is a message on the bus, which is why Emkay can show you
-afterwards *what just happened* ([chapter 4](04-menus.md)).
+afterwards *what just happened* ([chapter 4](04-menus.md)) – and why the
+terminal's `xray` can show each step and who took the question
+([chapter 15](15-terminal.md)).
 
 ## Skills
 
