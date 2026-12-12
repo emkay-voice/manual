@@ -177,6 +177,7 @@ below is made from the terminal's own words (see *Keeping it true* at the end).
 | [`ip`](terminal/ip.md) (`ifconfig`) | the network | `ip` |
 | [`issue`](terminal/issue.md) | a new GitHub issue, filled in | `emkay debug &#124; issue "It doesn't answer"` |
 | [`open`](terminal/open.md) (`xdg-open`) | open an address in a new tab | `open emkay.ai` |
+| [`pastebin`](terminal/pastebin.md) | put text on a pastebin and get a link | `emkay debug &#124; pastebin` |
 | [`ping`](terminal/ping.md) | is a site reachable, and how fast | `ping github.com` |
 | [`wget`](terminal/wget.md) | download a file | `wget https://emkay.ai/icon.png` |
 
@@ -235,7 +236,9 @@ A few of them, a little closer:
   needs and takes out what was said to Emkay, keys and addresses;
   `emkay debug | issue "…"` opens a GitHub issue filled in with it, and
   `discuss` does the same in Emkay's discussions. You read it and post it
-  yourself – the terminal never sends anything on its own.
+  yourself – the terminal never sends anything on its own. For a chat or a
+  forum, `emkay debug | pastebin` puts it on paste.gg – cleaned the same way,
+  asked first, gone after 7 days – and puts the link on the clipboard.
 - **The clipboard and your files** – `clip` and `paste`, `download`, `upload`,
   and `mount`, which puts a real folder from your computer under `/mnt`.
 - **Scripts** – `sh`, `source`, `~/.emkayrc` when the terminal opens, and
