@@ -23,6 +23,7 @@ SHOTS = {
     "terminal-man.svg": ["clear\\r", "man ls\\r"],
     "terminal-say-to.svg": ["clear\\r", 'ovos-say-to "what time is it"\\r', "emkay status\\r"],
     "terminal-top.svg": ["top\\r"],
+    "terminal-xray.svg": ["clear\\r", 'ovos-say-to "what time is it"\\r', "clear\\r", "xray\\r"],
     "terminal-nano.svg": ["cd /opt/emkay/skills/ovos-skill-hello-example.emkay-voice\\r", "nano __init__.py\\r"],
 }
 

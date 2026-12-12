@@ -139,6 +139,8 @@ below is made from the terminal's own words (see *Keeping it true* at the end).
 | `ovos-speak` | the assistant says it | `ovos-speak "Hello there"` |
 | `pip` | install or remove a package | `pip list` |
 | `python` (`python3`) | a Python prompt in the OVOS that is running | `python` |
+| `why` | why a skill didn't take a sentence | `why "hello" ovos-skill-hello-example.emkay-voice` |
+| `xray` | what happened with a question | `xray "what time is it"` |
 
 #### The bus
 
@@ -242,6 +244,31 @@ A few of them, a little closer:
 <img src="../images/pictures/terminal-say-to.svg" alt="ovos-say-to &quot;what time is it&quot;: the skill that answered and what it said, then emkay status" width="640">
 
 <img src="../images/pictures/terminal-top.svg" alt="top: memory, the bus and the busiest messages, live" width="640">
+
+## What happened with that question? – xray
+
+`xray` is *What happened?* from the menu ([chapter 4](04-menus.md)), in the
+terminal: what was heard, which skill took it and how, what it said, and how
+long each step took.
+
+<img src="../images/pictures/terminal-xray.svg" alt="xray: “what time is it”, taken by the date-and-time skill's intent, what it said, and done" width="640">
+
+```
+xray                         # the last question
+xray "what time is it"       # ask it, and see
+xray -n 5                    # the last five
+xray -f                      # follow live, while you talk to Emkay
+xray why "hello" <skill>     # why didn't my skill take it?
+xray test <skill>            # its golden utterances – only the ones that go wrong
+cat sentences.txt | xray     # one line per sentence: sentence, skill, verdict
+xray | issue "…"             # straight into an issue
+```
+
+`why` answers in plain words: the skill took it, took it with another of its
+intents, or *another skill* took it – or nobody did. It uses the same judge as
+Emkay's own routing test ([ovos-routing-judge](https://github.com/emkay-voice/ovos-routing-judge)),
+so what you see in the terminal is what the test will say
+([chapter 14](14-making-skills.md)).
 
 ## Changing a skill
 

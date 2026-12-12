@@ -69,6 +69,11 @@ game takes what is said first (converse), draws its screen and plays the jam ban
 [The Worm](https://github.com/emkay-voice/ovos-skill-worm) show a game that keeps on going: a
 clock of its own, and the listener kept listening without the wake word while you play.
 
+When your skill doesn't answer, open a terminal (*Emkay: Open Terminal*) and
+ask `xray why "your sentence" <your skill>` – it tells you who took the
+sentence instead. `xray test <your skill>` runs its golden utterances
+([chapter 15](15-terminal.md)).
+
 Emkay Dev deliberately uses the standard VS Code: it introduces newcomers to
 the real developer universe rather than a toy of our own.
 
