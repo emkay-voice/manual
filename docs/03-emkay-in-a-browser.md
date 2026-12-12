@@ -52,23 +52,47 @@ servers if you choose them.
 
 ### Skills Emkay comes with
 
-The installer's ordinary OVOS skills (time, weather, timers and alarms,
-Wikipedia, jokes, volume … – listed in [chapter 12](12-skills.md#also-in-emkay-skills-by-others)), minus the few that can't work in a browser, plus
-Emkay's own choice:
+First the ordinary OpenVoiceOS skills that the installer puts on a device – time and
+date, weather, alarms and timers, Wikipedia, volume, spelling, *go to sleep* and a few
+small ones – minus the few that can't work in a browser, plus jokes, because
+*"tell me a joke"* is one of the first things people try. They are listed in
+[chapter 12](12-skills.md#also-in-emkay-skills-by-others).
 
-<img src="../images/icons/ovos-skill-exercise-coach.png" width="40" title="Exercise coach"> <img src="../images/icons/ovos-skill-andersen-tales.png" width="40" title="Andersen, Grimm, 1001 Nights"> <img src="../images/icons/ovos-skill-documents.png" width="40" title="Documents"> <img src="../images/icons/ovos-skill-karaoke.png" width="40" title="Karaoke"> <img src="../images/icons/ovos-skill-jamband.png" width="40" title="Jam band"> <img src="../images/icons/ovos-skill-calculator.png" width="40" title="Calculator"> <img src="../images/icons/ovos-skill-convert.png" width="40" title="Convert"> <img src="../images/icons/ovos-skill-geography.png" width="40" title="Geography"> <img src="../images/icons/ovos-skill-geometry.png" width="40" title="Geometry"> <img src="../images/icons/ovos-skill-wikidata.png" width="40" title="Wikidata"> <img src="../images/icons/ovos-skill-wiki-offline.png" width="40" title="Offline wiki"> <img src="../images/icons/ovos-skill-guardian.png" width="40" title="Guardian"> <img src="../images/icons/ovos-skill-home.png" width="40" title="Home"> <img src="../images/icons/ovos-skill-store.png" width="40" title="Store"> <img src="../images/icons/ovos-skill-kiosk.png" width="40" title="Kiosk"> <img src="../images/icons/ovos-skill-about-emkay.png" width="40" title="About Emkay"> <img src="../images/icons/ovos-skill-autovolume.png" width="40" title="Auto volume"> <img src="../images/icons/ovos-audio-transformer-plugin-overheard-manners.png" width="40" title="Overheard manners"> <img src="../images/icons/ovos-skill-my-devices.png" width="40" title="My devices"> <img src="../images/icons/ovos-skill-calendar.png" width="40" title="Calendar"> <img src="../images/icons/ovos-skill-lists.png" width="40" title="Lists"> <img src="../images/icons/ovos-skill-schedule.png" width="40" title="Schedules">
+Then Emkay's own choice, picked so that a new Emkay can do a lot **without a
+server** – on a phone, offline too:
 
-– the exercise coach, three fairy-tale readers (Andersen, Grimm, 1001 Nights),
-your own documents, karaoke and the jam band (with the MIDI synth), calculator,
-unit converter, geography, geometry, Wikidata, the offline wiki, the calendar, lists and
-schedules, Guardian, the home, the skill store, kiosk, About Emkay, auto volume, good manners and My
-devices. The exact list is in
+| | | What |
+|---|---|---|
+| <img src="../images/icons/ovos-skill-about-emkay.png" width="32" title="About Emkay"> <img src="../images/icons/ovos-skill-guardian.png" width="32" title="Guardian"> <img src="../images/icons/ovos-skill-store.png" width="32" title="Skill store"> <img src="../images/icons/ovos-skill-kiosk.png" width="32" title="Kiosk"> <img src="../images/icons/ovos-skill-my-devices.png" width="32" title="My devices"> <img src="../images/icons/ovos-skill-autovolume.png" width="32" title="Auto volume"> <img src="../images/icons/ovos-audio-transformer-plugin-overheard-manners.png" width="32" title="Good manners"> | **[Emkay itself](12-skills.md#emkay-itself)** | who Emkay is (in place of ovos-skill-personal), what went out and *go offline*, the skill store, full screen, your other Emkays, auto volume and good manners about swearing overheard. |
+| <img src="../images/icons/ovos-skill-calculator.png" width="32" title="Calculator"> <img src="../images/icons/ovos-skill-convert.png" width="32" title="Convert"> <img src="../images/icons/ovos-skill-geography.png" width="32" title="Geography"> <img src="../images/icons/ovos-skill-geometry.png" width="32" title="Geometry"> <img src="../images/icons/ovos-skill-wikidata.png" width="32" title="Wikidata"> <img src="../images/icons/ovos-skill-wiki-offline.png" width="32" title="Offline wiki"> <img src="../images/icons/ovos-skill-fallback-learn.png" width="32" title="Teach me"> | **[Knowing](12-skills.md#knowing-and-learning)** | calculator, unit converter, geography, geometry, short facts from Wikidata, the offline wiki – and *Teach me*, which remembers what nobody could answer, so you can teach Emkay the answer. |
+| <img src="../images/icons/ovos-teacher-core.png" width="32" title="Teachers"> <img src="../images/icons/ovos-skill-exercise-coach.png" width="32" title="Exercise coach"> | **[Learning](11-learning.md)** | the teachers' shared library and the teacher pipeline, which knows **all** the teachers from a catalogue: ask *"teach me …"*, and Emkay offers to fetch the one that knows (it takes a moment, and needs the internet the first time). The teachers themselves are not built in yet – [chapter 11](11-learning.md). And the exercise coach. |
+| <img src="../images/icons/ovos-skill-andersen-tales.png" width="32" title="Andersen"> <img src="../images/icons/ovos-skill-grimm-tales.png" width="32" title="Grimm"> <img src="../images/icons/ovos-skill-1001-nights.png" width="32" title="1001 Nights"> <img src="../images/icons/ovos-skill-documents.png" width="32" title="Documents"> <img src="../images/icons/ovos-skill-karaoke.png" width="32" title="Karaoke"> <img src="../images/icons/ovos-skill-jamband.png" width="32" title="Jam band"> <img src="../images/icons/ovos-phal-plugin-midi.png" width="32" title="MIDI synth"> | **[Reading and music](12-skills.md#reading-aloud)** | three fairy-tale readers and your own documents; internet radio, the news and your own music from a folder; karaoke and the jam band, with the MIDI synth they play on. With Home Assistant or Emkay Home, also Music Assistant and the house's music. |
+| <img src="../images/icons/ovos-skill-ludo.png" width="32" title="Ludo"> <img src="../images/icons/ovos-skill-yatzy.png" width="32" title="Yatzy"> <img src="../images/icons/ovos-skill-drawing.png" width="32" title="Draw and guess"> <img src="../images/icons/ovos-adventure-plugin-emkay-in-space.png" width="32" title="Emkay in Space"> | **[Games](12-skills.md#games-and-adventures)** | Ludo and Yatzy with your own board and dice, Draw and Guess, and one adventure, *Emkay in Space*. The other games and adventures are in the store. |
+| <img src="../images/icons/ovos-skill-home.png" width="32" title="Home"> <img src="../images/icons/ovos-skill-network-scanner.png" width="32" title="Network scanner"> <img src="../images/icons/ovos-skill-calendar.png" width="32" title="Calendar"> <img src="../images/icons/ovos-skill-lists.png" width="32" title="Lists"> <img src="../images/icons/ovos-skill-schedule.png" width="32" title="Schedules"> <img src="../images/icons/ovos-skill-hygge.png" width="32" title="Hygge"> | **[Home and everyday](12-skills.md#home-and-everyday)** | lights and heat, *who is home?* (that one needs [Emkay Home](07-emkay-home.md)), the calendar, lists and schedules, and hygge on the screen when nothing else is going on (not on small devices). |
+
+The exact list, with a line on why each one is there, is in
 [`requirements/browser.txt`](https://github.com/emkay-voice/emkay/blob/main/requirements/browser.txt).
+In [chapter 12](12-skills.md) the skills that come with Emkay are marked ★.
 
 Left out because a browser can't do them: DuckDuckGo and Wolfram Alpha (their
-servers don't allow web pages), speedtest, audio recording, IP address and a
-few that need the device itself. Wikidata and the offline wiki fill most of
-the gap.
+servers don't allow web pages), speedtest, IP address, audio recording, dictation
+and diagnostics, and a couple that wait for parts of a device a browser hasn't got.
+Wikidata and the offline wiki fill most of the gap. Anything left out can still be
+installed from the control panel – it just won't do much here.
+
+#### Not on from the start: the terminal
+
+<img src="../images/icons/terminal.png" width="40" align="right">
+
+For those who love a shell, Emkay has **Emkay Terminal**: a black window where you
+type commands into the very Emkay that is running – look at its files, follow the
+log, change a setting, edit a skill, or ask `xray` what happened with a question.
+It is the last step on Emkay Dev's ladder, after Blocks and Code
+([chapter 14](14-making-skills.md)).
+
+It does **not** come turned on, it is not offered on phones, and it sits behind the
+settings lock: you turn it on in *About Emkay → Terminal*. Everything about it –
+getting in, the commands and how it works – is in [chapter 15](15-terminal.md).
 
 ## How the browser differs from a device
 
