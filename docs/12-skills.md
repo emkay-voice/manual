@@ -53,11 +53,19 @@ Emkay talks you through something, shows it on the screen and plays music along.
 
 Games you play by voice, with pictures on the screen and the jam band playing quietly along – on a phone standing up as well as on a screen lying down. While a game is on, what you say goes to the game first (so *down* moves Pixman instead of turning the screen down), *stop* saves it, and *play …* goes on where you were – on your other Emkays too, through [My Emkay](06-together.md#my-emkay). Each game has its own page in the control panel.
 
+Most of them go turn by turn: you take your time. **Light Trails** and **The Worm** don't wait –
+they keep on going, and you steer them in time. While one is on, the listener hears you without
+the wake word (OpenVoiceOS' own *hybrid* mode), and a turn said a little early waits in a queue,
+so you say it before you get there. How quickly a device hears what is said differs, so the speed
+is a setting – start on *slow* on a small device. Without a screen, they can say when a wall is near.
+
 | | Skill | What it does |
 |---|---|---|
 | <img src="../images/icons/ovos-skill-adventure.png" width="44"> | **[Adventures](https://github.com/emkay-voice/ovos-skill-adventure)** | The adventure engine: explore, pick things up and solve puzzles by voice – *"play Emkay in Space"*, *"take the torch"*, *"help"*. The adventures are plugins, installed from the store; you can make your own in [Emkay Blocks](14-making-skills.md#emkay-blocks). |
-| <img src="../images/icons/ovos-skill-pixman.png" width="44"> | **[Pixman](https://github.com/emkay-voice/ovos-skill-pixman)** | A maze game, turn by turn: you say *left*, Pixman walks and eats the golden dots, then the ghosts take their steps. Ask *where are the ghosts?* Golden stars turn them blue. |
+| <img src="../images/icons/ovos-skill-pixman.png" width="44"> | **[Pixman](https://github.com/emkay-voice/ovos-skill-pixman)** | A maze game, turn by turn: you say *left*, Pixman walks and eats the golden dots, then the ghosts take their steps. Ask *where are the ghosts?* Golden stars turn them blue. *"Play Pixman 3D"* – or *3D* while you play – and you see the maze with Pixman's own eyes: the neon corridor ahead, and left and right are Pixman's. |
 | <img src="../images/icons/ovos-skill-star-patrol.png" width="44"> | **[Star Patrol](https://github.com/emkay-voice/ovos-skill-star-patrol)** | The 1971 space game by voice: you command the starship Emkay against the Krakons – *shields 500*, *torpedo course 3*, *long range scan*, *nearest base*. The bridge's control panel glows on the screen. |
+| <img src="../images/icons/ovos-skill-light-trails.png" width="44"> | **[Light Trails](https://github.com/emkay-voice/ovos-skill-light-trails)** | Ride a light bike that leaves a wall of light behind it, against one to three bots. It keeps on going: say *left* or *right* in time – the bike's own left and right – and don't ride into a wall. Three rounds win the game. |
+| <img src="../images/icons/ovos-skill-worm.png" width="44"> | **[The Worm](https://github.com/emkay-voice/ovos-skill-worm)** | Steer a hungry worm to the apples – *up*, *down*, *left*, *right* – and don't crawl into the fence or yourself. It keeps on crawling, and grows longer and quicker. Ask *where is the apple?* |
 | <img src="../images/icons/ovos-skill-drawing.png" width="44"> | **[Draw and Guess](https://github.com/emkay-voice/ovos-skill-drawing)** | Emkay draws a line at a time and you guess – a wrong guess gets *no*, *nope* or *noooo* and one more line, a near one *close!* Play alone or with names (*"Anna, Peter and me"*): each drawing is the next player's turn, and the points are kept by name. Over 200 drawings, from animals to the Eiffel tower. Or *"teach me to draw a cat"*: Emkay draws one part at a time and you draw along on paper. |
 | <img src="../images/icons/ovos-skill-code-breaker.png" width="44"> | **[Code Breaker](https://github.com/emkay-voice/ovos-skill-code-breaker)** | Crack Emkay's secret colour code by voice – or let Emkay crack yours. |
 
