@@ -219,6 +219,7 @@ with their own credits:
 | [ovos-teacher-data-wiktionary](https://github.com/emkay-voice/ovos-teacher-data-wiktionary) | words in every Emkay language from Wiktionary – translations, meanings, other words (CC BY-SA 4.0) |
 | [ovos-teacher-data-tatoeba](https://github.com/emkay-voice/ovos-teacher-data-tatoeba) | short example sentences with their translations, from Tatoeba (CC BY 2.0 FR) |
 | [ovos-teacher-data-pictures](https://github.com/emkay-voice/ovos-teacher-data-pictures) | about 1,900 small pictures (Twemoji) with their names, 1 MB, shared by Emkay's teachers and games (CC BY 4.0) |
+| ovos-teacher-data-food-[dk](https://github.com/emkay-voice/ovos-teacher-data-food-dk), [gb](https://github.com/emkay-voice/ovos-teacher-data-food-gb), [fr](https://github.com/emkay-voice/ovos-teacher-data-food-fr), [no](https://github.com/emkay-voice/ovos-teacher-data-food-no), [se](https://github.com/emkay-voice/ovos-teacher-data-food-se) | what is in the food – nutrients per 100 g from each country's own food table – for the Cooking Teacher |
 
 The Code Teacher's hands-on part lives in Emkay Blocks: its lessons are data and its
 test runner knows nothing of Blockly, so Emkay Code uses the same lessons, and

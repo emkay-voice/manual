@@ -41,7 +41,7 @@ How Emkay hears and speaks **on the device**, in the browser. The browser ones n
 
 | | Plugin | What it does |
 |---|---|---|
-| <img src="../images/icons/ovos-audio-plugin-browser.png" width="44"> | **[ovos-audio-plugin-browser](https://github.com/emkay-voice/ovos-audio-plugin-browser)** | An **audio backend** that plays music, radio and podcasts in the browser's `<audio>` element, over the bus – instead of mpv or VLC, which a browser can't start. |
+| <img src="../images/icons/ovos-audio-plugin-browser.png" width="44"> | **[ovos-audio-plugin-browser](https://github.com/emkay-voice/ovos-audio-plugin-browser)** | The **player** for music, radio and podcasts: ovos-media plays them in the browser's `<audio>` element, over the bus – instead of mpv or VLC, which a browser can't start. Plays your own music from a folder (`file://`) too. |
 | <img src="../images/icons/ovos-ocp-tts-plugin.png" width="44"> | **[ovos-ocp-tts-plugin](https://github.com/emkay-voice/ovos-ocp-tts-plugin)** | Plays **text read aloud as media**: a `tts//…` address becomes that sentence in the device's own voice – so a fairy tale can be paused and continued like a song. |
 | <img src="../images/icons/ovos-media-provider-ha-music.png" width="44"> | **[ovos-media-provider-ha-music](https://github.com/emkay-voice/ovos-media-provider-ha-music)** | **Music Assistant through Home Assistant**: *"play Kim Larsen in the living room"*, on the room's speaker. |
 | <img src="../images/icons/ovos-media-provider-peer.png" width="44"> | **[ovos-media-provider-peer](https://github.com/emkay-voice/ovos-media-provider-peer)** | **The house's music as the Emkay's own results**, borrowed with peers and played on the Emkay – or, with a room said (*"… i stuen"*), on the house's speaker there. |
@@ -88,6 +88,7 @@ Plugins for the managers above. Each is small, in its own repo, found by its ent
 | <img src="../images/icons/ovos-phal-plugin-quiet-hours-example.png" width="44"> | **[Quiet hours (example)](https://github.com/emkay-voice/ovos-phal-plugin-quiet-hours-example)** | A working PHAL plugin and a template: turns the voice down at 22:00 and back up at 07:00. |
 | <img src="../images/icons/ovos-teacher-core.png" width="44"> | **[ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core)** | The shared library behind Emkay's teachers: lessons, levels, curriculum maps, learners, the board and the progress report – a new teacher is engines plus content ([chapter 11](11-learning.md#how-it-is-built)). |
 | <img src="../images/icons/ovos-patient-listening.png" width="44"> | **[ovos-patient-listening](https://github.com/emkay-voice/ovos-patient-listening)** | Hear a late answer without the wake word, the OVOS way (the listener's hybrid mode), with a kind "take your time" – for teachers, board games and quizzes. |
+| <img src="../images/icons/terminal.png" width="44"> | **[Emkay Terminal](https://github.com/emkay-voice/terminal)** | Not a plugin, but a part you add the same way: a **shell into the running Emkay** – files, logs, OVOS' own tools, `pip`, `git`, `xray` – installed like a skill (`emkay-terminal` on PyPI) when you turn it on. Not on by default, not on phones, behind the settings lock ([chapter 15](15-terminal.md)). |
 | <img src="../images/icons/design-emkay.png" width="44"> | **[ovos-routing-judge](https://github.com/emkay-voice/ovos-routing-judge)** | *Who took an utterance, and was it the skill that should have?* One judge for the tools that replay test sentences against OVOS (Klondike, the store's nightly test). Going to OpenVoiceOS. |
 
 ## Also in Emkay – plugins by others
@@ -110,6 +111,8 @@ Emkay understands, hears and plays – made by OpenVoiceOS and others:
 | [ovos-utterance-corrections-plugin](https://pypi.org/project/ovos-utterance-corrections-plugin/) | OpenVoiceOS | fixes words speech recognition often gets wrong |
 | [ovos-utterance-plugin-cancel](https://pypi.org/project/ovos-utterance-plugin-cancel/) | OpenVoiceOS | *"… never mind"* cancels the sentence |
 | [ovos-typed-slots-transformer](https://pypi.org/project/ovos-typed-slots-transformer/) | OpenVoiceOS | numbers, dates and the like in intents |
+| [keyword-template-matcher](https://pypi.org/project/keyword-template-matcher/), [ahocorasick-ner](https://pypi.org/project/ahocorasick-ner/) | OpenVoiceOS | finding the known words and names in a sentence, for the transformers |
+| [ovos-number-parser](https://pypi.org/project/ovos-number-parser/), [ovos-date-parser](https://pypi.org/project/ovos-date-parser/) | OpenVoiceOS | *"twenty-five"*, *"next Tuesday"* – numbers and dates in every language, for skills and transformers |
 
 **Hearing, speaking and the screen**
 
@@ -120,8 +123,9 @@ Emkay understands, hears and plays – made by OpenVoiceOS and others:
 | [ovos-stt-plugin-server](https://pypi.org/project/ovos-stt-plugin-server/) | OpenVoiceOS | OpenVoiceOS' public speech servers – only if chosen |
 | [ovos-tts-plugin-server](https://pypi.org/project/ovos-tts-plugin-server/) | OpenVoiceOS | OpenVoiceOS' public voice servers – only if chosen |
 | [ovos-gui](https://pypi.org/project/ovos-gui/) | OpenVoiceOS | the screen service, drawn by ovos-gui-visage |
-| [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage) | Oscillate Labs | the face |
-| [ovos-audio](https://pypi.org/project/ovos-audio/) | OpenVoiceOS | speech output, transformers and the media service |
+| [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage) | Oscillate Labs | the face – built for Emkay by [visage-web](https://github.com/emkay-voice/visage-web): the upstream code plus Emkay's open pull requests to it, not a fork |
+| [ovos-audio](https://pypi.org/project/ovos-audio/) | OpenVoiceOS | speech output and its dialog and TTS transformers |
+| [ovos-media](https://pypi.org/project/ovos-media/) | OpenVoiceOS | music, radio and podcasts, as on a device – with the page's `<audio>` as its player |
 
 **Media and the rest**
 
@@ -130,6 +134,7 @@ Emkay understands, hears and plays – made by OpenVoiceOS and others:
 | [ovos-media-provider-local](https://pypi.org/project/ovos-media-provider-local/) | OpenVoiceOS | your own music from a folder on the device |
 | [ovos-media-provider-news](https://pypi.org/project/ovos-media-provider-news/) | OpenVoiceOS | the news |
 | [ovos-media-provider-pyradios](https://pypi.org/project/ovos-media-provider-pyradios/) | OpenVoiceOS | internet radio |
+| [ovos-wikipedia-plugin](https://pypi.org/project/ovos-wikipedia-plugin/) | OpenVoiceOS | Wikipedia, for the Wikipedia skill |
 | [ovos-control-panel](https://pypi.org/project/ovos-control-panel/) | OpenVoiceOS | the control panel ([chapter 5](05-control-panel.md)) |
 | [ovos-persona](https://pypi.org/project/ovos-persona/) | OpenVoiceOS | personas – installed only when *Ask the house's assistant* is turned on |
 
