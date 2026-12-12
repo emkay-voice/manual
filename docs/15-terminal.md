@@ -30,8 +30,11 @@ PyPI as `emkay-terminal`.
 ## Getting in
 
 - **In Emkay** – *About Emkay → Terminal*. The first time it asks to **turn it
-  on**, which installs it like a skill. Then it opens as a panel over the face,
-  and Emkay keeps listening behind it. `exit` or Ctrl+D closes it.
+  on**, which installs it like a skill. On a wide screen it opens on the left,
+  with Emkay in a phone-wide column on the right, so you see and hear Emkay
+  while you type; on a narrow one it opens over the face, and Emkay keeps
+  listening behind it. *Over Emkay* / *Side by side* in its bar switches.
+  `exit` or Ctrl+D closes it.
 - **In Emkay Code** – as a terminal in VS Code, next to your code
   ([chapter 14](14-making-skills.md#emkay-code)).
 - **On Emkay Home** – `emkay-home shell` over ssh opens the same terminal inside
