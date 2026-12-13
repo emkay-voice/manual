@@ -75,6 +75,7 @@ hr { border:0; border-top:1px solid var(--line); margin:30px 0; }
 .pager a.next { text-align:right; }
 .langnote { background:#0c1a26; border:1px solid #1f3a52; border-radius:12px; padding:10px 14px; font-size:15px; margin:0 0 6px; }
 footer { color:var(--muted); font-size:14px; margin-top:40px; }
+.ask { margin-top:34px; padding:12px 14px; border:1px solid var(--line); border-radius:12px; font-size:15px; }
 dialog.man { background:var(--bg); color:var(--ink); border:1px solid var(--line); border-radius:16px;
              width:min(860px, 94vw); max-height:88vh; padding:0; overflow:hidden; }
 dialog.man::backdrop { background:rgba(0,0,0,.65); }
@@ -131,7 +132,7 @@ MAN_JS = """<script>
     fetch(href).then(function (r) { return r.text(); }).then(function (text) {
       var doc = new DOMParser().parseFromString(text, "text/html");
       var main = doc.querySelector("main");
-      main.querySelectorAll("footer, .pager, .langnote, hr, hr ~ p").forEach(function (e) { e.remove(); });
+      main.querySelectorAll("footer, .pager, .langnote, .ask, hr, hr ~ p").forEach(function (e) { e.remove(); });
       if (!box) {
         box = document.createElement("dialog");
         box.className = "man";
@@ -187,6 +188,30 @@ def fix_man_links(text):
     return re.sub(r"\]\(([a-z0-9_+-]+)\.md\)", r"](terminal-\1.html)", text)
 
 
+# Under each chapter: where to ask about it – the discussion category that fits.
+DISCUSSIONS = "https://github.com/orgs/emkay-voice/discussions"
+ASK = {
+    "07-": ("emkay-home-help", "Emkay Home Help"),
+    "08-": ("emkay-home-help", "Emkay Home Help"),
+    "09-": ("smart-home", "Smart home"),
+    "11-": ("teachers", "Teachers"),
+    "12-": ("store-skills", "Store &amp; Skills"),
+    "13-": ("plugins-voices", "Plugins &amp; Voices"),
+    "14-": ("emkay-dev", "Emkay Dev"),
+    "15-": ("emkay-dev", "Emkay Dev"),
+}
+
+
+def ask(here):
+    """A line under a chapter: where to ask about it (none on the contents)."""
+    if not here or here == "index.html":
+        return ""
+    slug, name = ASK.get(here[:3], ("emkay-help", "Emkay Help"))
+    return (f'<p class="ask">Questions about this chapter, or an idea? Ask in '
+            f'<a href="{DISCUSSIONS}/categories/{slug}">{name}</a> in Emkay\'s discussions '
+            f'– reading needs no account.</p>')
+
+
 def page(title, body, here, pages, prev=None, nxt=None):
     toc = "\n".join(
         f'<li><a href="{name}"{" class=\"here\"" if name == here else ""}>{html.escape(t)}</a></li>'
@@ -217,6 +242,7 @@ def page(title, body, here, pages, prev=None, nxt=None):
 </nav>
 <main>
 {body}
+{ask(here) if body and not title.endswith("– Emkay Terminal") else ""}
 {pager}
 <footer>Apache-2.0 · made by <a href="https://github.com/emkay-voice">emkay-voice</a> ·
 <a href="https://github.com/emkay-voice/manual">edit on GitHub</a></footer>
