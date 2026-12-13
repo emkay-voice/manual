@@ -132,3 +132,16 @@ The **reference skill** – the one to look at when in doubt – is
 What turns out well goes to OpenVoiceOS as pull requests: templates, fixes,
 pages for the control panel, whole repos (relicensed Apache-2.0 first). Emkay
 is built on OpenVoiceOS, and it should leave OpenVoiceOS better than it found it.
+
+## Testing in a particular Emkay: profiles
+
+A skill made for eight-year-olds in Danish should be tested in such an Emkay.
+In Emkay Code, *Emkay: Start with a profile…* starts the dev Emkay with one of
+emkay.ai's profiles, or the project's own `.emkay/profile.json` – in git, so
+everyone who opens the project tests against the same Emkay. The status bar
+shows which profile runs; each has its own storage. No profile in the project
+yet? The list offers to make one.
+
+The same file gives the README a **Try it in Emkay** link, with the skill
+straight from GitHub – the template has it. What a profile can say, versions
+and GitHub skills included, is in [chapter 16](16-profiles.md).
