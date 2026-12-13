@@ -63,6 +63,10 @@ the [design handbook](https://github.com/emkay-voice/design/blob/main/guide/docs
 `python tools/build.py` makes the web version in `site/`; GitHub Actions
 builds and publishes it on every push to `main`.
 
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Emkay Help](https://github.com/orgs/emkay-voice/discussions/categories/emkay-help) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/manual/issues).
+
 ## License
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
