@@ -98,10 +98,14 @@ while it listens or speaks – so the next person finds a fresh Emkay.
 Kiosk mode only comes from emkay.ai's own profiles. A link from elsewhere can't
 turn someone's Emkay into a locked kiosk.
 
-A microphone in a public room should be honest about itself. Put a small sign
-next to the screen that says what happens with what is said – on Emkay, nothing
-leaves the device unless you chose a server ([chapter 10](10-privacy.md)). How
-to keep a device on Emkay and nothing else is on
+A kiosk listens when the microphone is **tapped** – it doesn't listen for a
+wake word in a public room (a profile can say `"tap_to_talk": false`).
+
+A microphone in a public room should be honest about itself. Print the sign at
+`app.emkay.ai/sign.html?lang=da-DK` (any of Emkay's languages) and put it next
+to the screen: what it is, how to talk to it, and that what is said is
+understood on the device and not kept ([chapter 10](10-privacy.md)). How to
+keep a device on Emkay and nothing else is on
 [emkay.ai/kiosk](https://emkay.ai/kiosk/).
 
 ## For testers: scripts and the terminal
@@ -121,6 +125,29 @@ emkay debug --xray | issue "Dice"   # what happened with them, straight into an 
 long it took; what was said is left out unless `--all`. `--trace trace.json`
 saves every bus message as a file to attach. With `repro.sh` in the issue,
 whoever picks it up gets exactly the same run.
+
+## My whole Emkay – moving it, or keeping a backup
+
+A profile is the light kind you can share: no codes, no keys. *About Emkay →
+Save my whole Emkay* is everything – the control panel's code, the
+connections, every skill's settings, the teachers' learners, My Emkay's group
+– so it is **never a link, only a file**, `emkay-<date>.emkay`, locked with a
+passphrase you choose. Without the passphrase nobody can open it; write it down
+somewhere safe.
+
+*About Emkay → Restore from a file* opens it again: the passphrase, then what
+it holds, then **Replace this Emkay** (moving it here) or **Run it beside**
+(in its own storage, like a profile, with its own link). The models and other
+downloads are not in the file; they are fetched again.
+
+## A new Emkay from My Emkay, already set up
+
+On my.emkay.ai, *Add an Emkay* asks **Set it up like**: Emkay's defaults, one
+of your Emkays as it is now ("like the kitchen"), or one of emkay.ai's
+profiles. The QR code still holds only the join code and a name; the new
+Emkay joins, reads the setup from the group, lays it in and starts again –
+joined, synced and set up. Every Emkay in a group shares its own setup (never a
+code) so the others can be made like it ([chapter 6](06-together.md)).
 
 ## Making your own
 
