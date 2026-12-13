@@ -1,4 +1,4 @@
-# 17. Thanks
+# 18. Thanks
 
 Emkay is a thin layer on a very large amount of other people's work. This
 page says thank you to it – the projects first, and people where they made a
