@@ -111,9 +111,23 @@ room (auto volume, good manners) also stay on the device – the menu says so.
   are in the control panel.
 - **Skill store** – find and add more skills.
 - **Control panel** – language, voice, wake word, skills and everything else.
-- **About Emkay** – who made it and what it stands on, the version, and for
-  developers: skills installed **From GitHub**, the **Terminal**
-  ([chapter 15](15-terminal.md)) and **Show log**.
+- **Backup & share** – **Save my whole Emkay** to a file locked with a
+  passphrase, **Restore from a file**, and **Share my setup** as a link
+  ([chapter 16](16-profiles.md)). Saving and restoring are behind the settings
+  lock; sharing never holds a code. Ready-made setups to try are on
+  [emkay.ai/profiles](https://emkay.ai/profiles/).
+- **Emkay Dev** – for developers: skills installed **From GitHub**, the
+  **Terminal** ([chapter 15](15-terminal.md)) and **Show log**. Only there when
+  it is switched on (below).
+- **About Emkay** – who made it and what it stands on, the version and the
+  links. And one switch: **Show Emkay Dev**.
+
+**Emkay Dev is a visible switch, not a secret.** There are no hidden taps in
+Emkay: an open assistant shows what it can do. Emkay Dev is off at first, so
+the menu stays simple, and you turn it on in *About Emkay*. It turns on by
+itself the first time a skill comes from GitHub, Emkay Blocks or Emkay Code –
+then you are a developer already. Switched off, it stays off. Installing from
+Blocks, Code or a GitHub link works either way.
 
 At the bottom a small line tells whether Emkay's files are **kept on this
 device**, or whether the browser may clear them – then keep a backup (control

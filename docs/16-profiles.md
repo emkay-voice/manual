@@ -32,7 +32,7 @@ and a QR code.
 | `app.emkay.ai/#setup=eyJpZCI6…` | the whole profile inside the link – the part after `#` never reaches a server |
 | `app.emkay.ai/pr/312/?setup=review-everything` | a test build of a pull request (listed at app.emkay.ai/boot/) with a profile: the change, the skills and the language in one link |
 
-**Share my setup** in Emkay (*⚙ → About Emkay*) copies a link of the Emkay you
+**Share my setup** in Emkay (*⚙ → Backup & share*) copies a link of the Emkay you
 have now – its language, its Light or full Emkay, and the skills it added or left
 out. Never a code, a key or anything said. It is a `#setup=` link, so you can
 paste it in a message or make a QR code of it.
@@ -56,7 +56,8 @@ paste it in a message or make a QR code of it.
   "lock": false,
   "persist": "once",
   "terminal": true,
-  "scripts": { "routing.sh": "xray \"what time is it\"\n" }
+  "scripts": { "routing.sh": "xray \"what time is it\"\n" },
+  "emkay": "b/435"
 }
 ```
 
@@ -68,12 +69,67 @@ paste it in a message or make a QR code of it.
 | `base` | `light` ([Emkay Light](03-emkay-in-a-browser.md)) or `full` |
 | `age`, `learner` | who it is for. The teachers ([chapter 11](11-learning.md)) get a learner of that name, at the grade for that age, so they start at the right level and don't ask who is there. An age **never** turns on a teacher a parent has to turn on. |
 | `skills.only` | only these skills – plus Emkay's own (the face, "I don't understand", volume, Guardian, the store, the screen, the time) |
-| `skills.add` | installed from the store at the first start, as *Get* does |
+| `skills.add` | installed at the first start, as the store's *Get* does – a name, a name with a version, or straight from GitHub (below) |
 | `skills.remove` | left out |
 | `settings` | a piece of `mycroft.conf` ([chapter 2](02-openvoiceos.md)). The control panel's code and Emkay's own bookkeeping can't be set. |
 | `lock` | the settings locked, with a code nobody knows ([chapter 5](05-control-panel.md)) |
 | `persist` | `once` – laid in at the first start, then a normal Emkay you can change. `never` – a kiosk, below. |
 | `terminal`, `scripts` | the terminal opens beside Emkay, with the scripts in `~/scripts` – below |
+| `emkay` | which Emkay it runs in – below |
+
+## Pinned: exactly this version
+
+To show what you are working on, or to make a bug come back exactly as it
+was, a profile can pin things down.
+
+**A skill's version, or a skill from GitHub.** In `skills.add` and
+`skills.only`:
+
+| Written as | Installs |
+|---|---|
+| `ovos-skill-yatzy` | the newest |
+| `ovos-skill-yatzy==0.4.2` | that version (`>=`, `<`, `~=` work too) |
+| `github:you/ovos-skill-coffee` | straight from the repository, its default branch |
+| `github:you/ovos-skill-coffee@fix-dice` | a branch, a tag or a commit |
+
+A skill from GitHub is installed the same way as a `?install=github:` link
+([chapter 14](14-making-skills.md)). It hasn't been through the store's
+checks, so a profile from elsewhere says so **in red** on its card, with the
+repositories named, before it starts.
+
+**Emkay itself.** `"emkay"` names the Emkay the profile runs in: `"stable"`,
+a build (`"b/435"`), a pull request's test build (`"pr/340"`) or a version
+(`"0.1.0"`: its newest build). These are the versions
+[app.emkay.ai/boot/](https://app.emkay.ai/boot/) lists. Before anything
+starts, Emkay moves to that version with the profile; one that is already
+it stays. A build that isn't kept any more says so, and the profile runs in
+the Emkay that opened it.
+
+## Try it in Emkay – a link in the skill's repository
+
+A skill's own repository can say how it is meant to be tried, in
+`.emkay/profile.json` beside the code:
+
+```json
+{
+  "id": "try-ovos-skill-coffee",
+  "name": "Try ovos-skill-coffee",
+  "lang": "da-DK",
+  "skills": { "add": ["github:you/ovos-skill-coffee@main"] }
+}
+```
+
+Then the README can have a link that starts it –
+`https://app.emkay.ai/?setup=https://raw.githubusercontent.com/you/ovos-skill-coffee/main/.emkay/profile.json`
+– and anyone who reads about the skill can see it working, in the language
+and at the age it is made for, without installing anything. The skill
+template has both ([chapter 14](14-making-skills.md)).
+
+It is the same file **Emkay Code** starts its Emkay with: *Emkay: Start with
+a profile…* lists the project's own (`.emkay/profile.json`, or several in
+`.emkay/profiles/`) and emkay.ai's, and the status bar shows which one runs.
+Each profile gets its own storage in the dev Emkay too, so a test in Danish at
+age 8 never mixes with one in English as a grown-up.
 
 ## Asked first
 
@@ -128,14 +184,14 @@ whoever picks it up gets exactly the same run.
 
 ## My whole Emkay – moving it, or keeping a backup
 
-A profile is the light kind you can share: no codes, no keys. *About Emkay →
-Save my whole Emkay* is everything – the control panel's code, the
+A profile is the light kind you can share: no codes, no keys. *⚙ → Backup &
+share → Save my whole Emkay* is everything – the control panel's code, the
 connections, every skill's settings, the teachers' learners, My Emkay's group
 – so it is **never a link, only a file**, `emkay-<date>.emkay`, locked with a
 passphrase you choose. Without the passphrase nobody can open it; write it down
 somewhere safe.
 
-*About Emkay → Restore from a file* opens it again: the passphrase, then what
+*Backup & share → Restore from a file* opens it again: the passphrase, then what
 it holds, then **Replace this Emkay** (moving it here) or **Run it beside**
 (in its own storage, like a profile, with its own link). The models and other
 downloads are not in the file; they are fetched again.
