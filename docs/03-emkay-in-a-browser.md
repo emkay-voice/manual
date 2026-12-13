@@ -152,6 +152,13 @@ build is also published as one download, the release `site`, which is how
 
 Emkay runs OVOS' **alpha** channel, on purpose: Emkay helps test what comes next.
 
+You don't have to take the newest. [app.emkay.ai/boot](https://app.emkay.ai/boot/)
+lets you choose the newest **stable** release or one of a few earlier builds
+instead, try a test build of a change that isn't in Emkay yet, or start in
+**safe mode** – without your skills, on default settings. Bookmark it: it is
+the way in when Emkay won't start. More in
+[chapter 4](04-menus.md#when-something-goes-wrong-versions-and-safe-mode).
+
 ## Different screens
 
 Emkay fills whatever window it gets. For a screen that is Emkay's alone – a

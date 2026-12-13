@@ -49,4 +49,6 @@ A small dictionary of the words this manual uses.
 | **Klondike** | ovos-klondike-mercantile – finds OVOS skills on GitHub; feeds the store |
 | **the house page** | Emkay Home's own front page |
 | **QR code** | how devices join anything: My Emkay, the house, Emkay Home – never a link in a mail |
+| **/boot** | [app.emkay.ai/boot](https://app.emkay.ai/boot/) – choose a version, try a test build, or start in safe mode ([chapter 4](04-menus.md#when-something-goes-wrong-versions-and-safe-mode)) |
+| **safe mode** | Emkay without the skills you installed, on default settings, saving nothing – for when a skill gets in the way |
 | **profile** | a ready-made Emkay in a small file – one link starts it ([chapter 16](16-profiles.md)); *Emkay Light* is the built-in profile for small devices |

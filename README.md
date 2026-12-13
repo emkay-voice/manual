@@ -20,7 +20,7 @@ Read it on **[emkay.ai/manual](https://emkay.ai/manual/)** or right here on GitH
 **Emkay**
 
 - 3. [Emkay in a browser](docs/03-emkay-in-a-browser.md) – how a whole assistant runs in a web page
-- 4. [Emkay's menus](docs/04-menus.md) – the corners, ⚙, Hears, Speaks and Thinks
+- 4. [Emkay's menus](docs/04-menus.md) – the corners, ⚙, Hears, Speaks and Thinks; versions and safe mode at /boot
 - 5. [The control panel](docs/05-control-panel.md) – where everything else is set
 
 **Several Emkays**
