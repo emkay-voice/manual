@@ -45,8 +45,9 @@ Read it on **[emkay.ai/manual](https://emkay.ai/manual/)** or right here on GitH
 - 14. [Making skills](docs/14-making-skills.md) – Emkay Dev, Blocks, Code, the store and the house rules
 - 15. [Emkay Terminal](docs/15-terminal.md) – a shell into Emkay, for those who love one
 - 16. [Ready-made profiles](docs/16-profiles.md) – one link for a tester, a class or a reception
-- 17. [Words](docs/17-words.md) – a small dictionary
-- 18. [Thanks](docs/18-thanks.md) – to Mycroft, OpenVoiceOS and everything Emkay stands on
+- 17. [Emkay on a Mark II or a Raspberry Pi](docs/17-on-a-device.md) – an image for the USB stick: the device itself is the Emkay
+- 18. [Words](docs/18-words.md) – a small dictionary
+- 19. [Thanks](docs/19-thanks.md) – to Mycroft, OpenVoiceOS and everything Emkay stands on
 
 ## Keeping it true
 
