@@ -1,4 +1,4 @@
-# 13. The plugins
+# 14. The plugins
 
 Plugins give OpenVoiceOS its ears, voice and hands ([chapter 2](02-openvoiceos.md#plugins)).
 Everything here is an ordinary OVOS plugin in its own repo, made for Emkay and usable on any OVOS
@@ -13,16 +13,16 @@ In Emkay most of them are already there. On another OVOS, `pip install` the pack
 | | Plugin | What it does |
 |---|---|---|
 | <img src="../images/icons/ovos-phal-plugin-browser.png" width="44"> | **[ovos-phal-plugin-browser](https://github.com/emkay-voice/ovos-phal-plugin-browser)** | The hardware of a **browser tab**: volume, location (from the browser's geolocation), power and restart, connectivity, sensors (battery, light, motion, how the device lies …), the camera and *someone is there*, MIDI keyboards, kiosk (full screen, keep awake, install), local only, choosing microphone and speaker, and getting your attention when Emkay is behind other windows. Every sensor is off until turned on. |
-| <img src="../images/icons/ovos-phal-plugin-midi.png" width="44"> | **[ovos-phal-plugin-midi](https://github.com/emkay-voice/ovos-phal-plugin-midi)** | A **MIDI instrument on the bus**: skills send notes, drum beats or whole `.mid`/`.kar` files with a time to play them, and the synth plays them in time – the music under karaoke, the jam band, the coach and Blocks' ♪ blocks. MIDI keyboards come back as `ovos.midi.input`. |
-| <img src="../images/icons/ovos-PHAL-plugin-peers.png" width="44"> | **[ovos-PHAL-plugin-peers](https://github.com/emkay-voice/ovos-PHAL-plugin-peers)** | **Sharing and lending** between devices on the LAN ([chapter 8](08-sharing-and-lending.md)). |
-| <img src="../images/icons/ovos-PHAL-plugin-sync.png" width="44"> | **[ovos-PHAL-plugin-sync](https://github.com/emkay-voice/ovos-PHAL-plugin-sync)** | **My Emkay**: your devices as one assistant, synced through a sealed storage ([chapter 6](06-together.md)). |
-| <img src="../images/icons/ovos-PHAL-plugin-home.png" width="44"> | **[ovos-PHAL-plugin-home](https://github.com/emkay-voice/ovos-PHAL-plugin-home)** | **The home** manager: every brand behind one contract, `ovos.home.*` ([chapter 9](09-the-home.md)). |
+| <img src="../images/icons/ovos-phal-plugin-midi.png" width="44"> | **[ovos-phal-plugin-midi](https://github.com/emkay-voice/ovos-phal-plugin-midi)** | A **MIDI instrument on the bus**: skills send notes, drum beats or whole `.mid`/`.kar` files with a time to play them, and the synth plays them in time – the music under karaoke, the jam band, the coach and Blocks' ♪ blocks. MIDI keyboards come back as `ovos.midi.input`. The music goes down while Emkay speaks and listens – and stays down between the two, so an answer to a question is heard over the band. |
+| <img src="../images/icons/ovos-PHAL-plugin-peers.png" width="44"> | **[ovos-PHAL-plugin-peers](https://github.com/emkay-voice/ovos-PHAL-plugin-peers)** | **Sharing and lending** between devices on the LAN ([chapter 9](09-sharing-and-lending.md)). |
+| <img src="../images/icons/ovos-PHAL-plugin-sync.png" width="44"> | **[ovos-PHAL-plugin-sync](https://github.com/emkay-voice/ovos-PHAL-plugin-sync)** | **My Emkay**: your devices as one assistant, synced through a sealed storage ([chapter 7](07-together.md)). |
+| <img src="../images/icons/ovos-PHAL-plugin-home.png" width="44"> | **[ovos-PHAL-plugin-home](https://github.com/emkay-voice/ovos-PHAL-plugin-home)** | **The home** manager: every brand behind one contract, `ovos.home.*` ([chapter 10](10-the-home.md)). |
 | <img src="../images/icons/ovos-PHAL-plugin-media-output.png" width="44"> | **[ovos-PHAL-plugin-media-output](https://github.com/emkay-voice/ovos-PHAL-plugin-media-output)** | **The house's speakers**, room by room, behind one contract, `ovos.media.output.*`: *"play it in the living room"* on a Chromecast, a Snapcast group or a Home Assistant player – the speaker fetches the music itself. Kinds of speakers are plugins. |
-| <img src="../images/icons/ovos-PHAL-plugin-media-lender.png" width="44"> | **[ovos-PHAL-plugin-media-lender](https://github.com/emkay-voice/ovos-PHAL-plugin-media-lender)** | **A search of the house's music**, for other devices to play: it asks the house's media providers and gives each result an address of the house's ([chapter 8](08-sharing-and-lending.md#music)). |
+| <img src="../images/icons/ovos-PHAL-plugin-media-lender.png" width="44"> | **[ovos-PHAL-plugin-media-lender](https://github.com/emkay-voice/ovos-PHAL-plugin-media-lender)** | **A search of the house's music**, for other devices to play: it asks the house's media providers and gives each result an address of the house's ([chapter 9](09-sharing-and-lending.md#music)). |
 | <img src="../images/icons/ovos-PHAL-plugin-calendar.png" width="44"> | **[ovos-PHAL-plugin-calendar](https://github.com/emkay-voice/ovos-PHAL-plugin-calendar)** | The household's **calendars, lists and schedules** behind one contract, `ovos.calendar.*` and `ovos.lists.*`, with sources as plugins. |
-| <img src="../images/icons/ovos-PHAL-plugin-network-scanner.png" width="44"> | **[ovos-PHAL-plugin-network-scanner](https://github.com/emkay-voice/ovos-PHAL-plugin-network-scanner)** | **What is on the network, who is home and whether the internet works**: scans with mDNS and the neighbour table, follows the devices you choose by their MAC, and tells the bus when someone comes home or leaves and when the internet goes and comes back – router or provider. No root, nothing sent out; the page *On the network* in the control panel. Comes with Emkay Home ([chapter 7](07-emkay-home.md#who-is-home-and-the-internet)). |
-| <img src="../images/icons/ovos-PHAL-plugin-netpolicy.png" width="44"> | **[ovos-PHAL-plugin-netpolicy](https://github.com/emkay-voice/ovos-PHAL-plugin-netpolicy)** | Which services may reach the internet, **enforced in the device's firewall**, and *local only* – for Emkay Home and any OVOS on Linux ([chapter 10](10-privacy.md)). |
-| <img src="../images/icons/ovos-phal-plugin-ha-link.png" width="44"> | **[ovos-phal-plugin-ha-link](https://github.com/emkay-voice/ovos-phal-plugin-ha-link)** | Links the device to **Home Assistant**, so it shows up there with the OpenVoiceOS integration ([chapter 9](09-the-home.md#home-assistant)). |
+| <img src="../images/icons/ovos-PHAL-plugin-network-scanner.png" width="44"> | **[ovos-PHAL-plugin-network-scanner](https://github.com/emkay-voice/ovos-PHAL-plugin-network-scanner)** | **What is on the network, who is home and whether the internet works**: scans with mDNS and the neighbour table, follows the devices you choose by their MAC, and tells the bus when someone comes home or leaves and when the internet goes and comes back – router or provider. No root, nothing sent out; the page *On the network* in the control panel. Comes with Emkay Home ([chapter 8](08-emkay-home.md#who-is-home-and-the-internet)). |
+| <img src="../images/icons/ovos-PHAL-plugin-netpolicy.png" width="44"> | **[ovos-PHAL-plugin-netpolicy](https://github.com/emkay-voice/ovos-PHAL-plugin-netpolicy)** | Which services may reach the internet, **enforced in the device's firewall**, and *local only* – for Emkay Home and any OVOS on Linux ([chapter 11](11-privacy.md)). |
+| <img src="../images/icons/ovos-phal-plugin-ha-link.png" width="44"> | **[ovos-phal-plugin-ha-link](https://github.com/emkay-voice/ovos-phal-plugin-ha-link)** | Links the device to **Home Assistant**, so it shows up there with the OpenVoiceOS integration ([chapter 10](10-the-home.md#home-assistant)). |
 | <img src="../images/icons/ovos-network-log.png" width="44"> | **[ovos-network-log](https://github.com/emkay-voice/ovos-network-log)** | The **network log** for any OVOS: every request, by host and who asked – never what was said. Optionally sent on the bus as `ovos.network.request`. |
 
 ## Speech
@@ -41,7 +41,7 @@ How Emkay hears and speaks **on the device**, in the browser. The browser ones n
 
 | | Plugin | What it does |
 |---|---|---|
-| <img src="../images/icons/ovos-audio-plugin-browser.png" width="44"> | **[ovos-audio-plugin-browser](https://github.com/emkay-voice/ovos-audio-plugin-browser)** | The **player** for music, radio and podcasts: ovos-media plays them in the browser's `<audio>` element, over the bus – instead of mpv or VLC, which a browser can't start. Plays your own music from a folder (`file://`) too. |
+| <img src="../images/icons/ovos-audio-plugin-browser.png" width="44"> | **[ovos-audio-plugin-browser](https://github.com/emkay-voice/ovos-audio-plugin-browser)** | The **player** for music, radio and podcasts: ovos-media plays them in the browser's `<audio>` element, over the bus – instead of mpv or VLC, which a browser can't start. Plays your own music from a folder (`file://`) too. And the **video player**, `ovos-media-video-plugin-screen`: video plays on the screen itself ([chapter 4](04-the-screen.md#music-video-and-maps)). |
 | <img src="../images/icons/ovos-ocp-tts-plugin.png" width="44"> | **[ovos-ocp-tts-plugin](https://github.com/emkay-voice/ovos-ocp-tts-plugin)** | Plays **text read aloud as media**: a `tts//…` address becomes that sentence in the device's own voice – so a fairy tale can be paused and continued like a song. |
 | <img src="../images/icons/ovos-media-provider-ha-music.png" width="44"> | **[ovos-media-provider-ha-music](https://github.com/emkay-voice/ovos-media-provider-ha-music)** | **Music Assistant through Home Assistant**: *"play Kim Larsen in the living room"*, on the room's speaker. |
 | <img src="../images/icons/ovos-media-provider-peer.png" width="44"> | **[ovos-media-provider-peer](https://github.com/emkay-voice/ovos-media-provider-peer)** | **The house's music as the Emkay's own results**, borrowed with peers and played on the Emkay – or, with a room said (*"… i stuen"*), on the house's speaker there. |
@@ -55,7 +55,7 @@ Plugins that change who answers.
 | | Plugin | What it does |
 |---|---|---|
 | <img src="../images/icons/ovos-assist-pipeline-plugin.png" width="44"> | **[ovos-assist-pipeline-plugin](https://github.com/emkay-voice/ovos-assist-pipeline-plugin)** | A **pipeline step**: what Home Assistant's Assist recognizes goes to Home Assistant; everything else stays with OVOS. |
-| <img src="../images/icons/ovos-peer-persona-plugin.png" width="44"> | **[ovos-peer-persona-plugin](https://github.com/emkay-voice/ovos-peer-persona-plugin)** | **A persona another device lends, as your own**: the house's large model, asked only when nothing on the Emkay knew ([chapter 8](08-sharing-and-lending.md#the-houses-assistant)). |
+| <img src="../images/icons/ovos-peer-persona-plugin.png" width="44"> | **[ovos-peer-persona-plugin](https://github.com/emkay-voice/ovos-peer-persona-plugin)** | **A persona another device lends, as your own**: the house's large model, asked only when nothing on the Emkay knew ([chapter 9](09-sharing-and-lending.md#the-houses-assistant)). |
 
 ## Home brands, speakers and calendar sources
 
@@ -86,9 +86,10 @@ Plugins for the managers above. Each is small, in its own repo, found by its ent
 | | Plugin | What it does |
 |---|---|---|
 | <img src="../images/icons/ovos-phal-plugin-quiet-hours-example.png" width="44"> | **[Quiet hours (example)](https://github.com/emkay-voice/ovos-phal-plugin-quiet-hours-example)** | A working PHAL plugin and a template: turns the voice down at 22:00 and back up at 07:00. |
-| <img src="../images/icons/ovos-teacher-core.png" width="44"> | **[ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core)** | The shared library behind Emkay's teachers: lessons, levels, curriculum maps, learners, the board and the progress report – a new teacher is engines plus content ([chapter 11](11-learning.md#how-it-is-built)). |
+| <img src="../images/icons/ovos-teacher-core.png" width="44"> | **[ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core)** | The shared library behind Emkay's teachers: lessons, levels, curriculum maps, learners, the board and the progress report – a new teacher is engines plus content ([chapter 12](12-learning.md#how-it-is-built)). |
 | <img src="../images/icons/ovos-patient-listening.png" width="44"> | **[ovos-patient-listening](https://github.com/emkay-voice/ovos-patient-listening)** | Hear a late answer without the wake word, the OVOS way (the listener's hybrid mode), with a kind "take your time" – for teachers, board games and quizzes. |
-| <img src="../images/icons/terminal.png" width="44"> | **[Emkay Terminal](https://github.com/emkay-voice/terminal)** | Not a plugin, but a part you add the same way: a **shell into the running Emkay** – files, logs, OVOS' own tools, `pip`, `git`, `xray` – installed like a skill (`emkay-terminal` on PyPI) when you turn it on. Not on by default, not on phones, behind the settings lock ([chapter 15](15-terminal.md)). |
+| <img src="../images/icons/ovos-gui-web.png" width="44"> | **[ovos-gui-web](https://github.com/emkay-voice/ovos-gui-web)** | Not a plugin either: **the screen** – the face and what skills show, as a GUI-1 client for the web. Emkay's screen, and usable on any OVOS from a browser or as a library; faces come as packs ([chapter 4](04-the-screen.md)). |
+| <img src="../images/icons/terminal.png" width="44"> | **[Emkay Terminal](https://github.com/emkay-voice/terminal)** | Not a plugin, but a part you add the same way: a **shell into the running Emkay** – files, logs, OVOS' own tools, `pip`, `git`, `xray` – installed like a skill (`emkay-terminal` on PyPI) when you turn it on. Not on by default, not on phones, behind the settings lock ([chapter 16](16-terminal.md)). |
 | <img src="../images/icons/design-emkay.png" width="44"> | **[ovos-routing-judge](https://github.com/emkay-voice/ovos-routing-judge)** | *Who took an utterance, and was it the skill that should have?* One judge for the tools that replay test sentences against OVOS (Klondike, the store's nightly test). Going to OpenVoiceOS. |
 
 ## Also in Emkay – plugins by others
@@ -122,8 +123,7 @@ Emkay understands, hears and plays – made by OpenVoiceOS and others:
 | [ovos-ww-plugin-precise-onnx](https://pypi.org/project/ovos-ww-plugin-precise-onnx/) | OpenVoiceOS | *"Hey Mycroft"* – run in the page with precise-onnx-js |
 | [ovos-stt-plugin-server](https://pypi.org/project/ovos-stt-plugin-server/) | OpenVoiceOS | OpenVoiceOS' public speech servers – only if chosen |
 | [ovos-tts-plugin-server](https://pypi.org/project/ovos-tts-plugin-server/) | OpenVoiceOS | OpenVoiceOS' public voice servers – only if chosen |
-| [ovos-gui](https://pypi.org/project/ovos-gui/) | OpenVoiceOS | the screen service, drawn by ovos-gui-visage |
-| [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage) | Oscillate Labs | the face – built for Emkay by [visage-web](https://github.com/emkay-voice/visage-web): the upstream code plus Emkay's open pull requests to it, not a fork |
+| [ovos-gui](https://pypi.org/project/ovos-gui/) | OpenVoiceOS | the screen service: keeps each skill's pages – drawn by [ovos-gui-web](04-the-screen.md) |
 | [ovos-audio](https://pypi.org/project/ovos-audio/) | OpenVoiceOS | speech output and its dialog and TTS transformers |
 | [ovos-media](https://pypi.org/project/ovos-media/) | OpenVoiceOS | music, radio and podcasts, as on a device – with the page's `<audio>` as its player |
 
@@ -135,7 +135,7 @@ Emkay understands, hears and plays – made by OpenVoiceOS and others:
 | [ovos-media-provider-news](https://pypi.org/project/ovos-media-provider-news/) | OpenVoiceOS | the news |
 | [ovos-media-provider-pyradios](https://pypi.org/project/ovos-media-provider-pyradios/) | OpenVoiceOS | internet radio |
 | [ovos-wikipedia-plugin](https://pypi.org/project/ovos-wikipedia-plugin/) | OpenVoiceOS | Wikipedia, for the Wikipedia skill |
-| [ovos-control-panel](https://pypi.org/project/ovos-control-panel/) | OpenVoiceOS | the control panel ([chapter 5](05-control-panel.md)) |
+| [ovos-control-panel](https://pypi.org/project/ovos-control-panel/) | OpenVoiceOS | the control panel ([chapter 6](06-control-panel.md)) |
 | [ovos-persona](https://pypi.org/project/ovos-persona/) | OpenVoiceOS | personas – installed only when *Ask the house's assistant* is turned on |
 
 The exact lists are Emkay's [`requirements/`](https://github.com/emkay-voice/emkay/tree/main/requirements).
@@ -148,18 +148,19 @@ The contracts the plugins answer, so other devices can take part. Each links to 
 |---|---|---|
 | `mycroft.volume.*`, `ovos.phal.sensor`, `ovos.phal.camera.*` | volume, sensors, camera – as OVOS' own plugins | the browser plugin; OVOS' device plugins |
 | `ovos.kiosk.*` | full screen, keep awake, install as app | the browser plugin |
-| `ovos.local_only*` | local only ([chapter 10](10-privacy.md#local-only)) | the browser plugin, netpolicy |
+| `ovos.local_only*` | local only ([chapter 11](11-privacy.md#local-only)) | the browser plugin, netpolicy |
 | `ovos.network.request` | one request went out (sent, not asked) | Emkay, ovos-network-log, peers |
 | `ovos.midi.*` | notes, files, keyboards | ovos-phal-plugin-midi |
 | `ovos.jamband.background.*` | background music for other skills (the coach) | ovos-skill-jamband |
 | `ovos.karaoke.sing` | sing a song | ovos-skill-karaoke |
-| `ovos.home.*` | the home ([chapter 9](09-the-home.md#the-contract)) | ovos-PHAL-plugin-home |
+| `ovos.home.*` | the home ([chapter 10](10-the-home.md#the-contract)) | ovos-PHAL-plugin-home |
 | `ovos.calendar.*`, `ovos.lists.*` | calendars, lists, schedules | ovos-PHAL-plugin-calendar |
 | `ovos.presence.arrived`, `ovos.presence.left` | someone came home or left (sent, not asked) | ovos-PHAL-plugin-network-scanner |
 | `ovos.internet.lost`, `ovos.internet.back` | the internet went or came back – router or provider (sent, not asked) | ovos-PHAL-plugin-network-scanner |
 | `ovos.netscan.*` | scan, who is home, the internet ([SPEC](https://github.com/emkay-voice/ovos-PHAL-plugin-network-scanner/blob/main/SPEC.md)) | ovos-PHAL-plugin-network-scanner |
-| `ovos.media.search`, `ovos.media.featured` | a search of the house's music ([chapter 8](08-sharing-and-lending.md#music)) | ovos-PHAL-plugin-media-lender |
+| `ovos.media.search`, `ovos.media.featured` | a search of the house's music ([chapter 9](09-sharing-and-lending.md#music)) | ovos-PHAL-plugin-media-lender |
 | `ovos.media.output.*` | the house's speakers, room by room | ovos-PHAL-plugin-media-output |
-| `ovos.sync.*` | events and values across your devices ([chapter 6](06-together.md#for-skills-the-bus)) | ovos-PHAL-plugin-sync |
-| `ovos.peers.*` | sharing and lending ([chapter 8](08-sharing-and-lending.md#on-the-bus)) | ovos-PHAL-plugin-peers |
+| `ovos.sync.*` | events and values across your devices ([chapter 7](07-together.md#for-skills-the-bus)) | ovos-PHAL-plugin-sync |
+| `ovos.peers.*` | sharing and lending ([chapter 9](09-sharing-and-lending.md#on-the-bus)) | ovos-PHAL-plugin-peers |
 | `ovos.attention*` | get the user's attention (notification, come to the front) | the browser plugin |
+| `ovos.face.*`, `visage.face.*` | the face: expressions, which face, asleep ([chapter 4](04-the-screen.md#the-face)) | the screen, ovos-gui-web; visage |

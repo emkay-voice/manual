@@ -21,4 +21,4 @@ cal 12 2026
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man cal`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man cal`

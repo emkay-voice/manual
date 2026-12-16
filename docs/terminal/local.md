@@ -24,4 +24,4 @@ greet() { local who=$1; echo "hi $who"; }
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man local`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man local`

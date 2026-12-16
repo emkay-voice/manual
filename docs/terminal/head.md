@@ -31,4 +31,4 @@ head -n 3 notes.txt
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man head`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man head`

@@ -24,4 +24,4 @@ is_big() { [ $1 -gt 10 ]; return; }
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man return`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man return`

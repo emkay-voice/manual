@@ -21,4 +21,4 @@ for i in $(seq 1 3); do echo $i; done
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man seq`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man seq`

@@ -32,4 +32,4 @@ rm -r old-folder
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man rm`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man rm`

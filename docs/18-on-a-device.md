@@ -1,4 +1,4 @@
-# 17. Emkay on a Mark II or a Raspberry Pi
+# 18. Emkay on a Mark II or a Raspberry Pi
 
 ## The idea
 
@@ -18,7 +18,7 @@ image. Emkay hears and speaks on the device, and what you say stays there.
 > it goes ([Questions and ideas](#questions-and-ideas)).
 
 An Emkay on a Mark II is an **Emkay, not a house**. It can join an
-[Emkay Home](07-emkay-home.md) and use the house's lights, music and other
+[Emkay Home](08-emkay-home.md) and use the house's lights, music and other
 Emkays; the house itself has its own image,
 [emkay-home-bootable](https://github.com/emkay-voice/emkay-home-bootable).
 
@@ -78,7 +78,7 @@ Say **"Hey Emkay"** – *hey M K* – or press the button on top.
 ## The control panel
 
 On a phone or computer on the same network, open **http://emkay-NNNN.local**:
-OpenVoiceOS' control panel ([chapter 5](05-control-panel.md)), in Emkay's
+OpenVoiceOS' control panel ([chapter 6](06-control-panel.md)), in Emkay's
 colours. The first time, it asks you to choose a password, so nobody can
 change your Emkay without it. If the name isn't found (some Android phones and
 Windows PCs don't know `.local` names), ask *"Hey Emkay, what's your IP
@@ -100,7 +100,7 @@ switch needs the internet once.
 ## A ready-made Emkay
 
 For a class, a library or ten Mark IIs that should be the same, the stick
-takes one of the [profiles](16-profiles.md). After Imager has written it,
+takes one of the [profiles](17-profiles.md). After Imager has written it,
 put a file on its boot partition (the one a PC can open):
 
 - **`emkay-setup.txt`** with one line: a profile's name from
@@ -130,7 +130,7 @@ what you know from OVOS works:
 | `ovos-listen`, `ovos-say-to`, `ovos-config`, `ovos-tui` | OVOS' own tools |
 
 And Emkay's own terminal: type **`emkay`** – the same
-[Emkay Terminal](15-terminal.md) as in the browser, with `xray`, the skills
+[Emkay Terminal](16-terminal.md) as in the browser, with `xray`, the skills
 and the bus.
 
 Emkay's own parts are system services: `emkay-screen` (the face),
@@ -148,8 +148,8 @@ The intent model, the wake word and English's speech are downloaded while the
 image is built, and every language's sentences are learnt then too, so the
 first answer doesn't wait for the internet.
 
-Emkay's screen is [ovos-gui-web](https://github.com/emkay-voice/ovos-gui-web),
-the face from Emkay in a browser, in Chromium full screen. The Mark II's
+Emkay's screen is [ovos-gui-web](https://github.com/emkay-voice/ovos-gui-web)
+([chapter 4](04-the-screen.md)), the face from Emkay in a browser, in Chromium full screen. The Mark II's
 board – the SJ201 with its microphones, amplifier, buttons, mute switch and
 light ring – is driven by OpenVoiceOS'
 [leds-sj201-dkms](https://github.com/OpenVoiceOS/leds-sj201-dkms) kernel

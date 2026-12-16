@@ -1,4 +1,4 @@
-# 7. Emkay Home
+# 8. Emkay Home
 
 <img src="../images/pictures/home.jpg" alt="The Emkay Home page on emkay.ai" width="260" align="right">
 
@@ -13,7 +13,7 @@ more than a browser can do:
 
 - **the home** – lights and heat from IKEA, Hue, Shelly, openHAB, Homey,
   Hubitat, Zigbee2MQTT, LK IHC and Home Assistant, reached on the local
-  network and connected on one page ([chapter 9](09-the-home.md));
+  network and connected on one page ([chapter 10](10-the-home.md));
 - **one assistant for the house** – Emkays can let the house think for them;
 - **the heavy lifting** – on a strong machine the house can hear and speak for
   all the Emkays, or run a large language model;
@@ -65,7 +65,7 @@ page of its own, **Emkays in the house**.
 3. The device asks **where Emkay should think**:
    - **Here on the device** (recommended) – Emkay keeps its own brain and
      *shares with the house*: it borrows the home and more with peers
-     ([chapter 8](08-sharing-and-lending.md)).
+     ([chapter 9](09-sharing-and-lending.md)).
    - **In the house** – the device becomes a **satellite**: it keeps the face,
      the wake word, the microphone and the speaker; the house has the skills.
 
@@ -123,7 +123,7 @@ Parakeet.
 A tablet can't run a large model; the house can. **Off by default.** When
 turned on – with Ollama in the house or a model server you already have – the
 house lends its assistant to the Emkays, and each Emkay can choose to ask it
-when it doesn't know. More in [chapter 8](08-sharing-and-lending.md#the-houses-assistant).
+when it doesn't know. More in [chapter 9](09-sharing-and-lending.md#the-houses-assistant).
 
 ## Who is home, and the internet
 
@@ -138,8 +138,8 @@ leaves, or when the internet goes.
 
 Nothing is followed until someone does it, nothing is sent out, and a phone
 asleep in a pocket isn't taken for gone – someone counts as gone after ten
-minutes unseen. It is [ovos-PHAL-plugin-network-scanner](13-plugins.md#the-device)
-with its skill, [Network scanner](12-skills.md#home-and-everyday).
+minutes unseen. It is [ovos-PHAL-plugin-network-scanner](14-plugins.md#the-device)
+with its skill, [Network scanner](13-skills.md#home-and-everyday).
 
 ## Emkay and Blocks from the house
 
@@ -156,7 +156,7 @@ own page, and the house gets a token of its own. With the
 [OpenVoiceOS integration](https://github.com/emkay-voice/ha-ovos-integration) in
 Home Assistant, the house and every paired Emkay show up as devices there – an
 automation can turn off listening in the bedroom at night. More in
-[chapter 9](09-the-home.md#home-assistant).
+[chapter 10](10-the-home.md#home-assistant).
 
 ## Under the bonnet: HiveMind 5
 

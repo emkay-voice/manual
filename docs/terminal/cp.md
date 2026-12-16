@@ -25,4 +25,4 @@ cp -r my-skill my-skill-backup
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man cp`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man cp`

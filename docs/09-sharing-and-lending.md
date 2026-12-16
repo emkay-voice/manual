@@ -1,4 +1,4 @@
-# 8. Sharing and lending
+# 9. Sharing and lending
 
 <img src="../images/icons/ovos-PHAL-plugin-peers.png" width="64" align="right">
 
@@ -50,7 +50,7 @@ a key, a lot of computing power – never the thinking itself.
 ## Two kinds of group
 
 - **My devices** – one person's devices, the group from My Emkay
-  ([chapter 6](06-together.md)). Nothing extra to set up.
+  ([chapter 7](07-together.md)). Nothing extra to set up.
 - **The house** – everybody's devices in one home, sharing *only* what is
   lent. It has its own secret: the Pi lending the lights never holds anyone's
   My Emkay secret, and family members never see each other's.
@@ -69,7 +69,7 @@ certificate are the ones the Emkays already trust from being added.
 ### The home
 
 The house lends `ovos.home` – every brand it knows, in one home
-([chapter 9](09-the-home.md)). An Emkay with its own home plugin uses its own instead.
+([chapter 10](10-the-home.md)). An Emkay with its own home plugin uses its own instead.
 
 ### Music
 
@@ -91,7 +91,7 @@ said to the Emkay go there too.
 The family calendar, the shopping list and the household's schedules are the
 house's, lent with peers. Your own calendar is yours and follows you with My
 Emkay. *"What are we doing today?"* answers once, from both. More in
-[chapter 12](12-skills.md#home-and-everyday).
+[chapter 13](13-skills.md#home-and-everyday).
 
 ### The house's assistant
 
@@ -132,7 +132,7 @@ both sender and receiver, so peers has a second kind of offer: an
 
 The first to use it is the
 [intercom](https://github.com/emkay-voice/ovos-skill-intercom)
-([chapter 12](12-skills.md#home-and-everyday)). It needs nothing set up in a
+([chapter 13](13-skills.md#home-and-everyday)). It needs nothing set up in a
 house or My Emkay. A plain OVOS with no house can use the local network
 instead, with the same household code said on every device. Reminders and
 home alarms on every device are next.

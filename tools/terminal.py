@@ -4,7 +4,7 @@
     python tools/terminal.py
 
 The command list between <!-- commands … --> and <!-- /commands --> in
-docs/15-terminal.md comes from the same words as the terminal's `help` and
+docs/16-terminal.md comes from the same words as the terminal's `help` and
 `man`, and every command's man page is written to docs/terminal/<command>.md
 (the list links to them; on emkay.ai/manual they open as a popup). The
 pictures are drawn by running the terminal on a made-up Emkay. Run
@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CHAPTER = ROOT / "docs" / "15-terminal.md"
+CHAPTER = ROOT / "docs" / "16-terminal.md"
 MAN = ROOT / "docs" / "terminal"
 PICTURES = ROOT / "images" / "pictures"
 
@@ -42,7 +42,7 @@ def main():
     text, n = re.subn(r"(<!-- commands: [^>]*-->\n).*?(<!-- /commands -->)",
                       lambda m: m.group(1) + "\n" + listing + "\n" + m.group(2), text, flags=re.S)
     if n != 1:
-        sys.exit("docs/15-terminal.md has no <!-- commands … --> … <!-- /commands --> block")
+        sys.exit("docs/16-terminal.md has no <!-- commands … --> … <!-- /commands --> block")
     CHAPTER.write_text(text, encoding="utf-8")
     print(run("man", str(MAN)).strip())
     for name, keys in SHOTS.items():

@@ -36,9 +36,9 @@ that is the contract: anything that sends or answers those messages can take par
    speaker plays it. The face moves its mouth.
 
 Each step is a message on the bus, which is why Emkay can show you
-afterwards *what just happened* ([chapter 4](04-menus.md)) – and why the
+afterwards *what just happened* ([chapter 5](05-menus.md)) – and why the
 terminal's `xray` can show each step and who took the question
-([chapter 15](15-terminal.md)).
+([chapter 16](16-terminal.md)).
 
 ## Skills
 
@@ -104,13 +104,13 @@ defaults in a layer of its own, so your choices always win.
 [ovos-control-panel](https://github.com/OpenVoiceOS/ovos-control-panel) is
 OVOS' web page for settings: language, voices, wake word, skills and their
 settings, logs. Skills and plugins can bring their own pages to it. Emkay uses
-the stock panel, in Emkay's colours – see [chapter 5](05-control-panel.md).
+the stock panel, in Emkay's colours – see [chapter 6](06-control-panel.md).
 
 ## HiveMind
 
 [HiveMind](https://github.com/JarbasHiveMind/HiveMind-core) lets a small
 device (a *satellite*) use an OVOS somewhere else as its brain: the satellite
-hears and speaks, the hub thinks. Emkay Home uses it – [chapter 7](07-emkay-home.md).
+hears and speaks, the hub thinks. Emkay Home uses it – [chapter 8](08-emkay-home.md).
 
 ## Where to read more
 

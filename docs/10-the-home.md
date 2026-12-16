@@ -1,4 +1,4 @@
-# 9. The home
+# 10. The home
 
 <img src="../images/icons/ovos-PHAL-plugin-home.png" width="64" align="right">
 
@@ -47,7 +47,7 @@ Heat and thermostats are in; locks are deliberately out.
 | Where | How |
 |---|---|
 | **Emkay Home** | runs the manager with every brand below already installed – you only connect what you have, on **Home** in its control panel |
-| **An Emkay that shares with the house** | borrows the house's home with peers ([chapter 8](08-sharing-and-lending.md)) – the home skill doesn't notice |
+| **An Emkay that shares with the house** | borrows the house's home with peers ([chapter 9](09-sharing-and-lending.md)) – the home skill doesn't notice |
 | **Any OVOS device** | install `ovos-PHAL-plugin-home` and the brands you need |
 
 In the control panel, the **Home** page lists every device by room with an
@@ -147,4 +147,4 @@ Home Assistant through these instead.
 Emkay Blocks has home blocks: *when in the home a door opens*, *turn the
 kitchen off*, *when the humidity of the bathroom goes above 70*. A small
 automation is a small skill – and opened from Emkay Home, Blocks knows the
-house's real names. See [chapter 14](14-making-skills.md).
+house's real names. See [chapter 15](15-making-skills.md).

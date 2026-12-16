@@ -1,4 +1,4 @@
-# 19. Thanks
+# 20. Thanks
 
 Emkay is a thin layer on a very large amount of other people's work. This
 page says thank you to it – the projects first, and people where they made a
@@ -31,7 +31,7 @@ Three pieces Emkay could not do without, and the people behind them:
 
 | | |
 |---|---|
-| **The face** – [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage) | Mike Gray / [Oscillate Labs](https://github.com/OscillateLabsLLC) |
+| **The face** – [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage), Emkay's face until ovos-gui-web; its faces, mouth shapes and timing live on there | Mike Gray / [Oscillate Labs](https://github.com/OscillateLabsLLC) |
 | **HiveMind**, [HiveMind-js](https://github.com/JarbasHiveMind/HiveMind-js) and [precise-onnx-js](https://github.com/TigreGotico/precise-onnx-js) – satellites and *"Hey Mycroft"* in the browser | Jarbas / [TigreGotico](https://github.com/TigreGotico) |
 | **[ovos-docker](https://github.com/OpenVoiceOS/ovos-docker)** and **[ovos-installer](https://github.com/OpenVoiceOS/ovos-installer)** – what Emkay Home is built on, and the defaults Emkay copies | goldyfruit |
 

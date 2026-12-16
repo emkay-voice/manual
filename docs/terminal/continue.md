@@ -24,4 +24,4 @@ for i in $(seq 5); do [ $i = 3 ] && continue; echo $i; done
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man continue`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man continue`

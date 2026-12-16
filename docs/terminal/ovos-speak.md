@@ -20,4 +20,4 @@ ovos-speak "Hello there"
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man ovos-speak`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man ovos-speak`

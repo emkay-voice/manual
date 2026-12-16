@@ -184,22 +184,44 @@ def fix_links(text):
 
 def fix_man_links(text):
     """A man page's links: to the others beside it, and back to its chapter."""
-    text = text.replace("](../15-terminal.md)", "](15-terminal.html)")
+    text = re.sub(r"\]\(\.\./(\d\d-terminal)\.md\)", r"](\1.html)", text)
     return re.sub(r"\]\(([a-z0-9_+-]+)\.md\)", r"](terminal-\1.html)", text)
 
 
 # Under each chapter: where to ask about it – the discussion category that fits.
 DISCUSSIONS = "https://github.com/orgs/emkay-voice/discussions"
 ASK = {
-    "07-": ("emkay-home-help", "Emkay Home Help"),
     "08-": ("emkay-home-help", "Emkay Home Help"),
-    "09-": ("smart-home", "Smart home"),
-    "11-": ("teachers", "Teachers"),
-    "12-": ("store-skills", "Store &amp; Skills"),
-    "13-": ("plugins-voices", "Plugins &amp; Voices"),
-    "14-": ("emkay-dev", "Emkay Dev"),
+    "09-": ("emkay-home-help", "Emkay Home Help"),
+    "10-": ("smart-home", "Smart home"),
+    "12-": ("teachers", "Teachers"),
+    "13-": ("store-skills", "Store &amp; Skills"),
+    "14-": ("plugins-voices", "Plugins &amp; Voices"),
     "15-": ("emkay-dev", "Emkay Dev"),
+    "16-": ("emkay-dev", "Emkay Dev"),
 }
+
+# Pages that moved (a chapter was put in before them): the old address still works, and goes on to the new one.
+MOVED = {
+    "04-menus.html": "05-menus.html", "05-control-panel.html": "06-control-panel.html",
+    "06-together.html": "07-together.html", "07-emkay-home.html": "08-emkay-home.html",
+    "08-sharing-and-lending.html": "09-sharing-and-lending.html", "09-the-home.html": "10-the-home.html",
+    "10-privacy.html": "11-privacy.html", "11-learning.html": "12-learning.html", "12-skills.html": "13-skills.html",
+    "13-plugins.html": "14-plugins.html", "14-making-skills.html": "15-making-skills.html",
+    "15-terminal.html": "16-terminal.html", "16-profiles.html": "17-profiles.html",
+    "17-on-a-device.html": "18-on-a-device.html", "17-words.html": "19-words.html", "18-words.html": "19-words.html",
+    "18-thanks.html": "20-thanks.html", "19-thanks.html": "20-thanks.html",
+}
+
+
+def moved(to):
+    """A page that only sends the reader on to where a chapter is now (and keeps the #section)."""
+    return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Moved – The Emkay manual</title>
+<link rel="canonical" href="{to}"><meta http-equiv="refresh" content="0; url={to}">
+<script>location.replace("{to}" + location.hash)</script></head>
+<body><p>This chapter has moved: <a href="{to}">{to}</a></p></body></html>
+"""
 
 
 def ask(here):
@@ -278,11 +300,15 @@ def main():
         nxt = pages[i + 1] if i + 1 < len(pages) else None
         body = render(path.read_text(encoding="utf-8"))
         (SITE / name).write_text(page(title, body, name, nav, prev, nxt), encoding="utf-8")
-    terminal = next((n for _, n, _ in pages if n.startswith("15-")), None)
+    terminal = next((n for _, n, _ in pages if n.endswith("-terminal.html")), None)
     man = man_pages()
     for path, name, cmd in man:
         body = render(fix_man_links(path.read_text(encoding="utf-8")))
         (SITE / name).write_text(page(f"{cmd} – Emkay Terminal", body, terminal, nav), encoding="utf-8")
+
+    for old, new in MOVED.items():
+        if not (SITE / old).exists():
+            (SITE / old).write_text(moved(new), encoding="utf-8")
 
     # Every local link and picture must exist.
     missing = []

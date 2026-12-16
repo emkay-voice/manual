@@ -1,4 +1,4 @@
-# 14. Making skills
+# 15. Making skills
 
 <img src="../images/icons/dev.png" width="64" align="right">
 
@@ -39,12 +39,12 @@ second later. The blocks make plain Python, a real OVOS skill.
 - **The screen, the face and sound**: pictures, another face for Emkay, notes
   and drums on Emkay's synth, *sing* (karaoke), *the jam band plays*.
 - **The home**: *turn the kitchen off*, *when a door opens* – your own small
-  automations, for any brand ([chapter 9](09-the-home.md)). Opened from Emkay
+  automations, for any brand ([chapter 10](10-the-home.md)). Opened from Emkay
   Home, the blocks know the house's real names.
 - **An adventure**: rooms, the ways between them, things, what happens when you
   look at, take or use something, and hints for *help* – with your own pictures
   and music from the jam band. The skill hands it to the
-  [adventure engine](12-skills.md#games-and-adventures), so you play it like
+  [adventure engine](13-skills.md#games-and-adventures), so you play it like
   *Emkay in Space* or *Emkay's Quest*: *"let's play"* and its title.
 - **Your own blocks**, made of blocks (or of a little Python when it gets advanced).
 - **"Show me how"**: Emkay explains while it builds, like a teacher.
@@ -72,7 +72,7 @@ clock of its own, and the listener kept listening without the wake word while yo
 When your skill doesn't answer, open a terminal (*Emkay: Open Terminal*) and
 ask `xray why "your sentence" <your skill>` – it tells you who took the
 sentence instead. `xray test <your skill>` runs its golden utterances
-([chapter 15](15-terminal.md)).
+([chapter 16](16-terminal.md)).
 
 Emkay Dev deliberately uses the standard VS Code: it introduces newcomers to
 the real developer universe rather than a toy of our own.
@@ -82,7 +82,7 @@ the real developer universe rather than a toy of our own.
 | To | How |
 |---|---|
 | **This Emkay** | it runs next to the blocks or the code already |
-| **Another of your Emkays** | *Install on…* through [My Emkay](06-together.md#my-emkay) – choose the bedroom one |
+| **Another of your Emkays** | *Install on…* through [My Emkay](07-together.md#my-emkay) – choose the bedroom one |
 | **The house** | 🏠 *To the house*, from Blocks served by Emkay Home |
 | **GitHub** | your own repo – the way to share it with others |
 | **dev.emkay.ai/gallery** | *See my skill*: show it to others, if you choose to (a button – never by itself) |
@@ -115,7 +115,7 @@ and on PyPI – because they follow a short handbook,
 | **Icons** | a 512 px tile with rounded corners, one clear symbol; four families: *Emkay* (the face, for Emkay itself), *Tile* (for any OVOS), *Teacher* (navy), *Example* (blue, dashed); brands use their own logo |
 | **README** | the icon and name first, what it does, what to say, settings, languages, Category and Tags, License last with *Made by emkay-voice* |
 | **Languages** | all twelve of Emkay's, for everything a user hears or reads |
-| **Control panel** | `controlpanel.json` for a page, else `settingsmeta.json` ([chapter 5](05-control-panel.md#pages-from-skills-and-plugins)) |
+| **Control panel** | `controlpanel.json` for a page, else `settingsmeta.json` ([chapter 6](06-control-panel.md#pages-from-skills-and-plugins)) |
 | **License** | Apache-2.0, everywhere |
 | **Versions** | `0.1.0a1`, `0.1.0a2` … while alpha; a tag `vX.Y.Z` publishes to PyPI |
 | **Topics** | `emkay`, `openvoiceos`, `ovos`, `ovos-skill` or `ovos-plugin` – right away, or Klondike can't find it |
@@ -144,4 +144,4 @@ yet? The list offers to make one.
 
 The same file gives the README a **Try it in Emkay** link, with the skill
 straight from GitHub – the template has it. What a profile can say, versions
-and GitHub skills included, is in [chapter 16](16-profiles.md).
+and GitHub skills included, is in [chapter 17](17-profiles.md).
