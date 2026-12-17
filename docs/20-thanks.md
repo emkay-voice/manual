@@ -27,11 +27,26 @@ installer and the skills Emkay ships with. Thank you to its maintainers, its
 translators in [ovos-localize](https://github.com/OpenVoiceOS/ovos-localize)
 and everyone who answers questions in its Matrix rooms.
 
-Three pieces Emkay could not do without, and the people behind them:
+## The face: visage
+
+Emkay's face owes a lot to [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage)
+by Mike Gray / [Oscillate Labs](https://github.com/OscillateLabsLLC). Visage
+was Emkay's face from the start, and it showed what a voice assistant's face
+can be: eyes that look and blink, a mouth that follows the voice, and faces
+that are simple to change. Thank you, Mike.
+
+Emkay now has a face of its own, drawn by [ovos-gui-web](04-the-screen.md) –
+inspired by visage and grown out of it, but its own: the Emkay icon brought
+to life, with its own expressions, and made to make room for what Emkay
+shows. Visage lives on as its own project, and its faces can still be used
+as a face pack.
+
+## Pieces Emkay could not do without
+
+Two more pieces, and the people behind them:
 
 | | |
 |---|---|
-| **The face** – [ovos-gui-visage](https://github.com/OscillateLabsLLC/ovos-gui-visage), Emkay's face until ovos-gui-web; its faces, mouth shapes and timing live on there | Mike Gray / [Oscillate Labs](https://github.com/OscillateLabsLLC) |
 | **HiveMind**, [HiveMind-js](https://github.com/JarbasHiveMind/HiveMind-js) and [precise-onnx-js](https://github.com/TigreGotico/precise-onnx-js) – satellites and *"Hey Mycroft"* in the browser | Jarbas / [TigreGotico](https://github.com/TigreGotico) |
 | **[ovos-docker](https://github.com/OpenVoiceOS/ovos-docker)** and **[ovos-installer](https://github.com/OpenVoiceOS/ovos-installer)** – what Emkay Home is built on, and the defaults Emkay copies | goldyfruit |
 

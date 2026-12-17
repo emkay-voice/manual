@@ -1,6 +1,6 @@
 # 11. Privacy you can check
 
-<img src="../images/pictures/privacy.jpg" alt="Emkay answering &quot;who hears what I say&quot;" width="260" align="right">
+<img src="../images/pictures/privacy.jpg" alt="Asked &quot;who hears what I say?&quot;, Emkay answers in a speech bubble from the face in the corner: &quot;Only I do. What you say is recognised right here on the device, by ovos-stt-plugin-whisper-browser, and doesn't leave it.&quot;" width="260" align="right">
 
 ## The idea
 
