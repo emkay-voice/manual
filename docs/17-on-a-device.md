@@ -86,6 +86,17 @@ address?"* and open that address instead.
 
 **SSH is off** until you turn it on – in the control panel, or in Imager.
 
+## Your language
+
+One image speaks all of Emkay's languages. It starts in English; choose
+another in the [control panel](#the-control-panel) (*language*) or in a ready-made setup (below).
+What each language's skills understand is learnt while the image is built,
+for all 13 of Emkay's languages, so a new language answers at once. The
+speech is not: English's speech recognition and voice are in the image, and
+another language's are downloaded the first time it is chosen (NVIDIA's
+Parakeet for Danish, each language's own Piper voice) – so that first
+switch needs the internet once.
+
 ## A ready-made Emkay
 
 For a class, a library or ten Mark IIs that should be the same, the stick
@@ -132,10 +143,10 @@ The image is Raspberry Pi OS Lite (64-bit), built by GitHub Actions on
 an ARM machine – no emulation. It takes **Emkay's own package list**, at a
 pinned commit, so a Mark II has what Emkay in a browser has: what only a
 browser needs is left out, and what a device needs is added – OVOS' listener,
-speech recognition on the device (onnx-asr; NVIDIA's Danish Parakeet for
-Danish), Piper's voices, mpv for music. The intent models, the wake word and
-the voices are downloaded while the image is built, so the first answer
-doesn't wait for the internet.
+speech recognition on the device (onnx-asr), Piper's voices, mpv for music.
+The intent model, the wake word and English's speech are downloaded while the
+image is built, and every language's sentences are learnt then too, so the
+first answer doesn't wait for the internet.
 
 Emkay's screen is [ovos-gui-web](https://github.com/emkay-voice/ovos-gui-web),
 the face from Emkay in a browser, in Chromium full screen. The Mark II's
