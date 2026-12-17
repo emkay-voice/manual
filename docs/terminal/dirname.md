@@ -24,4 +24,4 @@ dirname /opt/emkay/skills/hello/__init__.py
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man dirname`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man dirname`

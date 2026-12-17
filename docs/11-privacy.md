@@ -1,4 +1,4 @@
-# 10. Privacy you can check
+# 11. Privacy you can check
 
 <img src="../images/pictures/privacy.jpg" alt="Emkay answering &quot;who hears what I say&quot;" width="260" align="right">
 

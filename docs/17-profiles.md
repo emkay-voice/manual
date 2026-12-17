@@ -1,4 +1,4 @@
-# 16. Ready-made profiles
+# 17. Ready-made profiles
 
 ## The idea
 
@@ -67,12 +67,12 @@ paste it in a message or make a QR code of it.
 | `name` | what Emkay says when it starts ("Set up as …") |
 | `lang` | the language. Left out: the device's own, or `&lang=` in the link. |
 | `base` | `light` ([Emkay Light](03-emkay-in-a-browser.md)) or `full` |
-| `age`, `learner` | who it is for. The teachers ([chapter 11](11-learning.md)) get a learner of that name, at the grade for that age, so they start at the right level and don't ask who is there. An age **never** turns on a teacher a parent has to turn on. |
+| `age`, `learner` | who it is for. The teachers ([chapter 12](12-learning.md)) get a learner of that name, at the grade for that age, so they start at the right level and don't ask who is there. An age **never** turns on a teacher a parent has to turn on. |
 | `skills.only` | only these skills – plus Emkay's own (the face, "I don't understand", volume, Guardian, the store, the screen, the time) |
 | `skills.add` | installed at the first start, as the store's *Get* does – a name, a name with a version, or straight from GitHub (below) |
 | `skills.remove` | left out |
 | `settings` | a piece of `mycroft.conf` ([chapter 2](02-openvoiceos.md)). The control panel's code and Emkay's own bookkeeping can't be set. |
-| `lock` | the settings locked, with a code nobody knows ([chapter 5](05-control-panel.md)) |
+| `lock` | the settings locked, with a code nobody knows ([chapter 6](06-control-panel.md)) |
 | `persist` | `once` – laid in at the first start, then a normal Emkay you can change. `never` – a kiosk, below. |
 | `terminal`, `scripts` | the terminal opens beside Emkay, with the scripts in `~/scripts` – below |
 | `emkay` | which Emkay it runs in – below |
@@ -93,7 +93,7 @@ was, a profile can pin things down.
 | `github:you/ovos-skill-coffee@fix-dice` | a branch, a tag or a commit |
 
 A skill from GitHub is installed the same way as a `?install=github:` link
-([chapter 14](14-making-skills.md)). It hasn't been through the store's
+([chapter 15](15-making-skills.md)). It hasn't been through the store's
 checks, so a profile from elsewhere says so **in red** on its card, with the
 repositories named, before it starts.
 
@@ -123,7 +123,7 @@ Then the README can have a link that starts it –
 `https://app.emkay.ai/?setup=https://raw.githubusercontent.com/you/ovos-skill-coffee/main/.emkay/profile.json`
 – and anyone who reads about the skill can see it working, in the language
 and at the age it is made for, without installing anything. The skill
-template has both ([chapter 14](14-making-skills.md)).
+template has both ([chapter 15](15-making-skills.md)).
 
 It is the same file **Emkay Code** starts its Emkay with: *Emkay: Start with
 a profile…* lists the project's own (`.emkay/profile.json`, or several in
@@ -160,13 +160,13 @@ wake word in a public room (a profile can say `"tap_to_talk": false`).
 A microphone in a public room should be honest about itself. Print the sign at
 `app.emkay.ai/sign.html?lang=da-DK` (any of Emkay's languages) and put it next
 to the screen: what it is, how to talk to it, and that what is said is
-understood on the device and not kept ([chapter 10](10-privacy.md)). How to
+understood on the device and not kept ([chapter 11](11-privacy.md)). How to
 keep a device on Emkay and nothing else is on
 [emkay.ai/kiosk](https://emkay.ai/kiosk/).
 
 ## For testers: scripts and the terminal
 
-A profile with `terminal` opens [Emkay Terminal](15-terminal.md) beside Emkay,
+A profile with `terminal` opens [Emkay Terminal](16-terminal.md) beside Emkay,
 and its `scripts` are put in `~/scripts`. The welcome names them – **they never
 run by themselves** – and says so when they came from somewhere else than
 emkay.ai, so you can look at them with `cat` first.
@@ -203,7 +203,7 @@ of your Emkays as it is now ("like the kitchen"), or one of emkay.ai's
 profiles. The QR code still holds only the join code and a name; the new
 Emkay joins, reads the setup from the group, lays it in and starts again –
 joined, synced and set up. Every Emkay in a group shares its own setup (never a
-code) so the others can be made like it ([chapter 6](06-together.md)).
+code) so the others can be made like it ([chapter 7](07-together.md)).
 
 ## Making your own
 

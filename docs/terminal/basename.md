@@ -24,4 +24,4 @@ basename /opt/emkay/skills/hello/__init__.py .py
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man basename`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man basename`

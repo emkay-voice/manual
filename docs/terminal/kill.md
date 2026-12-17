@@ -20,4 +20,4 @@ kill <skill>
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man kill`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man kill`

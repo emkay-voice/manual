@@ -32,4 +32,4 @@ wget https://emkay.ai/icon.png
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man wget`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man wget`

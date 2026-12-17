@@ -25,4 +25,4 @@ mv notes.txt Documents/
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man mv`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man mv`

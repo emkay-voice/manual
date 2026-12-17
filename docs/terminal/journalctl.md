@@ -36,4 +36,4 @@ tail -f ~/.local/state/mycroft/skills.log
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man journalctl`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man journalctl`

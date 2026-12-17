@@ -1,4 +1,4 @@
-# 6. Emkays together
+# 7. Emkays together
 
 ## The idea
 
@@ -25,8 +25,8 @@ questions, and they can be combined.
 
 All three are set up from **Emkay's own menu** and are as easy as choosing a
 voice: scan a QR code, done. The rest of this chapter is about My Emkay;
-sharing with the house is [chapter 8](08-sharing-and-lending.md), and Emkay
-Home [chapter 7](07-emkay-home.md).
+sharing with the house is [chapter 9](09-sharing-and-lending.md), and Emkay
+Home [chapter 8](08-emkay-home.md).
 
 ---
 
@@ -92,7 +92,7 @@ your library, get skills from the store, and change the skills' settings.
 next time it syncs (every minute, when it is on).
 
 Emkay Blocks and Emkay Code use it too: a finished skill can be sent to a
-chosen Emkay through My Emkay ([chapter 14](14-making-skills.md)).
+chosen Emkay through My Emkay ([chapter 15](15-making-skills.md)).
 
 ### For skills: the bus
 

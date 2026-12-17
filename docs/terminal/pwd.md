@@ -24,4 +24,4 @@ pwd
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man pwd`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man pwd`

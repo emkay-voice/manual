@@ -31,4 +31,4 @@ watch -n 5 emkay status
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man watch`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man watch`

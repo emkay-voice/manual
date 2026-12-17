@@ -1,4 +1,4 @@
-# 15. Emkay Terminal
+# 16. Emkay Terminal
 
 <img src="../images/icons/terminal.png" width="64" align="right">
 
@@ -9,7 +9,7 @@ always been for people who love to tinker too, and some of them love a
 **shell** – a black window where you type a command, press Enter and see what
 happens. **Emkay Terminal** is that window, into the very Emkay that is running.
 
-It is the last step on Emkay Dev's ladder ([chapter 14](14-making-skills.md)):
+It is the last step on Emkay Dev's ladder ([chapter 15](15-making-skills.md)):
 first blocks, then a little Python, then all the code – and then the terminal,
 where you can look at everything, change it and see it change.
 
@@ -17,7 +17,7 @@ where you can look at everything, change it and see it change.
 > subscription – it is all in your own browser.
 
 It is **not on by default** and **not offered on phones** (unless it is already
-turned on), and it sits **behind the settings lock** ([chapter 5](05-control-panel.md)).
+turned on), and it sits **behind the settings lock** ([chapter 6](06-control-panel.md)).
 A terminal can change Emkay's settings, install packages and edit skills – that
 is the whole point of it – so it should be a choice, made by the person who
 looks after the Emkay.
@@ -36,9 +36,9 @@ PyPI as `emkay-terminal`.
   listening behind it. *Over Emkay* / *Side by side* in its bar switches.
   `exit` or Ctrl+D closes it.
 - **In Emkay Code** – as a terminal in VS Code, next to your code
-  ([chapter 14](14-making-skills.md#emkay-code)).
+  ([chapter 15](15-making-skills.md#emkay-code)).
 - **On Emkay Home** – `emkay-home shell` over ssh opens the same terminal inside
-  the house's assistant ([chapter 7](07-emkay-home.md)). Logging in over ssh
+  the house's assistant ([chapter 8](08-emkay-home.md)). Logging in over ssh
   greets you with the little face and says where to go. There is no terminal
   on the house's web pages: a shell on the network would be a risk for little gain.
 - **On any OpenVoiceOS** – `pip install emkay-terminal`, then `emkay-terminal`.
@@ -284,7 +284,7 @@ A few of them, a little closer:
 
 ## What happened with that question? – xray
 
-`xray` is *What happened?* from the menu ([chapter 4](04-menus.md)), in the
+`xray` is *What happened?* from the menu ([chapter 5](05-menus.md)), in the
 terminal: what was heard, which skill took it and how, what it said, and how
 long each step took.
 
@@ -305,7 +305,7 @@ xray | issue "…"             # straight into an issue
 intents, or *another skill* took it – or nobody did. It uses the same judge as
 Emkay's own routing test ([ovos-routing-judge](https://github.com/emkay-voice/ovos-routing-judge)),
 so what you see in the terminal is what the test will say
-([chapter 14](14-making-skills.md)).
+([chapter 15](15-making-skills.md)).
 
 ## Changing a skill
 

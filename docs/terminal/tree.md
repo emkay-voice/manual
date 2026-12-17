@@ -28,4 +28,4 @@ tree -L 2 /opt/emkay/skills
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man tree`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man tree`

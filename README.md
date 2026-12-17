@@ -20,34 +20,35 @@ Read it on **[emkay.ai/manual](https://emkay.ai/manual/)** or right here on GitH
 **Emkay**
 
 - 3. [Emkay in a browser](docs/03-emkay-in-a-browser.md) – how a whole assistant runs in a web page
-- 4. [Emkay's menus](docs/04-menus.md) – the corners, ⚙, Hears, Speaks and Thinks; versions and safe mode at /boot
-- 5. [The control panel](docs/05-control-panel.md) – where everything else is set
+- 4. [The screen](docs/04-the-screen.md) – the face that makes room: pages, speech bubbles, questions, music, video and faces; and how a skill uses it
+- 5. [Emkay's menus](docs/05-menus.md) – the corners, ⚙, Hears, Speaks and Thinks; versions and safe mode at /boot
+- 6. [The control panel](docs/06-control-panel.md) – where everything else is set
 
 **Several Emkays**
 
-- 6. [Emkays together](docs/06-together.md) – three ways, and My Emkay
-- 7. [Emkay Home](docs/07-emkay-home.md) – the house's own OpenVoiceOS
-- 8. [Sharing and lending](docs/08-sharing-and-lending.md) – peers: borrowing what a browser can't do
-- 9. [The home](docs/09-the-home.md) – lights and heat from every brand, in one home
+- 7. [Emkays together](docs/07-together.md) – three ways, and My Emkay
+- 8. [Emkay Home](docs/08-emkay-home.md) – the house's own OpenVoiceOS
+- 9. [Sharing and lending](docs/09-sharing-and-lending.md) – peers: borrowing what a browser can't do
+- 10. [The home](docs/10-the-home.md) – lights and heat from every brand, in one home
 
 **Trust**
 
-- 10. [Privacy you can check](docs/10-privacy.md) – Guardian, the network log and local only
+- 11. [Privacy you can check](docs/11-privacy.md) – Guardian, the network log and local only
 
 **Learning**
 
-- 11. [Learning with Emkay](docs/11-learning.md) – the teachers: school subjects, talks about me and others, safe and calm
+- 12. [Learning with Emkay](docs/12-learning.md) – the teachers: school subjects, talks about me and others, safe and calm
 
 **Reference**
 
-- 12. [The skills](docs/12-skills.md) – every skill, with its icon
-- 13. [The plugins](docs/13-plugins.md) – every plugin, with its icon
-- 14. [Making skills](docs/14-making-skills.md) – Emkay Dev, Blocks, Code, the store and the house rules
-- 15. [Emkay Terminal](docs/15-terminal.md) – a shell into Emkay, for those who love one
-- 16. [Ready-made profiles](docs/16-profiles.md) – one link for a tester, a class or a reception
-- 17. [Emkay on a Mark II or a Raspberry Pi](docs/17-on-a-device.md) – an image for the USB stick: the device itself is the Emkay
-- 18. [Words](docs/18-words.md) – a small dictionary
-- 19. [Thanks](docs/19-thanks.md) – to Mycroft, OpenVoiceOS and everything Emkay stands on
+- 13. [The skills](docs/13-skills.md) – every skill, with its icon
+- 14. [The plugins](docs/14-plugins.md) – every plugin, with its icon
+- 15. [Making skills](docs/15-making-skills.md) – Emkay Dev, Blocks, Code, the store and the house rules
+- 16. [Emkay Terminal](docs/16-terminal.md) – a shell into Emkay, for those who love one
+- 17. [Ready-made profiles](docs/17-profiles.md) – one link for a tester, a class or a reception
+- 18. [Emkay on a Mark II or a Raspberry Pi](docs/18-on-a-device.md) – an image for the USB stick: the device itself is the Emkay
+- 19. [Words](docs/19-words.md) – a small dictionary
+- 20. [Thanks](docs/20-thanks.md) – to Mycroft, OpenVoiceOS and everything Emkay stands on
 
 ## Keeping it true
 

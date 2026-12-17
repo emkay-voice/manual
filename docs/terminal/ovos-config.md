@@ -35,4 +35,4 @@ ovos-config set lang da-dk
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man ovos-config`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man ovos-config`

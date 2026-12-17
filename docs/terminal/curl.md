@@ -34,4 +34,4 @@ curl -o page.html https://emkay.ai
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man curl`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man curl`

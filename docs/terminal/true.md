@@ -24,4 +24,4 @@ while true; do date; sleep 1; done
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man true`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man true`

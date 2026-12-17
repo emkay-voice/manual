@@ -1,4 +1,4 @@
-# 4. Emkay's menus
+# 5. Emkay's menus
 
 ## The idea: three levels
 
@@ -54,8 +54,8 @@ house, and what Emkay said are there too.
 For the curious there is more: **Show the code** opens the function in the
 skill that did the work, with the lines that answer marked, and **Follow the
 code** steps through it line by line, with its variables – slowly, or a step
-at a time. It is what the [AI Teacher](11-learning.md) uses as its textbook, and
-what [Emkay Terminal's](15-terminal.md#what-happened-with-that-question-xray)
+at a time. It is what the [AI Teacher](12-learning.md) uses as its textbook, and
+what [Emkay Terminal's](16-terminal.md#what-happened-with-that-question-xray)
 `xray` command prints.
 
 ### The listening icon: where does Emkay hear, speak and think?
@@ -91,7 +91,7 @@ Opening it gives one menu per job, the same shape each time:
   switching starts Emkay again. Better recognition can be had with the
   browser's own – but then the sound goes to the browser's maker, and the
   menu says that too.
-- **Local only** – go offline: nothing you say leaves the device ([chapter 10](10-privacy.md)).
+- **Local only** – go offline: nothing you say leaves the device ([chapter 11](11-privacy.md)).
 - **What was sent out?** – the network log, day by day.
 
 The wake word always listens on the device. Audio plugins that listen to the
@@ -106,18 +106,19 @@ room (auto volume, good manners) also stay on the device – the menu says so.
   scanning a QR code.
 - **Sound** – which microphone and which speaker. If the chosen one is
   unplugged, Emkay uses the device's own and says so – and goes back when it returns.
-- **Screen** – full screen, keep the screen on, install as an app, and which
-  **face** Emkay has. Only the whole face is chosen here; its colours and parts
-  are in the control panel.
+- **Screen** – full screen, keep the screen on, install as an app, which
+  **face** Emkay has, **speech bubbles**, whether screensavers fill the screen,
+  and **bedtime** – when Emkay sleeps at night. All of it is in
+  [chapter 4](04-the-screen.md#the-settings).
 - **Skill store** – find and add more skills.
 - **Control panel** – language, voice, wake word, skills and everything else.
 - **Backup & share** – **Save my whole Emkay** to a file locked with a
   passphrase, **Restore from a file**, and **Share my setup** as a link
-  ([chapter 16](16-profiles.md)). Saving and restoring are behind the settings
+  ([chapter 17](17-profiles.md)). Saving and restoring are behind the settings
   lock; sharing never holds a code. Ready-made setups to try are on
   [emkay.ai/profiles](https://emkay.ai/profiles/).
 - **Emkay Dev** – for developers: skills installed **From GitHub**, the
-  **Terminal** ([chapter 15](15-terminal.md)) and **Show log**. Only there when
+  **Terminal** ([chapter 16](16-terminal.md)) and **Show log**. Only there when
   it is switched on (below).
 - **About Emkay** – who made it and what it stands on, the version and the
   links. And one switch: **Show Emkay Dev**.
@@ -150,10 +151,10 @@ also unlocks the control panel, and the other way round.
 - Unlocked, the settings lock again by themselves after **10 minutes** – unless
   you tick **Keep settings unlocked**. **Lock** locks them at once.
 - Only what can do harm is locked. The **screen** is never locked (full screen,
-  keep it on, the face), and neither is the listening icon's *what is chosen*.
+  keep it on, the face, speech bubbles, bedtime), and neither is the listening icon's *what is chosen*.
 - **Going offline and online** never needs the code, nor does Guardian asking
   *"shall I go online and try again?"*. Privacy must always be one tap away.
-- The [terminal](15-terminal.md) sits behind the lock too.
+- The [terminal](16-terminal.md) sits behind the lock too.
 
 ## The first start
 
@@ -197,7 +198,7 @@ Where it is in the code: [`web/app.js`](https://github.com/emkay-voice/emkay/blo
 [`activity.js`](https://github.com/emkay-voice/emkay/blob/main/web/activity.js),
 [`xray.js`](https://github.com/emkay-voice/emkay/blob/main/web/xray.js),
 [`lock.js`](https://github.com/emkay-voice/emkay/blob/main/web/lock.js),
-[`face.js`](https://github.com/emkay-voice/emkay/blob/main/web/face.js),
+[`gui-web.js`](https://github.com/emkay-voice/emkay/blob/main/web/gui-web.js) (the screen, [chapter 4](04-the-screen.md)),
 [`boot/`](https://github.com/emkay-voice/emkay/tree/main/web/boot),
 [`brains/`](https://github.com/emkay-voice/emkay/tree/main/web/brains); the words in
 [`locale/`](https://github.com/emkay-voice/emkay/tree/main/locale).

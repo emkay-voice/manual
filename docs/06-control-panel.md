@@ -1,4 +1,4 @@
-# 5. The control panel
+# 6. The control panel
 
 ## The idea
 
@@ -58,7 +58,7 @@ All in `mycroft.conf`, the way any distribution would (see
 
 The panel can have an access **token**. Emkay keeps the panel's normal flow:
 you set one yourself, and from then on Emkay's own settings ask for it too
-(see [chapter 4](04-menus.md#one-code-for-everything)).
+(see [chapter 5](05-menus.md#the-settings-lock)).
 
 ## Pages from skills and plugins
 
@@ -113,4 +113,4 @@ Rules worth knowing:
 The exercise coach, dance and music teachers, **The house** (peers), **Home**
 (the home and its brands), **My devices** (sync), the calendar, the network
 policy, the browser device (sensors, camera), MIDI and more. Each is described
-with its skill or plugin in chapters [12](12-skills.md) and [13](13-plugins.md).
+with its skill or plugin in chapters [13](13-skills.md) and [14](14-plugins.md).

@@ -32,4 +32,4 @@ find /opt/emkay/skills -type d -name locale
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man find`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man find`

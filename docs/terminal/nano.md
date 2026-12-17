@@ -34,4 +34,4 @@ nano /opt/emkay/skills/<skill>/locale/en-us/hello.dialog
 
 ---
 
-[← The terminal's chapter](../15-terminal.md) · in the terminal: `man nano`
+[← The terminal's chapter](../16-terminal.md) · in the terminal: `man nano`
