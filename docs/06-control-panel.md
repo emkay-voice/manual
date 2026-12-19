@@ -18,7 +18,9 @@ doesn't apply – without changing the panel's code? One rule follows:
 ## Where to find it
 
 - In **Emkay**: ⚙ → **Control panel**. It runs inside Emkay itself, so it is
-  only reachable on that device.
+  only reachable on that device. Its pages open on Emkay's screen
+  ([below](#on-the-screen)); **OVOS control panel**, the menu's last row, opens
+  the panel itself.
 - In **Emkay Home**: the house page → **Control panel** (port 8500 on the
   house), behind the house page's one password.
 
@@ -33,7 +35,13 @@ folded away:
 | Library, Music | documents, books, podcasts, local music |
 | Advanced | the pipeline, plugins one by one, the message bus, logs, backups |
 
-Every skill and plugin is on **one Skills page**, each with its settings.
+**Skills** and **Plugins** are one page each: what is installed, turned on or
+off, updated or removed, and a search for more – in Emkay's store first. A
+skill with settings gets its own page under **Skill settings**, made from its
+`settingsmeta.json`, so nobody has to look for it.
+
+Installing takes a while. The page shows it as it happens – *installing …*,
+then *done* or what went wrong – and the page's lists are read again when it is.
 
 ## How Emkay sets it up
 
@@ -59,6 +67,43 @@ All in `mycroft.conf`, the way any distribution would (see
 The panel can have an access **token**. Emkay keeps the panel's normal flow:
 you set one yourself, and from then on Emkay's own settings ask for it too
 (see [chapter 5](05-menus.md#the-settings-lock)).
+
+## On the screen
+
+The control panel is a web page, made for a browser. Emkay's screen is a
+different thing – a face, a touchscreen, maybe no keyboard – so the panel's
+pages come to it in another way: a page described **as data**
+(`controlpanel.json`, below) is drawn by the screen itself
+([ovos-gui-web](https://github.com/emkay-voice/ovos-gui-web)), in the screen's
+own look, with its title, **‹** and **×**. The panel answers it over its API, so
+nothing is drawn twice and nothing differs.
+
+<img src="../images/pictures/settings-skills.jpg" alt="The Skills page on Emkay's screen beside the face: what the device can do, a search, and Advanced folded away" width="760">
+
+Most of the panel's own pages are described this way now: **Setup**, **Voice**,
+**Skills**, **Plugins**, **Backup**, **Device**, and every skill's settings. A
+page that isn't described – the settings editor, intents, servers and other
+tools for the curious – stays the panel's own, in the browser.
+
+Which pages a screen shows is the distribution's choice, again only
+configuration:
+
+```json
+{"webui": {
+   "pages": {"pinned": ["browser-device", "screen", "emkay-privacy", "sync", "peers",
+                        "skills", "backup", "about-emkay"]},
+   "screen": {"frame_pages": "one"}}}
+```
+
+- **pages.pinned** – the pages on ⚙'s tiles, in order (at most eight).
+  The panel's own menu shows them as *Favourites*.
+- **screen.frame_pages** – what the screen does with the pages it can't draw.
+  `"list"` (the default) lists them like the others and opens the panel in a
+  frame; `"one"` leaves them out and ends the menu with one row, **OVOS control
+  panel**, that opens the whole panel in a page. Emkay uses `"one"`, so the
+  screen lists only what it draws.
+
+<img src="../images/pictures/settings-panel.jpg" alt="The OVOS control panel in a page on Emkay's screen: the panel's own page in a frame, under the screen's title with ‹ and ×" width="760">
 
 ## Pages from skills and plugins
 
@@ -97,6 +142,11 @@ example from the exercise coach:
 The words (`coach.title` …) are keys, translated in `locale/<lang>/controlpanel.json`.
 Because the page is data, not HTML, another control panel – say, one in Home
 Assistant – could draw it too.
+
+Other blocks: `choice` (pick one), `upload`, `qr`, `actions` (buttons), and
+`job` – a long task such as installing, polled while it runs, with its lines.
+A list can have `"search": true`: a search field above it, and what is typed
+goes along with the list's query.
 
 Rules worth knowing:
 

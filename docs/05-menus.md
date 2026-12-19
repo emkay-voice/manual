@@ -99,29 +99,45 @@ room (auto volume, good manners) also stay on the device – the menu says so.
 
 ### ⚙ Emkay's settings
 
-<img src="../images/pictures/settings-menu.jpg" alt="Emkay's settings: connections (My Emkay, the house), sound with microphone and speaker, screen with the face, skill store, control panel, About Emkay and the backup line" width="300" align="right">
+<img src="../images/pictures/settings-menu.jpg" alt="Emkay's settings on the screen beside the face: nine tiles – Sound, Screen, Privacy – where Emkay listens, My Emkay, The house, Skill store, Backup, About Emkay and Control panel" width="760">
 
-- **Connections** – **My Emkay** (your Emkays as one) and **The house**
-  (borrow the lights and more from the house's devices). Joining is as easy as
-  scanning a QR code.
+⚙ is a page on the screen, beside the face, like any skill's page. It is a
+grid of at most eight tiles and **Control panel** last:
+
 - **Sound** – which microphone and which speaker. If the chosen one is
   unplugged, Emkay uses the device's own and says so – and goes back when it returns.
 - **Screen** – full screen, keep the screen on, install as an app, which
   **face** Emkay has, **speech bubbles**, whether screensavers fill the screen,
   and **bedtime** – when Emkay sleeps at night. All of it is in
   [chapter 4](04-the-screen.md#the-settings).
-- **Skill store** – find and add more skills.
-- **Control panel** – language, voice, wake word, skills and everything else.
-- **Backup & share** – **Save my whole Emkay** to a file locked with a
-  passphrase, **Restore from a file**, and **Share my setup** as a link
+- **Privacy – where Emkay listens** – the same as the listening icon (above).
+- **My Emkay** (your Emkays as one) and **The house** (borrow the lights and
+  more from the house's devices). Joining is as easy as scanning a QR code.
+- **Skill store** – find and add more skills, in a page of its own.
+- **Backup** – **Save my whole Emkay** to a file locked with a passphrase,
+  **Restore from a file**, and **Share my setup** as a link
   ([chapter 17](17-profiles.md)). Saving and restoring are behind the settings
   lock; sharing never holds a code. Ready-made setups to try are on
   [emkay.ai/profiles](https://emkay.ai/profiles/).
-- **Emkay Dev** – for developers: skills installed **From GitHub**, the
-  **Terminal** ([chapter 16](16-terminal.md)) and **Show log**. Only there when
-  it is switched on (below).
 - **About Emkay** – who made it and what it stands on, the version and the
   links. And one switch: **Show Emkay Dev**.
+- **Control panel** – everything else (below).
+- **Emkay Dev** – for developers: skills installed **From GitHub**, the
+  **Terminal** ([chapter 16](16-terminal.md)) and **Show log**. A tile after
+  the others, only there when it is switched on (below).
+
+**The tiles are the control panel's.** Every tile is one of the control
+panel's pages – the ones Emkay pins (`webui.pages.pinned`, [chapter 6](06-control-panel.md#on-the-screen)).
+Another distribution pins its own, and gets its own ⚙. Each page opens on the
+screen with its title, **‹** back to ⚙ and **×** to close, the same everywhere.
+
+**Control panel** opens the whole menu, on the screen too: the pages the
+screen can draw, grouped as in the panel, the advanced ones folded away – and
+last one row, **OVOS control panel**, which opens the panel itself in a page,
+for the advanced tools that only the panel has (the settings editor, intents,
+servers …).
+
+<img src="../images/pictures/settings-all.jpg" alt="The control panel's whole menu on the screen: groups of pages, Skill settings, Maintenance with Skills and Plugins, and last the row OVOS control panel" width="760">
 
 **Emkay Dev is a visible switch, not a secret.** There are no hidden taps in
 Emkay: an open assistant shows what it can do. Emkay Dev is off at first, so
@@ -156,13 +172,18 @@ also unlocks the control panel, and the other way round.
   *"shall I go online and try again?"*. Privacy must always be one tap away.
 - The [terminal](16-terminal.md) sits behind the lock too.
 
+Locked, a page on the screen asks for the code right where the page would be,
+in the same look, and opens once it is right. With no code yet, **Set a code**
+asks for the first one the same way – twice, so a typo doesn't lock you out.
+
 ## The first start
 
 The first screen tells in one line what the defaults are – your device's
 language, speech and a voice on the device, *"Hey Emkay"* – and offers two
 buttons: **Start** on the defaults, or **Set up**: first where Emkay should
-think, then the control panel's own setup guide (limited to what works in a
-browser). On a device with little memory it also says that this one runs
+think, then the control panel's own setup guide, step by step on one page of
+the screen – the code, the language, the voice, how it speaks and a try
+(limited to what works in a browser). On a device with little memory it also says that this one runs
 **Emkay Light**. Either way, everything can be changed later.
 
 ## When something goes wrong: versions and safe mode
