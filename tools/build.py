@@ -47,6 +47,20 @@ nav.toc li a { display:block; padding:5px 10px; border-radius:8px; color:var(--s
 nav.toc li a:hover { background:var(--card); }
 nav.toc li a.here { background:var(--card); color:var(--ink); border-left:3px solid var(--accent); }
 nav.toc .back { display:block; margin-top:18px; color:var(--muted); text-decoration:none; font-size:14px; }
+form.find { margin:0 0 16px; }
+form.find input, .bigfind input { width:100%; background:var(--card); border:1px solid var(--line); border-radius:10px;
+  color:var(--ink); padding:8px 11px; font:inherit; font-size:14px; }
+form.find input:focus, .bigfind input:focus { outline:none; border-color:var(--accent); }
+.bigfind input { font-size:18px; padding:11px 14px; }
+.hits h2 { display:flex; justify-content:space-between; align-items:baseline; }
+.hits h2 small { color:var(--muted); font-size:14px; font-weight:400; }
+.hit { padding:9px 0; border-bottom:1px solid var(--line); }
+.hit a { font-weight:600; text-decoration:none; }
+.hit .where { color:var(--muted); font-size:13px; margin-left:8px; }
+.hit p { margin:3px 0 0; font-size:15px; }
+.hit mark { background:#1f3a52; color:var(--ink); border-radius:3px; padding:0 2px; }
+.more { background:none; border:1px solid var(--line); color:var(--soft); border-radius:10px; padding:6px 12px; margin-top:10px; cursor:pointer; }
+@media (max-width:860px) { form.find { display:block; } }
 main { padding:26px 0 70px; min-width:0; }
 h1 { font-weight:400; font-size:34px; margin:10px 0 18px; }
 h2 { font-weight:500; font-size:24px; margin:42px 0 12px; padding-top:8px; border-top:1px solid var(--line); }
@@ -259,6 +273,7 @@ def page(title, body, here, pages, prev=None, nxt=None):
 <div class="wrap">
 <nav class="toc">
   <a class="brand" href="index.html"><img src="images/icons/emkay.png" alt="">MANUAL</a>
+  <form class="find" action="search.html" role="search"><input name="q" type="search" placeholder="Search the manual…" aria-label="Search the manual"></form>
   <ol>{toc}</ol>
   <a class="back" href="../">← emkay.ai</a>
 </nav>
@@ -284,6 +299,94 @@ def render(text):
     return body.replace("<pre>", '<pre translate="no">').replace("<code>", '<code translate="no">')
 
 
+# ---- search: one box on every page, the hits grouped by the chapter they are in
+
+def plain(htm):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", htm))).strip()
+
+
+def search_index(pages, man):
+    """Every section of every chapter (and each terminal command): g is the chapter it is in."""
+    out = []
+    for path, name, title in [(ROOT / "README.md", "index.html", "Contents")] + list(pages):
+        body = render(path.read_text(encoding="utf-8"))
+        parts = re.split(r'<h[23] id="([^"]+)">(.*?)</h[23]>', body)
+        out.append({"g": title, "t": title, "u": name, "w": "", "x": plain(parts[0])[:220]})
+        for i in range(1, len(parts) - 2, 3):
+            text = plain(parts[i + 2])
+            out.append({"g": title, "t": plain(parts[i + 1]), "u": f"{name}#{parts[i]}", "w": "",
+                        "x": text[:220], "k": text[220:1500]})
+    for path, name, cmd in man:
+        text = plain(render(fix_man_links(path.read_text(encoding="utf-8"))))
+        out.append({"g": "Emkay Terminal", "t": cmd, "u": name, "w": "command", "x": text[:220], "k": text[220:1500]})
+    return out
+
+
+SEARCH_JS = """<script>
+(function () {
+  var groups = %s, q = new URLSearchParams(location.search).get("q") || "";
+  var box = document.getElementById("q"), out = document.getElementById("hits");
+  box.value = q;
+  document.querySelectorAll("form.find input").forEach(function (i) { i.value = q; });
+  function esc(s) { return String(s || "").replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function mark(s, terms) {
+    s = esc(s);
+    terms.forEach(function (t) { if (t) s = s.replace(new RegExp("(" + t.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\\\$&") + ")", "ig"), "<mark>$1</mark>"); });
+    return s;
+  }
+  function score(e, terms) {
+    var t = e.t.toLowerCase(), all = (e.t + " " + e.w + " " + e.x + " " + (e.k || "")).toLowerCase(), n = 0;
+    for (var i = 0; i < terms.length; i++) {
+      var w = terms[i];
+      if (all.indexOf(w) < 0) return 0;
+      n += t === w ? 100 : t.indexOf(w) === 0 ? 40 : t.indexOf(w) >= 0 ? 20 : (e.x || "").toLowerCase().indexOf(w) >= 0 ? 5 : 1;
+    }
+    return n - t.length / 100;
+  }
+  function show(index) {
+    var terms = q.toLowerCase().split(/\\s+/).filter(Boolean);
+    if (!terms.length) { out.innerHTML = "<p>Type a message, a repo, a setting or a word.</p>"; return; }
+    var by = {}, total = 0;
+    index.forEach(function (e) { var s = score(e, terms); if (s > 0) { (by[e.g] = by[e.g] || []).push([s, e]); total++; } });
+    if (!total) { out.innerHTML = "<p>Nothing found for <b>" + esc(q) + "</b>.</p>"; return; }
+    // the group with the best hit first: a message name finds Bus messages before the chapters
+    var order = groups.filter(function (g) { return by[g]; }).map(function (g) {
+      by[g].sort(function (a, b) { return b[0] - a[0]; });
+      return [by[g][0][0], g];
+    }).sort(function (a, b) { return b[0] - a[0]; }).map(function (x) { return x[1]; });
+    var html = "<p class='meta'>" + total + " found, by chapter: " + order.map(function (g) {
+      return "<a href='#g-" + g.replace(/ /g, "-") + "'>" + esc(g) + " (" + by[g].length + ")</a>";
+    }).join(" · ") + "</p>";
+    order.forEach(function (g) {
+      var hits = by[g];
+      html += "<section class='hits' id='g-" + g.replace(/ /g, "-") + "'><h2>" + esc(g) + " <small>" + hits.length + "</small></h2>";
+      hits.forEach(function (h, i) {
+        var e = h[1];
+        html += "<div class='hit'" + (i >= 8 ? " hidden" : "") + "><a href='" + esc(e.u) + "' translate='no'>" + mark(e.t, terms) +
+                "</a><span class='where'>" + esc(e.w) + "</span><p>" + mark(e.x, terms) + "</p></div>";
+      });
+      if (hits.length > 8) html += "<button class='more' type='button'>Show all " + hits.length + "</button>";
+      html += "</section>";
+    });
+    out.innerHTML = html;
+    out.querySelectorAll(".more").forEach(function (b) {
+      b.onclick = function () { b.parentNode.querySelectorAll(".hit[hidden]").forEach(function (h) { h.hidden = false; }); b.remove(); };
+    });
+  }
+  fetch("search.json").then(function (r) { return r.json(); }).then(show)
+    .catch(function () { out.innerHTML = "<p>The search index couldn't be loaded.</p>"; });
+})();
+</script>"""
+
+
+
+
+def search_page(groups):
+    return ('<h1>Search</h1><form class="bigfind" action="search.html" role="search">'
+            '<input id="q" name="q" type="search" autofocus placeholder="A word, a skill, a setting…"></form>'
+            '<div id="hits"></div>' + SEARCH_JS % json.dumps(groups, ensure_ascii=False))
+
+
 def main():
     if SITE.exists():
         shutil.rmtree(SITE)
@@ -305,6 +408,11 @@ def main():
     for path, name, cmd in man:
         body = render(fix_man_links(path.read_text(encoding="utf-8")))
         (SITE / name).write_text(page(f"{cmd} – Emkay Terminal", body, terminal, nav), encoding="utf-8")
+
+    groups = ["Contents"] + [t for _, _, t in pages] + ["Emkay Terminal"]
+    (SITE / "search.html").write_text(page("Search", search_page(groups), None, nav), encoding="utf-8")
+    (SITE / "search.json").write_text(json.dumps(search_index(pages, man), ensure_ascii=False, separators=(",", ":")),
+                                      encoding="utf-8")
 
     for old, new in MOVED.items():
         if not (SITE / old).exists():
