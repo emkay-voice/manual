@@ -8,6 +8,10 @@ to follow it. You need to be curious.
 
 Read it on **[emkay.ai/manual](https://emkay.ai/manual/)** or right here on GitHub.
 
+This manual explains. For the complete reference – every component, every
+bus message and every setting, made from the code every night – there is the
+**[technical manual](https://emkay.ai/technical-manual/)**.
+
 <img src="images/diagrams/family.svg" alt="The Emkay family: Emkay, Emkay Home, My Emkay, the store, Emkay Dev, kiosk and capsule, and emkay-voice's skills and plugins – all built on OpenVoiceOS" width="760">
 
 ## Contents

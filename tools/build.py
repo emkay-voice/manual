@@ -303,7 +303,8 @@ POP_JS = r"""<script>
     var a = el.closest && el.closest("a[href]"), m;
     if (!a || a.closest("nav, .pager, .peek, footer, .ask")) return null;
     if ((m = REPO.exec(a.href))) return { key: "r:" + m[1], el: a, tap: true, link: true, make: function () { return repo(m[1], a); } };
-    if (a.origin === location.origin && (m = LOCAL.exec(a.pathname + a.hash)) && m[1] !== here)
+    if (a.origin === location.origin && a.pathname.indexOf("/technical-manual/") < 0 &&
+        (m = LOCAL.exec(a.pathname + a.hash)) && m[1] !== here)
       return { key: "l:" + m[1] + (m[2] || ""), el: a, make: function () {
         return local(m[1], m[2], /^terminal-/.test(m[1]) ? "Emkay Terminal" : "chapter"); } };
     return null;
@@ -453,6 +454,24 @@ def moved(to):
 """
 
 
+TECH = "../technical-manual/"
+#: a chapter with a twin in the technical manual: where to go deeper (the same page for chapters that share one)
+DEEPER = {
+    "02-": ("bus.html", "every message on the bus"),
+    "03-": ("03-emkay-in-the-browser.html", "Emkay in the browser"),
+    "06-": ("settings.html", "every setting"),
+    "07-": ("05-together.html", "Emkays together"),
+    "08-": ("04-emkay-home.html", "Emkay Home"),
+    "09-": ("05-together.html", "Emkays together"),
+    "10-": ("06-the-home.html", "the home"),
+    "11-": ("07-network-and-privacy.html", "the network and privacy"),
+    "13-": ("components.html", "every component"),
+    "14-": ("components.html", "every component"),
+    "15-": ("08-emkay-dev.html", "Emkay Dev"),
+    "16-": ("08-emkay-dev.html", "Emkay Dev"),
+}
+
+
 def ask(here):
     """A line under a chapter: where to ask about it (none on the contents)."""
     if not here or here == "index.html":
@@ -460,7 +479,16 @@ def ask(here):
     slug, name = ASK.get(here[:3], ("emkay-help", "Emkay Help"))
     return (f'<p class="ask">Questions about this chapter, or an idea? Ask in '
             f'<a href="{DISCUSSIONS}/categories/{slug}">{name}</a> in Emkay\'s discussions '
-            f'– reading needs no account.</p>')
+            f'– reading needs no account.</p>' + deeper(here))
+
+
+def deeper(here):
+    """For the reader who wants it all: the technical manual's twin of this chapter."""
+    page, what = DEEPER.get(here[:3], (None, None)) if here else (None, None)
+    if not page:
+        return ""
+    return (f'<p class="ask">Deeper: <a href="{TECH}{page}">the technical manual on {what}</a> – '
+            f'every component, message and setting, made from the code.</p>')
 
 
 def page(title, body, here, pages, prev=None, nxt=None):
@@ -490,6 +518,7 @@ def page(title, body, here, pages, prev=None, nxt=None):
   <a class="brand" href="index.html"><img src="images/icons/emkay.png" alt="">MANUAL</a>
   <form class="find" action="search.html" role="search"><input name="q" type="search" placeholder="Search the manual…" aria-label="Search the manual"></form>
   <ol>{toc}</ol>
+  <a class="back" href="../technical-manual/">→ the technical manual</a>
   <a class="back" href="../">← emkay.ai</a>
 </nav>
 <main>
