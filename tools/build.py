@@ -172,6 +172,221 @@ MAN_JS = """<script>
 </script>"""
 
 
+# ---- a little window that says more: the words of chapter 19, emkay-voice's skills and plugins (from the
+# technical manual's family.json), and the first lines of another chapter or terminal command
+
+CSS += """
+.term { border-bottom:1px dotted var(--muted); cursor:help; }
+.term:hover, .term:focus { border-bottom-color:var(--accent); outline:none; }
+.peek { position:fixed; z-index:50; width:min(460px, 92vw); background:var(--card); border:1px solid var(--line);
+        border-radius:12px; box-shadow:0 12px 40px rgba(0,0,0,.55); font-size:15px; line-height:1.5; overflow:hidden; }
+.peek .head { padding:5px 14px; color:var(--muted); font-size:12px; letter-spacing:.06em; text-transform:uppercase;
+              border-bottom:1px solid var(--line); }
+.peek .card { padding:10px 14px 12px; color:var(--soft); }
+.peek .card b { color:var(--ink); font-weight:600; }
+.peek .row { display:flex; gap:12px; align-items:flex-start; }
+.peek .row img { width:44px; height:44px; border-radius:9px; flex:none; }
+.peek .say { margin-top:8px; } .peek .say i { color:var(--ink); }
+.peek .sets ul { margin:4px 0 0; padding-left:18px; font-size:14px; }
+.peek .meta { color:var(--muted); font-size:13px; }
+.peek .pmore { margin-top:8px; font-size:14px; }
+.peek .wait { padding:10px 14px; color:var(--muted); }
+.peek pre.syn { margin:6px 0; padding:6px 9px; font-size:12.5px; white-space:pre-wrap; background:var(--code); border-radius:7px; }
+"""
+
+POP_JS = r"""<script>
+(function () {
+  // A little window that says more, without leaving the page:
+  //   a word from chapter 19 (Words)                         – what it means
+  //   a skill or plugin of emkay-voice                       – what it is, what you can say, its settings
+  //   a link to another chapter, or to a terminal command    – the first lines there
+  // Hover with a mouse. On a phone a tap on a word or a skill shows it, and a second tap on a skill opens it.
+  var hover = window.matchMedia && matchMedia("(hover: hover)").matches;
+  var REPO = /^https:\/\/github\.com\/emkay-voice\/([A-Za-z0-9._-]+)\/?$/;
+  var LOCAL = /(?:^|\/)((?:\d\d-[a-z0-9-]+|terminal-[a-z0-9_+-]+)\.html)(#[^#]*)?$/;
+  var cache = {}, box = null, showT = 0, hideT = 0, current = null, armed = null;
+
+  function esc(t) { return String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  function json(url) { return cache[url] || (cache[url] = fetch(url).then(function (r) { if (!r.ok) throw r.status; return r.json(); })); }
+  var words = json("words.json"), search = null, family = null;
+  function card(h) { return '<div class="card">' + h + "</div>"; }
+
+  // ---- the words of chapter 19, marked where they are first used on a page
+  var here = location.pathname.split("/").pop();
+  words.then(function (w) {
+    if (here === "19-words.html") return;
+    var keys = Object.keys(w).sort(function (a, b) { return b.length - a.length; });
+    var seen = {}, main = document.querySelector("main");
+    if (!main || !keys.length) return;
+    var re = new RegExp("(^|[^\\w-])(" + keys.map(function (k) { return k.replace(/[.*+?^${}()|[\]\\\/]/g, "\\$&"); }).join("|") + ")(?=$|[^\\w-])", "gi");
+    var walker = document.createTreeWalker(main, NodeFilter.SHOW_TEXT, { acceptNode: function (n) {
+      var p = n.parentElement;
+      return p.closest("a, code, pre, h1, h2, h3, h4, .peek, .term, footer, .ask, .pager, .langnote") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+    } });
+    var nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (n) {
+      var text = n.nodeValue, m, last = 0, frag = null;
+      re.lastIndex = 0;
+      while ((m = re.exec(text))) {
+        var found = m[2], key = keyOf(w, found);
+        if (!key || seen[key]) continue;
+        if (/[A-Z]/.test(key) && found !== key && keyOf(w, found, true) !== key) continue;   // OCP, PHAL: as written
+        seen[key] = 1;
+        frag = frag || document.createDocumentFragment();
+        var at = m.index + m[1].length;
+        frag.appendChild(document.createTextNode(text.slice(last, at)));
+        var s = document.createElement("span");
+        s.className = "term"; s.dataset.w = key; s.textContent = found; s.tabIndex = 0;
+        frag.appendChild(s);
+        last = at + found.length;
+      }
+      if (frag) { frag.appendChild(document.createTextNode(text.slice(last))); n.parentNode.replaceChild(frag, n); }
+    });
+  });
+  function keyOf(w, found, exact) {
+    if (w[found]) return found;
+    if (exact) return null;
+    var l = found.toLowerCase();
+    for (var k in w) if (k.toLowerCase() === l) return k;
+    return null;
+  }
+
+  // ---- what each thing shows
+  function word(key) {
+    return { head: "word", body: words.then(function (w) {
+      var x = w[key]; if (!x) return null;
+      return card("<b>" + esc(key) + "</b> – " + esc(x) + '<div class="pmore"><a href="19-words.html">All the words →</a></div>');
+    }) };
+  }
+  function repo(name, a) {
+    family = family || json("../technical-manual/family.json");
+    return { head: "emkay-voice · " + name, body: family.then(function (f) {
+      var x = f.c[name]; if (!x) return null;
+      var sets = Object.keys(f.s).filter(function (k) { return k.split("/")[0] === name; }).slice(0, 6).map(function (k) {
+        var s = f.s[k];
+        return "<li><b>" + esc(s.l || k.split("/")[1]) + "</b>" + (s.h ? " – " + esc(s.h) : "") +
+               (s.v != null && s.v !== "" ? ' <span class="meta">(' + esc(typeof s.v === "boolean" ? (s.v ? "on" : "off") : s.v) + ")</span>" : "") + "</li>";
+      });
+      return card('<div class="row">' + (x.i ? '<img alt="" ' + "src" + '="../technical-manual/' + esc(x.i) + '">' : "") +
+        "<div><b>" + esc(name) + "</b><br>" + esc(x.d) + "</div></div>" +
+        (x.e && x.e.length ? '<div class="say">Say: ' + x.e.slice(0, 3).map(function (e) { return "<i>“" + esc(e) + "”</i>"; }).join(" · ") + "</div>" : "") +
+        (sets.length ? '<div class="sets"><span class="meta">In the control panel</span><ul>' + sets.join("") + "</ul></div>" : "") +
+        '<div class="pmore">' + (!hover ? '<a ' + 'href' + '="' + esc(a.href) + '">Open it on GitHub →</a> · ' : "") +
+        '<a href="../technical-manual/c-' + esc(name) + '.html">In the technical manual →</a></div>');
+    }, function () { return null; }) };
+  }
+  function local(page, hash, label) {
+    search = search || json("search.json");
+    return { head: label, body: search.then(function (all) {
+      var want = page + (hash || ""), hit = null;
+      for (var i = 0; i < all.length; i++) if (all[i].u === want) { hit = all[i]; break; }
+      if (!hit) for (i = 0; i < all.length; i++) if (all[i].u === page) { hit = all[i]; break; }
+      if (!hit) return null;
+      var bare = function (t) { return t.replace(/^\s*\d+\.\s*/, "").trim(); };
+      var text = bare(hit.x);
+      if (text.indexOf(bare(hit.t)) === 0) text = text.slice(bare(hit.t).length);
+      if (text.trim().length < 40) {          // a chapter that starts with a section: its first one
+        for (var j = i + 1; j < all.length; j++) if (all[j].u.indexOf(page + "#") === 0) { text = all[j].t + ": " + all[j].x; break; }
+      }
+      var man = hit.w === "command" && /–\s*(.*?)\s*SYNOPSIS\s*(.*?)\s*DESCRIPTION\s*(.*)$/.exec(hit.x + (hit.k || ""));
+      if (man) return card("<b>" + esc(hit.t) + "</b> – " + esc(man[1]) + '<pre class="syn">' + esc(man[2]) + "</pre>" +
+        esc(man[3].replace(/\s*(EXAMPLES|SEE ALSO|OPTIONS)\b.*$/, "").slice(0, 220)) + (man[3].length > 220 ? "…" : ""));
+      return card("<b>" + esc(hit.g === hit.t ? hit.t : hit.g + " · " + hit.t) + "</b><br>" +
+        esc(text.trim().slice(0, 260)) + (text.length > 260 ? "…" : ""));
+    }) };
+  }
+
+  // ---- what is under the mouse (or the finger)
+  function what(el) {
+    var t = el.closest && el.closest(".term");
+    if (t) return { key: "w:" + t.dataset.w, el: t, tap: true, make: function () { return word(t.dataset.w); } };
+    var a = el.closest && el.closest("a[href]"), m;
+    if (!a || a.closest("nav, .pager, .peek, footer, .ask")) return null;
+    if ((m = REPO.exec(a.href))) return { key: "r:" + m[1], el: a, tap: true, link: true, make: function () { return repo(m[1], a); } };
+    if (a.origin === location.origin && (m = LOCAL.exec(a.pathname + a.hash)) && m[1] !== here)
+      return { key: "l:" + m[1] + (m[2] || ""), el: a, make: function () {
+        return local(m[1], m[2], /^terminal-/.test(m[1]) ? "Emkay Terminal" : "chapter"); } };
+    return null;
+  }
+  function place(el) {
+    var r = el.getBoundingClientRect(), w = box.offsetWidth, h = box.offsetHeight;
+    box.style.left = Math.min(Math.max(8, r.left), innerWidth - w - 8) + "px";
+    box.style.top = (r.bottom + 6 + h > innerHeight ? Math.max(8, r.top - h - 6) : r.bottom + 6) + "px";
+  }
+  function hide() { if (box) { box.remove(); box = null; current = null; armed = null; } }
+  function show(t) {
+    var p = t.make();
+    hide(); current = t.key;
+    box = document.createElement("div"); box.className = "peek";
+    box.innerHTML = '<div class="head">' + esc(p.head) + '</div><div class="wait">…</div>';
+    box.style.visibility = "hidden";
+    box.addEventListener("mouseenter", function () { clearTimeout(hideT); });
+    box.addEventListener("mouseleave", function () { hideT = setTimeout(hide, 250); });
+    document.body.appendChild(box);
+    var mine = box;
+    p.body.then(function (html) {
+      if (box !== mine) return;
+      if (html == null) { hide(); return; }
+      box.querySelector(".wait").outerHTML = html; box.style.visibility = ""; place(t.el);
+    }, function () { if (box === mine) hide(); });
+  }
+  if (hover) {
+    document.addEventListener("mouseover", function (e) {
+      var t = what(e.target); if (!t) return;
+      clearTimeout(hideT);
+      if (t.key === current) return;
+      clearTimeout(showT); showT = setTimeout(function () { show(t); }, 350);
+    });
+    document.addEventListener("mouseout", function (e) {
+      var t = what(e.target); if (!t) return;
+      if (e.relatedTarget && t.el.contains(e.relatedTarget)) return;
+      clearTimeout(showT);
+      if (t.key === current) hideT = setTimeout(hide, 250);
+    });
+  }
+  // a tap: a word or a skill shows its window; a second tap on a skill opens it
+  document.addEventListener("click", function (e) {
+    if (box && box.contains(e.target)) return;
+    var t = what(e.target);
+    if (!t || !t.tap || (hover && t.link)) { if (!hover) hide(); return; }
+    if (t.link && armed === t.key) return;          // the second tap: follow the link
+    e.preventDefault();
+    show(t); armed = t.key;
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") hide();
+    if (e.key === "Enter" && e.target.classList && e.target.classList.contains("term")) show(what(e.target));
+  });
+  addEventListener("scroll", hide, { passive: true });
+})();
+</script>"""
+
+
+WORD_STOP = {"emkay", "skill", "plugin", "a message", "the screen", "the house", "the home", "profile", "offer", "brand",
+             "expression", "template", "badge", "lend", "borrow", "read", "control", "admin", "the store", "qr code",
+             "satellite", "/boot"}
+
+
+def words():
+    """Chapter 19's words and what they mean (words.json): {word: meaning}."""
+    path = ROOT / "docs" / "19-words.md"
+    out = {}
+    if not path.exists():
+        return out
+    for line in path.read_text(encoding="utf-8").splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) != 2 or not cells[0].startswith("**"):
+            continue
+        meaning = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", cells[1])
+        meaning = re.sub(r"[*`]", "", meaning).strip()
+        meaning = re.sub(r"\s*\((?:chapter \d+)\)\s*$", "", meaning)
+        for term in re.findall(r"\*\*([^*]+)\*\*", cells[0]):
+            for t in re.split(r"\s*/\s*", term.strip("`").strip()):
+                if t and "`" not in term and t.lower() not in WORD_STOP and len(t) > 1:
+                    out[t] = meaning
+    return out
+
+
 def man_pages():
     """Emkay Terminal's man pages: (markdown path, page name, title)."""
     folder = ROOT / "docs" / "terminal"
@@ -287,6 +502,7 @@ def page(title, body, here, pages, prev=None, nxt=None):
 </div>
 {NOTE_JS % json.dumps(LANG_NOTE, ensure_ascii=False)}
 {MAN_JS}
+{POP_JS}
 </body>
 </html>
 """
@@ -411,6 +627,7 @@ def main():
 
     groups = ["Contents"] + [t for _, _, t in pages] + ["Emkay Terminal"]
     (SITE / "search.html").write_text(page("Search", search_page(groups), None, nav), encoding="utf-8")
+    (SITE / "words.json").write_text(json.dumps(words(), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (SITE / "search.json").write_text(json.dumps(search_index(pages, man), ensure_ascii=False, separators=(",", ":")),
                                       encoding="utf-8")
 
