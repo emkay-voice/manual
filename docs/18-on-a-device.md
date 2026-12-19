@@ -87,32 +87,36 @@ address?"* and open that address instead.
 
 ## Where Emkay thinks
 
-Emkay thinks **here**, on the device, until you choose otherwise – the whole
-Emkay where there is memory for it (a Raspberry Pi with 4 GB or more), a
-lighter one on a Mark II's 2 GB. With an [Emkay Home](08-emkay-home.md) it can
-let **the house** think instead, as Emkay in a browser can
-([chapter 7](07-together.md)): the device is the ears, the voice and the
-face, and the house runs every skill. What is heard there is sent to the house.
+The same image thinks in one of three ways, as Emkay in a browser does
+([chapter 7](07-together.md)):
 
-On a phone or computer, open **http://emkay-NNNN.local:8080** – *Where Emkay
-thinks*:
+- **Here**, on the device – the whole Emkay, where there is memory for it
+  (a Raspberry Pi with 4 GB or more).
+- **With the house** – an [Emkay Home](08-emkay-home.md) runs every skill; the
+  device is the ears, the voice and the face. What is heard is sent to the
+  house.
+- **With Home Assistant** – *Emkay Assist*: Home Assistant's Assist hears and
+  answers, and Emkay's face slides over your dashboard when you speak.
 
-1. **Find the house.** The page looks for Emkay Homes on the network itself.
-2. Give the Emkay a name in the house (*Kitchen*), and press **Ask to join**.
-3. The device says **four digits aloud**: type them. Only someone in the room
-   can make it listen for a house.
-4. On the **house page**, *An Emkay wants to join* shows it: press **Let it in**.
+A **Mark II** has 2 GB – too little for the whole Emkay – so it offers the
+house and Home Assistant, and its screen asks at the first start: *where
+should Emkay think?* Touch your choice, or scan the QR code and choose on your
+phone.
 
-That's it – the page says it thinks with the house. The same page switches
-back to thinking here, or forgets the house (each with the device's code
-again). The house's *Add an Emkay* link works too (*Have a link from the
-house page?*), and in a terminal `emkay-house find | pair LINK | self |
-house | forget | status`.
+On a phone or computer, **http://emkay-NNNN.local:8080** – *Where Emkay
+thinks* – shows the same choices. From the phone, every change is confirmed
+with four digits the device says aloud: only someone in the room can make it
+listen for someone else.
 
-With the house, the wake word, speech recognition and the voice stay on the
-device, so it says so if the house is away (*"I can't reach the house right
-now"*). Not yet from the house: the skills' own screens (only the face), and
-music.
+**With the house:** *Find the house*, give the Emkay a name in the house,
+type the device's code – and on the house page, *An Emkay wants to join*:
+**Let it in**. (The house's *Add an Emkay* link works too.) Not from the
+house yet: the skills' own screens, and music.
+
+**With Home Assistant:** Home Assistant finds the device by itself
+(*Settings → Devices*); the wake word and the pipeline are set there. On
+**http://emkay-NNNN.local** you log the screen in to Home Assistant from your
+phone and choose the dashboard.
 
 ## Your language
 
