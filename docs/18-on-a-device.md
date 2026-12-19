@@ -17,9 +17,8 @@ image. Emkay hears and speaks on the device, and what you say stays there.
 > is published, but it has not been tried on every Mark II yet. Tell us how
 > it goes ([Questions and ideas](#questions-and-ideas)).
 
-An Emkay on a Mark II is an **Emkay, not a house**. It can join an
-[Emkay Home](08-emkay-home.md) and use the house's lights, music and other
-Emkays; the house itself has its own image,
+An Emkay on a Mark II is an **Emkay, not a house**. It can think
+[with an Emkay Home](#where-emkay-thinks); the house itself has its own image,
 [emkay-home-bootable](https://github.com/emkay-voice/emkay-home-bootable).
 
 ## The two images
@@ -85,6 +84,35 @@ Windows PCs don't know `.local` names), ask *"Hey Emkay, what's your IP
 address?"* and open that address instead.
 
 **SSH is off** until you turn it on – in the control panel, or in Imager.
+
+## Where Emkay thinks
+
+Emkay thinks **here**, on the device, until you choose otherwise – the whole
+Emkay where there is memory for it (a Raspberry Pi with 4 GB or more), a
+lighter one on a Mark II's 2 GB. With an [Emkay Home](08-emkay-home.md) it can
+let **the house** think instead, as Emkay in a browser can
+([chapter 7](07-together.md)): the device is the ears, the voice and the
+face, and the house runs every skill. What is heard there is sent to the house.
+
+On a phone or computer, open **http://emkay-NNNN.local:8080** – *Where Emkay
+thinks*:
+
+1. **Find the house.** The page looks for Emkay Homes on the network itself.
+2. Give the Emkay a name in the house (*Kitchen*), and press **Ask to join**.
+3. The device says **four digits aloud**: type them. Only someone in the room
+   can make it listen for a house.
+4. On the **house page**, *An Emkay wants to join* shows it: press **Let it in**.
+
+That's it – the page says it thinks with the house. The same page switches
+back to thinking here, or forgets the house (each with the device's code
+again). The house's *Add an Emkay* link works too (*Have a link from the
+house page?*), and in a terminal `emkay-house find | pair LINK | self |
+house | forget | status`.
+
+With the house, the wake word, speech recognition and the voice stay on the
+device, so it says so if the house is away (*"I can't reach the house right
+now"*). Not yet from the house: the skills' own screens (only the face), and
+music.
 
 ## Your language
 
