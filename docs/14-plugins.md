@@ -24,6 +24,7 @@ In Emkay most of them are already there. On another OVOS, `pip install` the pack
 | <img src="../images/icons/ovos-PHAL-plugin-netpolicy.png" width="44"> | **[ovos-PHAL-plugin-netpolicy](https://github.com/emkay-voice/ovos-PHAL-plugin-netpolicy)** | Which services may reach the internet, **enforced in the device's firewall**, and *local only* – for Emkay Home and any OVOS on Linux ([chapter 11](11-privacy.md)). |
 | <img src="../images/icons/ovos-phal-plugin-ha-link.png" width="44"> | **[ovos-phal-plugin-ha-link](https://github.com/emkay-voice/ovos-phal-plugin-ha-link)** | Links the device to **Home Assistant**, so it shows up there with the OpenVoiceOS integration ([chapter 10](10-the-home.md#home-assistant)). |
 | <img src="../images/icons/ovos-network-log.png" width="44"> | **[ovos-network-log](https://github.com/emkay-voice/ovos-network-log)** | The **network log** for any OVOS: every request, by host and who asked – never what was said. Optionally sent on the bus as `ovos.network.request`. |
+| <img src="../images/icons/ovos-xray.png" width="44"> | **[ovos-xray](https://github.com/emkay-voice/ovos-xray)** | The **x-ray** for any OVOS: how each sentence was understood – what was heard, which part of the pipeline took it and how sure it was, what left the device, which voice answered. Emkay's x-ray screen and AI Teacher show it ([chapter 5](05-menus.md#x-ray-how-emkay-understood-it)). |
 
 ## Speech
 
@@ -150,6 +151,7 @@ The contracts the plugins answer, so other devices can take part. Each links to 
 | `ovos.kiosk.*` | full screen, keep awake, install as app | the browser plugin |
 | `ovos.local_only*` | local only ([chapter 11](11-privacy.md#local-only)) | the browser plugin, netpolicy |
 | `ovos.network.request` | one request went out (sent, not asked) | Emkay, ovos-network-log, peers |
+| `ovos.xray.*` | how a sentence was understood, step by step; a screen opening it | ovos-xray, Emkay's x-ray screen, AI Teacher, Guardian |
 | `ovos.midi.*` | notes, files, keyboards | ovos-phal-plugin-midi |
 | `ovos.jamband.background.*` | background music for other skills (the coach) | ovos-skill-jamband |
 | `ovos.karaoke.sing` | sing a song | ovos-skill-karaoke |
