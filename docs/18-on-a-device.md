@@ -29,6 +29,16 @@ each image only adds what its hardware needs.
 | `emkay-<version>-pi.img.xz` | a **Raspberry Pi 4 or 5** (2 GB or more; 4 GB is better) with a screen, a **USB microphone**, and sound through HDMI, the headphone jack or a USB speaker |
 | `emkay-<version>-mark2.img.xz` | a **Mycroft Mark II** (SJ201 rev 10) or a **Mark II devkit** (SJ201 rev 6), with its microphones, speaker, screen, buttons and light ring |
 
+**What it can do alone depends on its memory.** Every image installs the
+whole Emkay, but thinking – every skill, the teachers, the games – takes about
+3 GB. A device with **3 GB or more** (a Pi with 4 or 8 GB) thinks by itself. One
+with **less** – a **Mark II** with 2 GB, a Pi with 1 or 2 GB – needs an
+[Emkay Home](08-emkay-home.md) or a Home Assistant to think for it, and is
+then the ears, the voice, the face and the buttons
+([Where Emkay thinks](#where-emkay-thinks)). So a Mark II always leans on a
+house or a Home Assistant – and one Emkay Home thinks for every small Emkay in
+the home.
+
 More devices can follow the same way. The images are on the
 [releases page](https://github.com/emkay-voice/emkay-bootable/releases), with
 `SHA256SUMS.txt` to check them against.
