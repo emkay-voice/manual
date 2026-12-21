@@ -50,7 +50,7 @@ bus message and every setting, made from the code every night – there is the
 - 15. [Making skills](docs/15-making-skills.md) – Emkay Dev, Blocks, Code, the store and the house rules
 - 16. [Emkay Terminal](docs/16-terminal.md) – a shell into Emkay, for those who love one
 - 17. [Ready-made profiles](docs/17-profiles.md) – one link for a tester, a class or a reception
-- 18. [Emkay on a Mark II or a Raspberry Pi](docs/18-on-a-device.md) – an image for the USB stick: the device itself is the Emkay
+- 18. [Emkay on a device of its own](docs/18-on-a-device.md) – a bootable image: a Raspberry Pi you build, a Mycroft Mark II – the device itself is the Emkay
 - 19. [Words](docs/19-words.md) – a small dictionary
 - 20. [Thanks](docs/20-thanks.md) – to Mycroft, OpenVoiceOS and everything Emkay stands on
 

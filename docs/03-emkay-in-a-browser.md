@@ -168,8 +168,8 @@ system (iOS, Android, Windows, Linux), and the
 [Emkay Capsule](https://github.com/emkay-voice/emkay-capsule) is a 3D-printable
 stand that makes a phone look like the round Mark II concept.
 
-On a **Mycroft Mark II** or a **Raspberry Pi**, Emkay can also run on the
-device itself, hearing and speaking there, from an image you write to a USB
+On a device of its own – a **Raspberry Pi** you put together, or a **Mycroft
+Mark II** – Emkay can also run on the device itself, hearing and speaking there, from an image you write to a USB
 stick or SD card ([chapter 18](18-on-a-device.md)).
 
 Repos: [emkay](https://github.com/emkay-voice/emkay) ·
