@@ -8,6 +8,8 @@ it says otherwise. The repo's README tells what to say to it and how to set it u
 
 Emkay also comes with OpenVoiceOS' own everyday skills – time and date, weather, alarms and timers (ovos-skill-alerts), Wikipedia, jokes, volume and more.
 
+On a map: [what Emkay comes with](https://emkay.ai/atlas/#set=/atlas-sets/emkay.json) and [Emkay with everything](https://emkay.ai/atlas/#set=/atlas-sets/emkay-everything.json) – every skill and plugin here, and who they talk with, on [OVOS Atlas](https://emkay.ai/atlas/)' map.
+
 <img src="../images/pictures/icons-overview.png" alt="All of emkay-voice's drawn icons" width="760">
 
 ## Emkay itself

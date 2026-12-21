@@ -123,7 +123,9 @@ grid of at most eight tiles and **Control panel** last:
   links. And one switch: **Show Emkay Dev**.
 - **Control panel** – everything else (below).
 - **Emkay Dev** – for developers: skills installed **From GitHub**, the
-  **Terminal** ([chapter 16](16-terminal.md)) and **Show log**. A tile after
+  **Terminal** ([chapter 16](16-terminal.md)), **This Emkay on the map** –
+  [OVOS Atlas](https://emkay.ai/atlas/)' map of what is installed in this
+  Emkay and how it talks, where you can follow a sentence – and **Show log**. A tile after
   the others, only there when it is switched on (below).
 
 **The tiles are the control panel's.** Every tile is one of the control

@@ -40,6 +40,11 @@ afterwards *what just happened* ([chapter 5](05-menus.md)) – and why the
 terminal's `xray` can show each step and who took the question
 ([chapter 16](16-terminal.md)).
 
+You can follow a sentence like this yourself on [Emkay on OVOS Atlas' map](https://emkay.ai/atlas/#set=/atlas-sets/emkay.json):
+every skill and plugin Emkay comes with, the OpenVoiceOS services they talk with,
+and *Follow a sentence*, which shows each step as it goes. It is a simulation
+from the code, not a running Emkay.
+
 ## Skills
 
 A **skill** is a small Python package that knows how to do one thing: tell

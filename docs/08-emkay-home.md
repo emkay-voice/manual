@@ -77,6 +77,8 @@ in a mail can end up in someone's link scanner.
 
 ## How it fits together
 
+[Emkay Home on OVOS Atlas' map](https://emkay.ai/atlas/#set=/atlas-sets/emkay-home.json) shows every skill and plugin the house runs, and who they talk with.
+
 ```
 a device with Emkay                             the house (docker compose)
  ┌───────────────────────┐                      ┌───────────────────────────────────────────┐
