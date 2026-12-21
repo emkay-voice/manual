@@ -22,6 +22,7 @@ The skills that are about Emkay and the device – the Emkay-family icons with t
 | <img src="../images/icons/ovos-skill-kiosk.png" width="44"> | **[Kiosk](https://github.com/emkay-voice/ovos-skill-kiosk)** ★ | Full screen, keep the screen on, install as an app – for an assistant that lives on a screen. |
 | <img src="../images/icons/ovos-skill-my-devices.png" width="44"> | **[My devices](https://github.com/emkay-voice/ovos-skill-my-devices)** ★ | Talks about your other Emkays: sync now, when did you last sync, which devices are you together with ([chapter 7](07-together.md)). |
 | <img src="../images/icons/ovos-skill-autovolume.png" width="44"> | **[Auto volume](https://github.com/emkay-voice/ovos-skill-autovolume)** ★ | The voice of the auto-volume plugin: turn it on and off, ask how it stands, make it forget what it learned. |
+| <img src="../images/icons/ovos-skill-prospector.png" width="44"> | **[Prospector](https://github.com/emkay-voice/ovos-skill-prospector)** | OpenVoiceOS itself, by voice: which skill would take a sentence, which OVOS channel the device is on, how a skill is doing, what is new, and what removing a skill would break. It answers from [OVOS Atlas](https://emkay.ai/atlas/) and [Klondike](https://emkay.ai/klondike/), keeps their files on the device and works with local only on. *"Which skill answers what time is it?"*, *"which channel are you on?"*, *"what's new in OpenVoiceOS?"* (alpha) |
 
 ## Teachers and music
 
