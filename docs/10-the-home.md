@@ -130,7 +130,7 @@ Home Assistant fits in several ways – pick what suits you:
 | <img src="../images/icons/ovos-home-plugin-homeassistant.png" width="40"> | **A brand in the home** – Home Assistant's devices next to IKEA's and Hue's | [ovos-home-plugin-homeassistant](https://github.com/emkay-voice/ovos-home-plugin-homeassistant) |
 | <img src="../images/icons/ovos-assist-pipeline-plugin.png" width="40"> | **Assist answers** – what Home Assistant's Assist recognizes (*"close the blinds"*) goes to Home Assistant; everything else stays with OVOS. A step in the pipeline, before common query, so a question like *"is the heating on in the bedroom?"* isn't grabbed by Wikipedia | [ovos-assist-pipeline-plugin](https://github.com/emkay-voice/ovos-assist-pipeline-plugin) |
 | <img src="../images/icons/ovos-phal-plugin-ha-link.png" width="40"> | **The link** – the device shows up in Home Assistant with the [OpenVoiceOS integration](https://github.com/emkay-voice/ha-ovos-integration): volume, listening on/off, say, its control-panel settings; automations can use it | [ovos-phal-plugin-ha-link](https://github.com/emkay-voice/ovos-phal-plugin-ha-link) |
-| <img src="../images/icons/ha-ovos-integration.png" width="40"> | **The Home Assistant side** – the OpenVoiceOS integration, installed with HACS: each OVOS is a device, with its control-panel and skill settings as entities, its network log, and – for Emkay – an Assist satellite. Works for any OpenVoiceOS | [ha-ovos-integration](https://github.com/emkay-voice/ha-ovos-integration) |
+| <img src="../images/icons/ha-ovos-integration.png" width="40"> | **The Home Assistant side** – the OpenVoiceOS integration, installed with HACS: each OVOS is a device, with its control-panel and skill settings as entities, its network log, and – for Emkay – an Assist satellite. It can also be the one who answers in Assist (below). Works for any OpenVoiceOS | [ha-ovos-integration](https://github.com/emkay-voice/ha-ovos-integration) |
 | <img src="../images/icons/ovos-media-provider-ha-music.png" width="40"> | **Music Assistant** through Home Assistant – *"play Kim Larsen in the living room"*, nothing to set up | [ovos-media-provider-ha-music](https://github.com/emkay-voice/ovos-media-provider-ha-music) |
 
 In Emkay, the Home Assistant connection is **one place with one login**, tied
@@ -138,6 +138,15 @@ to *Where should Emkay think?* – not a menu of its own. With Emkay Home, the
 house logs in once for all its Emkays. When the house lends its home, Emkay's
 own Home Assistant link is turned off, so nothing is said twice. (The menu
 never claims the house uses Home Assistant – it may not.)
+
+**Assist can be Emkay.** From version 0.10.0 of the integration, a house, an
+Emkay or any other OpenVoiceOS with its own skills can be chosen as the
+*conversation agent* in Home Assistant, under **Settings → Voice assistants**.
+The Assist button, Home Assistant's app and its Voice speakers then ask Emkay,
+with all its skills. The answer comes back where the question was asked, and
+isn't said out loud at home as well. Home Assistant's own assistant is still
+there beside it. More in the
+[integration's README](https://github.com/emkay-voice/ha-ovos-integration#emkay-in-assist).
 
 Home Assistant's own OVOS skills aren't in the Emkay store: Emkay reaches
 Home Assistant through these instead.

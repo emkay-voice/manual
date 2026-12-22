@@ -185,7 +185,8 @@ to the house with 🏠 *To the house*. The house page lists those skills, with
 own page, and the house gets a token of its own. With the
 [OpenVoiceOS integration](https://github.com/emkay-voice/ha-ovos-integration) in
 Home Assistant, the house and every paired Emkay show up as devices there – an
-automation can turn off listening in the bedroom at night. More in
+automation can turn off listening in the bedroom at night. The house can also be
+the one who answers in Home Assistant's Assist. More in
 [chapter 10](10-the-home.md#home-assistant).
 
 ## Under the bonnet: HiveMind 5
