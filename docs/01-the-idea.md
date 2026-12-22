@@ -76,9 +76,10 @@ chapters [13](13-skills.md) and [14](14-plugins.md).
   Emkay's own parts have short names (`emkay`, `dev`, `blocks`, `store`, `my`).
 - **Discussions** are in one place: [emkay-voice/emkay](https://github.com/emkay-voice/emkay/discussions).
 - **Releases** go to PyPI, like any OVOS package, so any OVOS device can `pip install` them.
-- **Twelve languages**: the OpenVoiceOS languages that are at least 80 %
+- **Thirteen languages**: the OpenVoiceOS languages that are at least 80 %
   translated – English, Danish, German, Dutch, French, Spanish, Italian,
-  Portuguese (Portugal and Brazil), Catalan, Galician and Basque.
+  Portuguese (Portugal and Brazil), Catalan, Galician and Basque – and
+  Swedish, machine translated. Norwegian follows when OpenVoiceOS' skills speak it.
 
 ## Where to go next
 

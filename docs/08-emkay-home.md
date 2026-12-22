@@ -45,17 +45,45 @@ machine, `emkay-home` shows the status; `emkay-home update`, `logs`,
 
 ## The house page
 
-`https://<the house>/` is the light, polished way in. On its front:
+`https://<the house>/` is the light, polished way in. It looks and works like
+⚙ on an Emkay's screen ([chapter 5](05-menus.md)). At the top is one line on
+how the house is – *Everything is running*, or the first thing that isn't –
+and what it needs an answer to: an Emkay that wants in, or a skill an Emkay
+asks for. Below are tiles, and each says how it is there:
 
-- how the house is – *Everything is running*, or the first thing that isn't;
-- what the house sent out today (Guardian for the house);
-- three things to do: **Add an Emkay**, **Open Emkay**, **Make a skill**;
-- the house's Emkays, and the home in a line.
+| Tile | What is behind it |
+|---|---|
+| **Emkays** | the house's Emkays: add one, name it, remove it, and what it may do |
+| **Skills** | what the house can do, and how to get more ([below](#skills-in-the-house)) |
+| **The home** | the hubs the house uses, all alike, each with its own page, and *Add a hub* ([chapter 10](10-the-home.md)) |
+| **Speech and answers** | where the Emkays hear and speak, and the house's assistant |
+| **Privacy** | what the house sent out today – Guardian for the house |
+| **Everything else** | language and place, the certificate, about – and the rest of the control panel |
 
-Under **Settings**: the home's brands, speech, Home Assistant, the house's
-assistant, language, the certificate – and the **control panel**, which can do
-everything. The house's control panel carries Emkay Home's own icon and has a
-page of its own, **Emkays in the house**.
+The pages are the control panel's own, so each setting exists once, whether you
+open it here, in the full **control panel** (port 8500, behind the same
+sign-in) or on the ⚙ of an Emkay that thinks in the house.
+
+## Skills in the house
+
+The skills Emkay Home comes with are in its image, so a new house has them
+from its first start. **Skills** on the house page shows them all: the ones you
+fetched or made first, then the ones that came with the house. Each has a page
+with what it does, what to say to it, its settings and *Turn off*.
+
+**Getting more.** The [skill store](https://store.emkay.ai) opens on the house
+page and shows only what fits this house: the house tries each package out
+beforehand, without installing it. Skills made in Emkay Blocks, or given as a
+link to GitHub, are there too. What you add comes along when the house is updated.
+
+**Who may install.** Installing takes the house's password. On an Emkay, *Get*
+→ *In the house* asks instead: the question shows on the house page with the
+Emkay's name, and nothing is installed until someone signed in there says yes.
+Nobody installs a skill in the house by voice.
+
+**For those who want to look inside**, *About Emkay Home* has **Emkay Dev** with
+[Emkay Terminal](16-terminal.md) for the house. It is off until you turn it on,
+takes the house's password, and turns itself off after an hour unused.
 
 ## Adding an Emkay
 
@@ -92,7 +120,7 @@ a device with Emkay                             the house (docker compose)
 
 | Part | What |
 |---|---|
-| `ovos_messagebus`, `ovos_core` | stock OpenVoiceOS from ovos-docker – no microphone or speaker in the house; the Emkays are its ears and voice |
+| `ovos_messagebus`, `ovos_core` | stock OpenVoiceOS from ovos-docker, with the house's skills put in – no microphone or speaker in the house; the Emkays are its ears and voice |
 | `emkay_home` | hivemind-core 5 and the house page; it also runs the home, the Home Assistant link and peers |
 | `emkay_home_panel` | the stock OVOS control panel, in Emkay's look |
 | `emkay_home_stt`, `emkay_home_tts` | speech in the house, when chosen (OVOS' own STT and TTS servers) |

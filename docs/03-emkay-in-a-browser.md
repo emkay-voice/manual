@@ -39,7 +39,7 @@ A new Emkay starts like this, with no questions asked:
 
 | | Default | Can be changed to |
 |---|---|---|
-| Language | the device's, if Emkay has it – else English | any of Emkay's twelve |
+| Language | the device's, if Emkay has it – else English | any of Emkay's thirteen |
 | Wake word | *"Hey Emkay"* (openWakeWord) | *"Hey Mycroft"* and others |
 | Hears with | **on the device**: Whisper (for Danish: the Røst model; a light model on small devices) | the browser's own recognition, OpenVoiceOS' servers, the house |
 | Speaks with | **on the device**: Piper (English: *Alan*) | the browser's own voices, OpenVoiceOS' servers, the house |
@@ -138,7 +138,7 @@ looks for newer releases of what was installed, and installs them.
 ## Languages
 
 Emkay ships the twelve OVOS languages with at least 80 % of the skills
-translated. A phone downloads only what its language needs. Emkay's own few
+translated, and Swedish, machine translated. A phone downloads only what its language needs. Emkay's own few
 words (start screen, menus) are in [`locale/`](https://github.com/emkay-voice/emkay/tree/main/locale),
 one `.dialog` file per text, laid out like a skill so OVOS' translation tools
 can read them.

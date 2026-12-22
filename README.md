@@ -79,3 +79,4 @@ Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by
 Brand logos (IKEA, Philips Hue, Shelly, openHAB, Homey, Hubitat, Zigbee2MQTT,
 LK IHC, Home Assistant, Music Assistant) are
 their owners' trademarks, shown only to say what a plugin works with.
+LEGO® is a trademark of the LEGO Group, which does not sponsor, authorise or endorse Emkay.

@@ -114,7 +114,7 @@ and on PyPI – because they follow a short handbook,
 | **Names** | OpenVoiceOS' own: `ovos-skill-…`, `ovos-PHAL-plugin-…` – one per repo |
 | **Icons** | a 512 px tile with rounded corners, one clear symbol; four families: *Emkay* (the face, for Emkay itself), *Tile* (for any OVOS), *Teacher* (navy), *Example* (blue, dashed); brands use their own logo |
 | **README** | the icon and name first, what it does, what to say, settings, languages, Category and Tags, License last with *Made by emkay-voice* |
-| **Languages** | all twelve of Emkay's, for everything a user hears or reads |
+| **Languages** | all of Emkay's, for everything a user hears or reads |
 | **Control panel** | `controlpanel.json` for a page, else `settingsmeta.json` ([chapter 6](06-control-panel.md#pages-from-skills-and-plugins)) |
 | **License** | Apache-2.0, everywhere |
 | **Versions** | `0.1.0a1`, `0.1.0a2` … while alpha; a tag `vX.Y.Z` publishes to PyPI |

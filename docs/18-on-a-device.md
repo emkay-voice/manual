@@ -132,9 +132,10 @@ The same image thinks in one of three ways, as Emkay in a browser does
 
 - **Here**, on the device – the whole Emkay, where there is memory for it
   (3 GB or more: a Raspberry Pi with 4 GB).
-- **With the house** – an [Emkay Home](08-emkay-home.md) runs every skill; the
-  device is the ears, the voice and the face. What is heard is sent to the
-  house.
+- **With the house** – an [Emkay Home](08-emkay-home.md) answers what you ask;
+  the device is the ears, the voice and the face, and keeps
+  [a few skills of its own](#with-the-house-what-stays-on-the-device).
+  What it can't answer itself is sent to the house.
 - **With Home Assistant** – *Emkay Assist*: Home Assistant's Assist hears and
   answers, and Emkay's face slides over your dashboard when you speak.
 
@@ -152,8 +153,7 @@ listen for someone else.
 type the device's code – and on the house page, *An Emkay wants to join*:
 **Let it in**. (The house's *Add an Emkay* link works too.) A small device
 also lets the house hear and speak for it, so it keeps its memory free; the
-sound stays in your home. Not from the house yet: the skills' own screens,
-and music.
+sound stays in your home.
 
 **With Home Assistant:** Home Assistant finds the device by itself
 (*Settings → Devices*); the wake word and the pipeline are set there. On
@@ -166,10 +166,26 @@ and a ringing timer shows its name – a tap stops it. The wake word starts as
 Home Assistant actions** – until then Home Assistant never sends it its voice
 pipeline.
 
+### With the house: what stays on the device
+
+A device that thinks with the house keeps the skills that are about itself and
+its room: [Hygge](13-skills.md#home-and-everyday), the
+[Home buttons](13-skills.md#home-and-everyday) and the clock. *"Show the home
+buttons"* and *"what time is it?"* are answered on the device; everything else
+goes to the house. When the house asks you something, your answer goes to the
+house too, and *"stop"* stops both.
+
+- **Screens.** What a skill in the house shows comes to the screen of the Emkay
+  that asked, and a tap on it goes back to that skill.
+- **Music.** The device searches the house's music and plays it itself.
+- **⌂ in the corner** opens the house's buttons with one tap.
+
+This is new in December 2026 and in the development images first. Tell us how it goes.
+
 ## Your language
 
 One image speaks all of Emkay's languages. It starts in English; choose
-another in the [control panel](#the-control-panel) (*language*) or in a ready-made setup (below).
+another in the [control panel](#the-devices-page) (*language*) or in a ready-made setup (below).
 What each language's skills understand is learnt while the image is built,
 for all 13 of Emkay's languages, so a new language answers at once. The
 speech is not: English's speech recognition and voice are in the image, and
@@ -192,6 +208,24 @@ At the first start, before Emkay starts, its language, settings and skills are
 laid in, the teachers given their learner, and the settings locked if the
 profile says so. The file is then renamed `emkay-setup.applied.json`, so it
 happens once.
+
+## Without a screen
+
+A Raspberry Pi with no screen connected shows its face on the network
+instead: open **http://emkay-NNNN.local:8090** on a phone or a PC. It shows
+what Emkay shows and says, and a tap makes it listen. Anyone on your network
+can open it, just as anyone in the room could see a screen. Settings are not there.
+
+## Updates
+
+The stick has two sides and your own data beside them. An update is a whole new
+image, written to the side that isn't running and started once **on trial**. If
+Emkay comes up, it stays there; if not, the next start is the old side,
+untouched. Your settings, name, Wi-Fi and the skills you added come along.
+
+`sudo emkay-update check` tells whether there is one, `sudo emkay-update apply`
+fetches it, and `emkay-update status` shows which side runs. It needs a stick
+or card of 32 GB or more.
 
 ## A terminal
 
@@ -219,7 +253,8 @@ what you know from OVOS works:
 | `ovos-listen`, `ovos-say-to`, `ovos-config`, `ovos-tui` | OVOS' own tools |
 
 And Emkay's own shell: type **`emkay`** – the same as in Emkay Terminal,
-with `xray`, the skills and the bus.
+with `xray`, the skills and the bus. **`emkay-face`** shows the face right there
+in the terminal, listening and talking ([ovos-gui-tui](14-plugins.md#for-developers)).
 
 Emkay's own parts are system services: `emkay-screen` (the face),
 `emkay-panel` (the control panel), `emkay-wifi`, `emkay-name`, `emkay-splash`,
@@ -232,6 +267,7 @@ an ARM machine – no emulation. It takes **Emkay's own package list**, at a
 pinned commit, so the device has what Emkay in a browser has: what only a
 browser needs is left out, and what a device needs is added – OVOS' listener,
 speech recognition on the device (onnx-asr), Piper's voices, mpv for music.
+On a Pi a sound HAT is found by itself, with raspOVOS' scripts.
 The intent model, the wake word and English's speech are downloaded while the
 image is built, and every language's sentences are learnt then too, so the
 first answer doesn't wait for the internet.

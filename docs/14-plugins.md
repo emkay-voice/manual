@@ -28,7 +28,7 @@ In Emkay most of them are already there. On another OVOS, `pip install` the pack
 
 ## Speech
 
-How Emkay hears and speaks **on the device**, in the browser. The browser ones need nothing installed on the device; the models are downloaded once.
+How Emkay hears and speaks **on the device**, in the browser. The browser ones need nothing installed on the device; the models are downloaded once. The Wyoming ones are for an OVOS on a machine of its own, and use speech another machine in the house already runs.
 
 | | Plugin | What it does |
 |---|---|---|
@@ -36,6 +36,8 @@ How Emkay hears and speaks **on the device**, in the browser. The browser ones n
 | <img src="../images/icons/ovos-stt-plugin-browser.png" width="44"> | **[ovos-stt-plugin-browser](https://github.com/emkay-voice/ovos-stt-plugin-browser)** | The **browser's own speech recognition** – on the device where the browser can (`processLocally`), else the browser maker's service (shown in amber). |
 | <img src="../images/icons/ovos-tts-plugin-piper-browser.png" width="44"> | **[ovos-tts-plugin-piper-browser](https://github.com/emkay-voice/ovos-tts-plugin-piper-browser)** | **Piper voices on the device**, as WebAssembly. After the voice is downloaded, nothing leaves the device to speak. English is *Alan*. |
 | <img src="../images/icons/ovos-tts-plugin-browser.png" width="44"> | **[ovos-tts-plugin-browser](https://github.com/emkay-voice/ovos-tts-plugin-browser)** | The **browser's own voices** (`speechSynthesis`) – the answer for small devices that can't run Piper. |
+| <img src="../images/icons/ovos-stt-plugin-wyoming.png" width="44"> | **[ovos-stt-plugin-wyoming](https://github.com/emkay-voice/ovos-stt-plugin-wyoming)** | **Speech recognition from any Wyoming server**, such as the Whisper app in Home Assistant – the device needs no model of its own. New: an alpha, not on PyPI yet. |
+| <img src="../images/icons/ovos-tts-plugin-wyoming.png" width="44"> | **[ovos-tts-plugin-wyoming](https://github.com/emkay-voice/ovos-tts-plugin-wyoming)** | **A voice from any Wyoming server**, such as the Piper app in Home Assistant. New: an alpha, not on PyPI yet. |
 | <img src="../images/icons/design-hears.png" width="44"> | **[hey-emkay-wakeword](https://github.com/emkay-voice/hey-emkay-wakeword)** | The training of **"Hey Emkay"** – an openWakeWord model, trained on synthetic speech. |
 
 ## Sound and media
@@ -46,6 +48,7 @@ How Emkay hears and speaks **on the device**, in the browser. The browser ones n
 | <img src="../images/icons/ovos-ocp-tts-plugin.png" width="44"> | **[ovos-ocp-tts-plugin](https://github.com/emkay-voice/ovos-ocp-tts-plugin)** | Plays **text read aloud as media**: a `tts//…` address becomes that sentence in the device's own voice – so a fairy tale can be paused and continued like a song. |
 | <img src="../images/icons/ovos-media-provider-ha-music.png" width="44"> | **[ovos-media-provider-ha-music](https://github.com/emkay-voice/ovos-media-provider-ha-music)** | **Music Assistant through Home Assistant**: *"play Kim Larsen in the living room"*, on the room's speaker. |
 | <img src="../images/icons/ovos-media-provider-peer.png" width="44"> | **[ovos-media-provider-peer](https://github.com/emkay-voice/ovos-media-provider-peer)** | **The house's music as the Emkay's own results**, borrowed with peers and played on the Emkay – or, with a room said (*"… i stuen"*), on the house's speaker there. |
+| <img src="../images/icons/ovos-media-provider-my-radio.png" width="44"> | **[ovos-media-provider-my-radio](https://github.com/emkay-voice/ovos-media-provider-my-radio)** | **"Play the radio"** with no station named plays *your* radio: the station played last on the device, or always the one you choose in the control panel. In the image for [a device of its own](18-on-a-device.md); not in Emkay in a browser yet. |
 | <img src="../images/icons/ovos-audio-transformer-plugin-autovolume.png" width="44"> | **[ovos-audio-transformer-plugin-autovolume](https://github.com/emkay-voice/ovos-audio-transformer-plugin-autovolume)** | **Auto volume**: listens to the room on the device and speaks up when it is noisy, softly when it is quiet – and learns from the times you set the volume yourself. |
 | <img src="../images/icons/ovos-audio-transformer-plugin-overheard-manners.png" width="44"> | **[ovos-audio-transformer-plugin-overheard-manners](https://github.com/emkay-voice/ovos-audio-transformer-plugin-overheard-manners)** | **Overheard manners**: someone in the room says *"av for helvede!"*, and Emkay gently remarks on it. Listens locally, sharing the listener's speech recognition; nothing is sent. |
 
@@ -82,6 +85,19 @@ Plugins for the managers above. Each is small, in its own repo, found by its ent
 | <img src="../images/icons/ovos-calendar-plugin-homeassistant.png" width="44"> | **[Home Assistant (calendars)](https://github.com/emkay-voice/ovos-calendar-plugin-homeassistant)** | Every calendar and to-do list in Home Assistant – and so Google Calendar, Microsoft 365, Todoist, Bring!, its local calendar and shopping list. |
 | <img src="../images/icons/ovos-calendar-plugin-sync.png" width="44"> | **[My calendars everywhere](https://github.com/emkay-voice/ovos-calendar-plugin-sync)** | Your own calendars, schedules and lists on every device of yours, through My Emkay. |
 
+## Building instructions
+
+Where [Build Buddy](13-skills.md#home-and-everyday) finds what to build. Each source is a small plugin that finds a product and
+fetches its maker's own instructions when they are used. Nothing is bundled. Both are alphas and come with Emkay Home.
+
+| | Plugin | What it does |
+|---|---|---|
+| <img src="../images/icons/ovos-build-buddy-plugin-lego.png" width="44"> | **[LEGO®](https://github.com/emkay-voice/ovos-build-buddy-plugin-lego)** | A set by its number or name, and LEGO's own booklets for it, in order. |
+| <img src="../images/icons/ovos-build-buddy-plugin-ikea.png" width="44"> | **[IKEA](https://github.com/emkay-voice/ovos-build-buddy-plugin-ikea)** | A product by its name or article number, IKEA's own instructions, and the safety warnings in your language. |
+
+[bricks-data](https://github.com/emkay-voice/bricks-data) is the set and part data behind it and
+[Bricks](13-skills.md#home-and-everyday): Rebrickable's catalogue, rebuilt every week as small files, so a device fetches only the one it was asked about.
+
 ## For developers
 
 | | Plugin | What it does |
@@ -90,6 +106,7 @@ Plugins for the managers above. Each is small, in its own repo, found by its ent
 | <img src="../images/icons/ovos-teacher-core.png" width="44"> | **[ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core)** | The shared library behind Emkay's teachers: lessons, levels, curriculum maps, learners, the board and the progress report – a new teacher is engines plus content ([chapter 12](12-learning.md#how-it-is-built)). |
 | <img src="../images/icons/ovos-patient-listening.png" width="44"> | **[ovos-patient-listening](https://github.com/emkay-voice/ovos-patient-listening)** | Hear a late answer without the wake word, the OVOS way (the listener's hybrid mode), with a kind "take your time" – for teachers, board games and quizzes. |
 | <img src="../images/icons/ovos-gui-web.png" width="44"> | **[ovos-gui-web](https://github.com/emkay-voice/ovos-gui-web)** | Not a plugin either: **the screen** – the face and what skills show, as a GUI-1 client for the web. Emkay's screen, and usable on any OVOS from a browser or as a library; faces come as packs ([chapter 4](04-the-screen.md)). |
+| <img src="../images/icons/ovos-gui-tui.png" width="44"> | **[ovos-gui-tui](https://github.com/emkay-voice/ovos-gui-tui)** | **The screen in a terminal**: the face in half blocks – Emkay's, visage's or the Mark 1's – with speech bubbles, and skills' pages as text. Works with any OVOS, and is kept small as a reference for GUI-1. On [a device of its own](18-on-a-device.md#a-terminal) it is `emkay-face`. |
 | <img src="../images/icons/terminal.png" width="44"> | **[Emkay Terminal](https://github.com/emkay-voice/terminal)** | Not a plugin, but a part you add the same way: a **shell into the running Emkay** – files, logs, OVOS' own tools, `pip`, `git`, `xray` – installed like a skill (`emkay-terminal` on PyPI) when you turn it on. Not on by default, not on phones, behind the settings lock ([chapter 16](16-terminal.md)). |
 | <img src="../images/icons/design-emkay.png" width="44"> | **[ovos-routing-judge](https://github.com/emkay-voice/ovos-routing-judge)** | *Who took an utterance, and was it the skill that should have?* One judge for the tools that replay test sentences against OVOS (Klondike, the store's nightly test). Going to OpenVoiceOS. |
 | <img src="../images/icons/ovos-bus-names.png" width="44"> | **[ovos-bus-names](https://github.com/emkay-voice/ovos-bus-names)** | Not a plugin but a small library: **one message, two names**. OpenVoiceOS' specifications give the old bus messages new `ovos.*` names, and not every release channel has got there yet. With it a skill or plugin hears both names, runs once and sends the old name, so it works on stable, testing and alpha alike. Python and JavaScript; Emkay's skills and plugins use it (alpha). |
@@ -164,6 +181,7 @@ The contracts the plugins answer, so other devices can take part. Each links to 
 | `ovos.netscan.*` | scan, who is home, the internet ([SPEC](https://github.com/emkay-voice/ovos-PHAL-plugin-network-scanner/blob/main/SPEC.md)) | ovos-PHAL-plugin-network-scanner |
 | `ovos.media.search`, `ovos.media.featured` | a search of the house's music ([chapter 9](09-sharing-and-lending.md#music)) | ovos-PHAL-plugin-media-lender |
 | `ovos.media.output.*` | the house's speakers, room by room | ovos-PHAL-plugin-media-output |
+| `ovos.build_buddy.*` | start or offer a build; find, open and draw instructions – lent by the house | ovos-skill-build-buddy |
 | `ovos.sync.*` | events and values across your devices ([chapter 7](07-together.md#for-skills-the-bus)) | ovos-PHAL-plugin-sync |
 | `ovos.peers.*` | sharing and lending ([chapter 9](09-sharing-and-lending.md#on-the-bus)) | ovos-PHAL-plugin-peers |
 | `ovos.attention*` | get the user's attention (notification, come to the front) | the browser plugin |

@@ -28,7 +28,7 @@ a key, a lot of computing power – never the thinking itself.
 | a search in the house's music | the session, the intent pipeline |
 | the family calendar and lists | configuration and settings |
 | a question to the house's model | installing anything |
-| | a person's own accounts – those are My Emkay's |
+| finding and drawing building instructions | a person's own accounts – those are My Emkay's |
 
 ## The rules
 
@@ -105,6 +105,14 @@ It is done the OVOS way, so any OVOS with peers can use it:
 makes each persona the house lends a persona on the Emkay. The Emkay's own
 pipeline still decides; the house's persona only answers what nothing on the
 Emkay knew. Turning on *Local only* turns the switch off.
+
+### Building instructions
+
+LEGO's and IKEA's sites don't let a web page fetch their instructions. The
+house can: with [Build Buddy](13-skills.md#home-and-everyday) in both places,
+the house finds the instructions and draws the pages, and the Emkay shows them
+and remembers which page you got to. Build Buddy and its sources come with
+Emkay Home (alpha).
 
 ## Sent, not lent: messages between the devices
 

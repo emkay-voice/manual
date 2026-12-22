@@ -94,7 +94,10 @@ transcribed and proofread:
 [365tomorrows](https://365tomorrows.com) and its authors ·
 [arXiv](https://arxiv.org) ·
 [mledoze/countries](https://github.com/mledoze/countries) ·
-[Natural Earth](https://www.naturalearthdata.com)
+[Natural Earth](https://www.naturalearthdata.com) ·
+[Rebrickable](https://rebrickable.com) ·
+[radio-browser.info](https://www.radio-browser.info) ·
+[NASA](https://www.nasa.gov)
 
 ## And everyone else
 
