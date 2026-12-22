@@ -103,10 +103,11 @@ would neither hear nor speak – unless you say that is really what you want.
 
 ## Things that listen to the room
 
-Two audio plugins listen to the room, **on the device only** – nothing is
+Three audio plugins listen to the room, **on the device only** – nothing is
 recorded or sent, and the listening menu says so:
 
 - <img src="../images/icons/ovos-audio-transformer-plugin-autovolume.png" width="24"> **Auto volume** – speaks up when the room is noisy, softly when it is quiet.
+- <img src="../images/icons/ovos-audio-transformer-plugin-noise-level.png" width="24"> **Noise level** – how loud it is, one number a second, for Inside Voice.
 - <img src="../images/icons/ovos-audio-transformer-plugin-overheard-manners.png" width="24"> **Overheard manners** – reacts, kindly, to swearing it overhears.
 
 ## Camera and sensors
