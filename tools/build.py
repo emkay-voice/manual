@@ -172,7 +172,7 @@ MAN_JS = """<script>
 </script>"""
 
 
-# ---- a little window that says more: the words of chapter 19, emkay-voice's skills and plugins (from the
+# ---- a little window that says more: the words of chapter 20, emkay-voice's skills and plugins (from the
 # technical manual's family.json), and the first lines of another chapter or terminal command
 
 CSS += """
@@ -197,7 +197,7 @@ CSS += """
 POP_JS = r"""<script>
 (function () {
   // A little window that says more, without leaving the page:
-  //   a word from chapter 19 (Words)                         – what it means
+  //   a word from chapter 20 (Words)                         – what it means
   //   a skill or plugin of emkay-voice                       – what it is, what you can say, its settings
   //   a link to another chapter, or to a terminal command    – the first lines there
   // Hover with a mouse. On a phone a tap on a word or a skill shows it, and a second tap on a skill opens it.
@@ -211,10 +211,10 @@ POP_JS = r"""<script>
   var words = json("words.json"), search = null, family = null;
   function card(h) { return '<div class="card">' + h + "</div>"; }
 
-  // ---- the words of chapter 19, marked where they are first used on a page
+  // ---- the words of chapter 20, marked where they are first used on a page
   var here = location.pathname.split("/").pop();
   words.then(function (w) {
-    if (here === "19-words.html") return;
+    if (here === "20-words.html") return;
     var keys = Object.keys(w).sort(function (a, b) { return b.length - a.length; });
     var seen = {}, main = document.querySelector("main");
     if (!main || !keys.length) return;
@@ -255,7 +255,7 @@ POP_JS = r"""<script>
   function word(key) {
     return { head: "word", body: words.then(function (w) {
       var x = w[key]; if (!x) return null;
-      return card("<b>" + esc(key) + "</b> – " + esc(x) + '<div class="pmore"><a href="19-words.html">All the words →</a></div>');
+      return card("<b>" + esc(key) + "</b> – " + esc(x) + '<div class="pmore"><a href="20-words.html">All the words →</a></div>');
     }) };
   }
   function repo(name, a) {
@@ -369,8 +369,8 @@ WORD_STOP = {"emkay", "skill", "plugin", "a message", "the screen", "the house",
 
 
 def words():
-    """Chapter 19's words and what they mean (words.json): {word: meaning}."""
-    path = ROOT / "docs" / "19-words.md"
+    """Chapter 20's words and what they mean (words.json): {word: meaning}."""
+    path = ROOT / "docs" / "20-words.md"
     out = {}
     if not path.exists():
         return out
@@ -439,8 +439,9 @@ MOVED = {
     "10-privacy.html": "11-privacy.html", "11-learning.html": "12-learning.html", "12-skills.html": "13-skills.html",
     "13-plugins.html": "14-plugins.html", "14-making-skills.html": "15-making-skills.html",
     "15-terminal.html": "16-terminal.html", "16-profiles.html": "17-profiles.html",
-    "17-on-a-device.html": "18-on-a-device.html", "17-words.html": "19-words.html", "18-words.html": "19-words.html",
-    "18-thanks.html": "20-thanks.html", "19-thanks.html": "20-thanks.html",
+    "17-on-a-device.html": "18-on-a-device.html", "17-words.html": "20-words.html", "18-words.html": "20-words.html",
+    "18-thanks.html": "21-thanks.html", "19-thanks.html": "21-thanks.html",
+    "19-words.html": "20-words.html", "20-thanks.html": "21-thanks.html",
 }
 
 
