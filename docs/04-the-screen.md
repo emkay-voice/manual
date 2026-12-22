@@ -284,7 +284,7 @@ three runs):
 Visage does more than this test shows, and it is still the reference:
 ovos-gui-web follows its behaviour and the GUI-1 spec, and what is found here
 goes back to visage and the spec. Its faces, mouth shapes and timing are
-ported from visage – see [Thanks](20-thanks.md).
+ported from visage – see [Thanks](21-thanks.md).
 
 ### Tested
 

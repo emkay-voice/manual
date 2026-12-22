@@ -16,8 +16,8 @@ image. Emkay hears and speaks on the device, and what you say stays there.
 > it goes ([Questions and ideas](#questions-and-ideas)).
 
 A device is an **Emkay, not a house**. It can think
-[with an Emkay Home](#where-emkay-thinks); the house itself has its own image,
-[emkay-home-bootable](https://github.com/emkay-voice/emkay-home-bootable).
+[with an Emkay Home](#where-emkay-thinks); the house itself has its own image
+([chapter 19](19-a-house-from-a-stick.md)).
 
 ## The hardware
 
