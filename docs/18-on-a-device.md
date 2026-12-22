@@ -70,8 +70,8 @@ Start with Assist, and try the house when you want the rest of OpenVoiceOS.
      the back.
 2. When Imager asks about **OS customisation**, set your **Wi-Fi** and **time
    zone**. Leave the hostname empty (Emkay names itself) and the user as
-   **emkay**. Turn on **SSH** only if you want to log in from another machine –
-   with your public key, so you log in without a password.
+   **emkay**. You don't need SSH: there is a terminal on the device's page
+   (below). Want it anyway? Turn it on there with your public key.
 3. **Raspberry Pi**: plug in the screen, microphone and speaker first, then
    the power. **Mark II**: put the stick in the back and turn it on.
 
@@ -124,9 +124,6 @@ flash. Turning it on takes the code the device says and the settings' code –
 the panel's own token, as in Emkay; the first time you choose it. It stays on
 until you turn it off again.
 
-**SSH is off** until you turn it on – in the control panel, in Imager, or with
-a file named `authorized_keys` holding your public key on the stick's boot
-partition.
 
 ## Where Emkay thinks
 
@@ -196,11 +193,20 @@ laid in, the teachers given their learner, and the settings locked if the
 profile says so. The file is then renamed `emkay-setup.applied.json`, so it
 happens once.
 
-## Logging in – the OpenVoiceOS way
+## A terminal
 
+The easy way is on the device's page: open **Emkay Dev**, say the code and
+press **Open Emkay Terminal**. The [Emkay Terminal](16-terminal.md) you know
+from Emkay opens in your browser, on the device, with nothing to set up. It
+turns itself off after an hour. (With Home Assistant no OpenVoiceOS runs, so
+there is no Emkay Terminal then – use SSH.)
+
+**SSH, for those who want it.** It is off until you turn it on – in the
+control panel, in Imager, or with a file named `authorized_keys` holding your
+public key on the stick's boot partition. Then `ssh emkay@emkay-NNNN.local`.
 The user is **emkay**, and its password is **emkay** until the first login,
-which asks you to choose a new one. Log in on the device (a keyboard,
-Ctrl+Alt+F2) or, with SSH on, `ssh emkay@emkay-NNNN.local`.
+which asks you to choose a new one. A keyboard on the device works too
+(Ctrl+Alt+F2).
 
 Inside it is **OpenVoiceOS the way ovos-installer and raspOVOS set it up**, so
 what you know from OVOS works:
@@ -212,9 +218,8 @@ what you know from OVOS works:
 | `ologs` · `ovos-status` · `ovos-restart` | raspOVOS' shortcuts |
 | `ovos-listen`, `ovos-say-to`, `ovos-config`, `ovos-tui` | OVOS' own tools |
 
-And Emkay's own terminal: type **`emkay`** – the same
-[Emkay Terminal](16-terminal.md) as in the browser, with `xray`, the skills
-and the bus.
+And Emkay's own shell: type **`emkay`** – the same as in Emkay Terminal,
+with `xray`, the skills and the bus.
 
 Emkay's own parts are system services: `emkay-screen` (the face),
 `emkay-panel` (the control panel), `emkay-wifi`, `emkay-name`, `emkay-splash`,
