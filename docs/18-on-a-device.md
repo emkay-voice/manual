@@ -102,14 +102,20 @@ fills as it starts and turns green at the same moment.
 
 Say **"Hey Emkay"** – *hey M K* – or press the button on top.
 
-## The control panel
+## The device's page
 
 On a phone or computer on the same network, open **http://emkay-NNNN.local**:
-OpenVoiceOS' control panel ([chapter 6](06-control-panel.md)), in Emkay's
-colours. The first time, it asks you to choose a password, so nobody can
-change your Emkay without it. If the name isn't found (some Android phones and
-Windows PCs don't know `.local` names), ask *"Hey Emkay, what's your IP
-address?"* and open that address instead.
+the device's own page, which looks and works like the settings in Emkay and
+Emkay Home. Under ⚙ are *Where Emkay thinks*, *Emkay Assist*, *Emkay Dev* and
+*Control panel*. If the name isn't found (some Android phones and Windows PCs
+don't know `.local` names), ask *"Hey Emkay, what's your IP address?"* and
+open that address instead.
+
+OpenVoiceOS' control panel ([chapter 6](06-control-panel.md)) is behind that
+page and not open to the network by itself. On *Control panel*, press **Say
+the code**, type the four digits the device says aloud and press **Open**:
+the control panel is open for an hour, in that browser only. On the device's
+own screen no code is needed.
 
 **SSH is off** until you turn it on – in the control panel, in Imager, or with
 a file named `authorized_keys` holding your public key on the stick's boot
@@ -133,8 +139,8 @@ house and Home Assistant, and its screen asks at the first start: *where
 should Emkay think?* Touch your choice, or scan the QR code and choose on your
 phone.
 
-On a phone or computer, **http://emkay-NNNN.local:8080** – *Where Emkay
-thinks* – shows the same choices. From the phone, every change is confirmed
+On a phone or computer, *Where Emkay thinks* on the device's page
+(**http://emkay-NNNN.local**) shows the same choices. From the phone, every change is confirmed
 with four digits the device says aloud: only someone in the room can make it
 listen for someone else.
 
@@ -147,7 +153,7 @@ and music.
 
 **With Home Assistant:** Home Assistant finds the device by itself
 (*Settings → Devices*); the wake word and the pipeline are set there. On
-**http://emkay-NNNN.local** you log the screen in to Home Assistant from your
+*Emkay Assist* on the device's page you log the screen in to Home Assistant from your
 phone and choose the dashboard, and what the screen shows when nobody talks:
 **Emkay's face** (the default) or **the dashboard**, with the face coming
 over it when you speak. What you said and the answer show as speech bubbles,
