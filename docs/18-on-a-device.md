@@ -117,6 +117,13 @@ the code**, type the four digits the device says aloud and press **Open**:
 the control panel is open for an hour, in that browser only. On the device's
 own screen no code is needed.
 
+If you know OpenVoiceOS and want its panel as it is, *Emkay Dev* has **the
+whole control panel**: OpenVoiceOS' own panel at
+**http://emkay-NNNN.local:8500**, as in OVOS' own guide. It is off after a
+flash. Turning it on takes the code the device says and the settings' code –
+the panel's own token, as in Emkay; the first time you choose it. It stays on
+until you turn it off again.
+
 **SSH is off** until you turn it on – in the control panel, in Imager, or with
 a file named `authorized_keys` holding your public key on the stick's boot
 partition.
