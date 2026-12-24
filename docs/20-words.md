@@ -29,7 +29,12 @@ A small dictionary of the words this manual uses.
 | **audio transformer** | a plugin that listens to the sound before it becomes text |
 | **persona** | an answer engine, often a language model, that OVOS can ask |
 | **HiveMind** | lets a device use an OVOS elsewhere as its brain |
-| **satellite** | a device whose thinking is done by the house |
+| **satellite** | a device whose thinking is done by the house – on Emkay's own devices a *speaker* |
+| **where Emkay thinks**, **brain** | here, with the house, or with Home Assistant ([chapter 18](18-on-a-device.md#where-emkay-thinks)) |
+| **display** | a device that thinks with the house or Home Assistant and keeps its own skills: the screensaver, the house's buttons, the clock |
+| **speaker** | a device that thinks with the house or Home Assistant and is only ears, mouth and face |
+| **Emkay Assist** | a speaker with Home Assistant: Home Assistant's Assist hears and speaks, with Emkay's face |
+| **ESPHome** | how a device talks to Home Assistant; every Emkay is an ESPHome device there, with no integration to install |
 | **peers** | sharing and lending between devices that each think for themselves ([chapter 9](09-sharing-and-lending.md)) |
 | **lend / borrow** | one device lets another use a namespace of messages – the home, music, the calendar |
 | **offer** | what a device lends: a namespace, its messages, and who may do what |

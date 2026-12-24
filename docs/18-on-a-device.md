@@ -106,16 +106,16 @@ Say **"Hey Emkay"** – *hey M K* – or press the button on top.
 
 On a phone or computer on the same network, open **http://emkay-NNNN.local**:
 the device's own page, which looks and works like the settings in Emkay and
-Emkay Home. Under ⚙ are *Where Emkay thinks*, *Emkay Assist*, *Emkay Dev* and
-*Control panel*. If the name isn't found (some Android phones and Windows PCs
+Emkay Home. Under ⚙ are *Where Emkay thinks*, *The device* (its face, restart,
+how it is), *Update*, *Emkay Assist* (when it is one) and *Emkay Dev*. You
+unlock it once per visit: the device says four digits aloud. If the name isn't found (some Android phones and Windows PCs
 don't know `.local` names), ask *"Hey Emkay, what's your IP address?"* and
 open that address instead.
 
-OpenVoiceOS' control panel ([chapter 6](06-control-panel.md)) is behind that
-page and not open to the network by itself. On *Control panel*, press **Say
-the code**, type the four digits the device says aloud and press **Open**:
-the control panel is open for an hour, in that browser only. On the device's
-own screen no code is needed.
+OpenVoiceOS' control panel ([chapter 6](06-control-panel.md)) is under
+**Emkay Dev**, and not open to the network by itself: **Open the control
+panel**, and it is open for an hour, in that browser only. On the device's own
+screen no code is needed.
 
 If you know OpenVoiceOS and want its panel as it is, *Emkay Dev* has **the
 whole control panel**: OpenVoiceOS' own panel at
@@ -139,6 +139,18 @@ The same image thinks in one of three ways, as Emkay in a browser does
 - **With Home Assistant** – *Emkay Assist*: Home Assistant's Assist hears and
   answers, and Emkay's face slides over your dashboard when you speak.
 
+When the house or Home Assistant thinks, you also choose **what the device is**:
+
+- **Display** – it hears, answers and shows its face, and the screen lives by
+  itself: the screensaver, the house's buttons, the clock. A small OpenVoiceOS
+  on the device runs those; everything else goes to the brain.
+- **Speaker** – ears, mouth and face, and nothing more. With Home Assistant that
+  is *Emkay Assist*: Home Assistant hears and speaks with its own pipeline.
+
+Until you choose, a device is a display with the house and a speaker with Home
+Assistant. **The face** is one setting too – Emkay, Visage, Mark 1, Buddy, Robot
+and more – on *The device*, in every mode.
+
 A device with less – a **Mark II** (2 GB) or a **Pi with 1 or 2 GB** – offers the
 house and Home Assistant, and its screen asks at the first start: *where
 should Emkay think?* Touch your choice, or scan the QR code and choose on your
@@ -155,7 +167,13 @@ type the device's code – and on the house page, *An Emkay wants to join*:
 also lets the house hear and speak for it, so it keeps its memory free; the
 sound stays in your home.
 
-**With Home Assistant:** Home Assistant finds the device by itself
+**With Home Assistant, as a display:** the device hears and speaks itself, its
+own skills answer what is theirs, and Home Assistant's Assist – the assistant
+chosen there, an LLM too – answers the rest. In the Emkay device's ESPHome
+options in Home Assistant, **allow the device to perform Home Assistant
+actions**: that is how it asks.
+
+**With Home Assistant, as a speaker (Emkay Assist):** Home Assistant finds the device by itself
 (*Settings → Devices*); the wake word and the pipeline are set there. On
 *Emkay Assist* on the device's page you log the screen in to Home Assistant from your
 phone and choose the dashboard, and what the screen shows when nobody talks:
@@ -166,9 +184,19 @@ and a ringing timer shows its name – a tap stops it. The wake word starts as
 Home Assistant actions** – until then Home Assistant never sends it its voice
 pipeline.
 
+### In Home Assistant
+
+Every Emkay is also a device in Home Assistant, whatever it thinks with: Home
+Assistant finds it under ESPHome by itself, with no integration to install
+([ovos-PHAL-plugin-esphome](14-plugins.md)). There you find its **Firmware**
+(the update, with *Install*), its **Brain**, what **the device is**, its
+**Face**, *Restart*, *Restart the device*, *Turn off*, the screen's light and
+its sensors. While OpenVoiceOS runs on it, also its voice: what it heard and
+said, the volume, the microphone, and *Say* and *Ask* to type to it.
+
 ### With the house: what stays on the device
 
-A device that thinks with the house keeps the skills that are about itself and
+A display that thinks with the house keeps the skills that are about itself and
 its room: [Hygge](13-skills.md#home-and-everyday), the
 [Home buttons](13-skills.md#home-and-everyday) and the clock. *"Show the home
 buttons"* and *"what time is it?"* are answered on the device; everything else
@@ -223,8 +251,10 @@ image, written to the side that isn't running and started once **on trial**. If
 Emkay comes up, it stays there; if not, the next start is the old side,
 untouched. Your settings, name, Wi-Fi and the skills you added come along.
 
-`sudo emkay-update check` tells whether there is one, `sudo emkay-update apply`
-fetches it, and `emkay-update status` shows which side runs. It needs a stick
+The device looks for a new version every day, and **Update** on the device's
+page – or **Firmware** in Home Assistant – has the button: no terminal needed.
+For those who like one, `sudo emkay-update check`, `sudo emkay-update apply`
+and `emkay-update status` do the same. It needs a stick
 or card of 32 GB or more.
 
 ## A terminal
@@ -232,8 +262,13 @@ or card of 32 GB or more.
 The easy way is on the device's page: open **Emkay Dev**, say the code and
 press **Open Emkay Terminal**. The [Emkay Terminal](16-terminal.md) you know
 from Emkay opens in your browser, on the device, with nothing to set up. It
-turns itself off after an hour. (With Home Assistant no OpenVoiceOS runs, so
-there is no Emkay Terminal then – use SSH.)
+turns itself off after an hour, and works in every mode.
+
+Emkay Dev also takes **a skill of your own**: the address of its git
+repository (`https://github.com/you/ovos-skill-hello`) or its name on PyPI –
+skills from [Emkay Blocks and Emkay Code](15-making-skills.md) too. It is
+installed on the device, listed there to remove, and installed again after an
+update.
 
 **SSH, for those who want it.** It is off until you turn it on – in the
 control panel, in Imager, or with a file named `authorized_keys` holding your
@@ -257,7 +292,8 @@ with `xray`, the skills and the bus. **`emkay-face`** shows the face right there
 in the terminal, listening and talking ([ovos-gui-tui](14-plugins.md#for-developers)).
 
 Emkay's own parts are system services: `emkay-screen` (the face),
-`emkay-panel` (the control panel), `emkay-wifi`, `emkay-name`, `emkay-splash`,
+`emkay-house-page` (the device's page), `emkay-panel` (the control panel),
+`emkay-esphome` (the device in Home Assistant), `emkay-wifi`, `emkay-name`, `emkay-splash`,
 `emkay-setup` and, on a Mark II, `emkay-board`.
 
 ## How it is made
