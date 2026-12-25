@@ -59,6 +59,7 @@ Two more pieces, and the people behind them:
 | [Whisper](https://github.com/openai/whisper) | hearing, on the device |
 | [Røst](https://huggingface.co/CoRal-project) from the CoRal project | hearing Danish |
 | [Piper](https://github.com/rhasspy/piper) by Michael Hansen, with piper-wasm and [espeak-ng](https://github.com/espeak-ng/espeak-ng) | speaking, on the device |
+| [Alan Pope](https://blog.popey.com/2022/10/blog-to-speech-in-my-voice/), who read 3,488 sentences aloud for Mycroft | Emkay's English voice. The voice is © 2022 Mycroft AI, all rights reserved, and not licensed for commercial use ([the voices' licences](https://github.com/emkay-voice/ovos-tts-plugin-piper-browser#the-voices)) |
 | [openWakeWord](https://github.com/dscripka/openWakeWord) by David Scripka | *"Hey Emkay"* |
 | [OpenCV](https://opencv.org)'s YuNet | *someone is there*, from the camera |
 | [Blockly](https://developers.google.com/blockly) | Emkay Blocks |
