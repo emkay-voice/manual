@@ -117,6 +117,14 @@ OpenVoiceOS' control panel ([chapter 6](06-control-panel.md)) is under
 panel**, and it is open for an hour, in that browser only. On the device's own
 screen no code is needed.
 
+### The screen's corners
+
+The face has the same corners in every mode, as in Emkay: **what happened?**
+at top left, where it **listens** and **⚙** at top right – ⚙ opens the
+device's page on the screen itself, no code needed, and *‹ Back* brings the
+face back – and, where the device has the house's buttons, **⌂** at bottom
+left. Bottom right is left to the face.
+
 If you know OpenVoiceOS and want its panel as it is, *Emkay Dev* has **the
 whole control panel**: OpenVoiceOS' own panel at
 **http://emkay-NNNN.local:8500**, as in OVOS' own guide. It is off after a
@@ -167,20 +175,32 @@ type the device's code – and on the house page, *An Emkay wants to join*:
 also lets the house hear and speak for it, so it keeps its memory free; the
 sound stays in your home.
 
+**Log in to Home Assistant** once, on *Where Emkay thinks*: the device finds
+Home Assistant's address by itself where it can (or you type it), and
+**Log in to Home Assistant** opens Home Assistant's own login on your phone –
+as its own apps do. The same login serves a speaker and a display.
+
 **With Home Assistant, as a display:** the device hears and speaks itself, its
 own skills answer what is theirs, and Home Assistant's Assist – the assistant
 chosen there, an LLM too – answers the rest. In the Emkay device's ESPHome
 options in Home Assistant, **allow the device to perform Home Assistant
-actions**: that is how it asks.
+actions**: that is how it asks. **⌂** shows the house's buttons – your
+rooms and what is in them, from Home Assistant – filling the screen (the
+face steps aside; a touch shows it small for a moment). The first time it
+asks which room the screen stands in. From your login the device makes the
+buttons a token of their own; you see it in Home Assistant under your
+profile, as *Emkay emkay-NNNN – house buttons*, and can delete it there. ⌂
+needs the login, as the rooms and devices are Home Assistant's to list –
+without it the page says so.
 
 **With Home Assistant, as a speaker (Emkay Assist):** Home Assistant finds the device by itself
-(*Settings → Devices*); the wake word and the pipeline are set there. On
-*Emkay Assist* on the device's page you log the screen in to Home Assistant from your
-phone and choose the dashboard, and what the screen shows when nobody talks:
+(*Settings → Devices*) as *Emkay Assist emkay-NNNN*; the wake word and the pipeline are set there. On
+*Emkay Assist* on the device's page you choose the dashboard (⌂ shows it), and what the screen shows when nobody talks:
 **Emkay's face** (the default) or **the dashboard**, with the face coming
 over it when you speak. What you said and the answer show as speech bubbles,
 and a ringing timer shows its name – a tap stops it. The wake word starts as
-*Hey Emkay*. In the ESPHome entry's options, **allow the device to perform
+*Hey Emkay*; if it wakes up by itself now and then, choose *Okay Nabu* in Home Assistant
+for now. In the ESPHome entry's options, **allow the device to perform
 Home Assistant actions** – until then Home Assistant never sends it its voice
 pipeline.
 
