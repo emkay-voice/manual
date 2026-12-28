@@ -74,7 +74,7 @@ on the listening icon shows it. It lasts across restarts.
 | Speaks with | what you chose (by default on the device) | on the device, no server fallback |
 | The network | open | closed – except Emkay's own site and downloading its speech models |
 
-Skills that need the internet (weather, Wikipedia, radio) say they can't
+Skills that need the internet (weather, Wikipedia, radio, television) say they can't
 reach it; local skills (time, timers, calculator, the offline wiki) keep
 working. Refused requests are in the log, marked as blocked, so you can see
 what tried. Switching back restores what you had.

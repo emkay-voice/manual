@@ -145,6 +145,27 @@ Facts and practice that work without servers wherever possible. The *tile* icons
 | <img src="../images/icons/ovos-skill-science-practice.png" width="44"> | **[Science Practice](https://github.com/emkay-voice/ovos-skill-science-practice)** | The periodic table, the planets and the physical constants, atoms, electricity, density, sound, motion, energy and temperature: ask a fact, let Emkay teach you, then a quiz on just that. Offline. |
 | <img src="../images/icons/ovos-skill-trivia-quiz.png" width="44"> | **[Trivia Quiz](https://github.com/emkay-voice/ovos-skill-trivia-quiz)** | Ten questions about art, books, music, geography, nature, everyday things and Emkay itself, with three options each. Offline. |
 
+## Radio and television
+
+A radio guide and a television you can ask. They know the *programmes*, not only the stations: *"what is on TV tonight?"*,
+*"when is Barnaby on TV?"*, *"what is on P1?"* – and then you can see or hear it. Both are alphas, and not in the store yet:
+install them in [Emkay Terminal](16-terminal.md) with `pip install`, and restart Emkay.
+
+| | Skill | What it does |
+|---|---|---|
+| <img src="../images/icons/ovos-skill-tv.png" width="44"> | **[TV](https://github.com/emkay-voice/ovos-skill-tv)** | *"Show Al Jazeera"*, *"next channel"*, *"what is on TV on Friday?"*, *"play Big Buck Bunny"*. The TV guide is for your country. A film or a stream can also be shown on a screen in another room: *"show the space channel in the living room"*. |
+| <img src="../images/icons/ovos-skill-radio.png" width="44"> | **[Radio](https://github.com/emkay-voice/ovos-skill-radio)** | *"What is on the radio tonight?"*, *"when is Brinkmanns briks?"*, *"play P1"*, *"what radio programme is this?"* – and the latest episode, when the station has recordings. *"Play P1 in the living room"* uses the speaker there. |
+
+**Neither comes with any channels or stations.** Each source is a small *provider* of its own
+([chapter 14](14-plugins.md#radio-and-television)), because each has its own terms. Is there something to accept, the
+provider is **off until you turn it on**: the control panel shows the terms first, and you judge yourself whether it is all
+right for you. You can add your own channels, stations and guide (XMLTV) there too. Without a control panel, the README of
+each skill tells what to write in its settings.
+
+**How are they different from the media providers?** A media provider, such as OpenVoiceOS' for internet radio, finds a
+station by its name and plays it. The radio skill also knows what the station is sending, and when. They work side by side,
+and everything plays through the same player (OCP), so *"pause"*, *"stop"* and the volume are as for music.
+
 ## Home and everyday
 
 | | Skill | What it does |

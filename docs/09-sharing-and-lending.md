@@ -86,6 +86,13 @@ players – each in a room, set on the control panel's page *Speakers*. The
 speaker fetches the music from the house itself, and *"pause"* and *"stop"*
 said to the Emkay go there too.
 
+### Radio and television
+
+A browser may not read every station's website. With the [radio and TV skills](13-skills.md#radio-and-television) in the
+house, the house reads the guides and lends them, so an Emkay can answer *"what is on P1?"* anyway. It lends the channels of
+the TV providers that are turned on in the house too. The sound and the picture still come straight from the station. What
+you have added yourself, stations and channels, is not lent.
+
 ### The calendar and lists
 
 The family calendar, the shopping list and the household's schedules are the

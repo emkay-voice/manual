@@ -81,11 +81,41 @@ Plugins for the managers above. Each is small, in its own repo, found by its ent
 | <img src="../images/icons/ovos-home-plugin-demo.png" width="44"> | **[Demo house](https://github.com/emkay-voice/ovos-home-plugin-demo)** | A whole house that isn't there – for tests, the control panel and Emkay Dev. |
 | <img src="../images/icons/ovos-media-output-plugin-cast.png" width="44"> | **[Chromecast and DLNA](https://github.com/emkay-voice/ovos-media-output-plugin-cast)** | Chromecasts, Google and Nest speakers, TVs, and DLNA renderers like Sonos – found on the network. |
 | <img src="../images/icons/ovos-media-output-plugin-snapcast.png" width="44"> | **[Snapcast](https://github.com/emkay-voice/ovos-media-output-plugin-snapcast)** | A Snapcast server's groups: one room or many, in sync. |
+| <img src="../images/icons/ovos-media-output-plugin-kodi.png" width="44"> | **[Kodi](https://github.com/emkay-voice/ovos-media-output-plugin-kodi)** | A Kodi on the television – LibreELEC, OSMC, CoreELEC or a PC – as a speaker and a screen, with the channels and films it has itself. |
 | <img src="../images/icons/ovos-media-output-plugin-ha.png" width="44"> | **[Home Assistant (speakers)](https://github.com/emkay-voice/ovos-media-output-plugin-ha)** | Every media player in Home Assistant, in its area, through the link to Home Assistant. |
 | <img src="../images/icons/ovos-calendar-plugin-ics.png" width="44"> | **[ICS calendars](https://github.com/emkay-voice/ovos-calendar-plugin-ics)** | Calendar addresses: the school, the sports club, the bin collection, holidays. |
 | <img src="../images/icons/ovos-calendar-plugin-caldav.png" width="44"> | **[CalDAV calendars](https://github.com/emkay-voice/ovos-calendar-plugin-caldav)** | Calendars and task lists straight from a CalDAV server – Nextcloud, iCloud, Fastmail, Radicale, Baïkal, mailbox.org – for a house without Home Assistant. |
 | <img src="../images/icons/ovos-calendar-plugin-homeassistant.png" width="44"> | **[Home Assistant (calendars)](https://github.com/emkay-voice/ovos-calendar-plugin-homeassistant)** | Every calendar and to-do list in Home Assistant – and so Google Calendar, Microsoft 365, Todoist, Bring!, its local calendar and shopping list. |
 | <img src="../images/icons/ovos-calendar-plugin-sync.png" width="44"> | **[My calendars everywhere](https://github.com/emkay-voice/ovos-calendar-plugin-sync)** | Your own calendars, schedules and lists on every device of yours, through My Emkay. |
+
+## Radio and television
+
+Where the [TV and radio skills](13-skills.md#radio-and-television) get their channels, stations and programmes. One small
+plugin for each source, so you choose which to have. The providers don't work around logins, borders or copy protection, and
+a broadcaster that says no has no provider.
+
+| | For the TV | What it has |
+|---|---|---|
+| <img src="../images/icons/ovos-tv-provider-archive.png" width="44"> | **[ovos-tv-provider-archive](https://github.com/emkay-voice/ovos-tv-provider-archive)** | Old films and cartoons from the Internet Archive, chosen by hand and free to show. Nothing to accept. |
+| <img src="../images/icons/ovos-tv-provider-public.png" width="44"> | **[ovos-tv-provider-public](https://github.com/emkay-voice/ovos-tv-provider-public)** | The United Nations' and the European Union's own television, with their programmes. Nothing to accept. |
+| <img src="../images/icons/ovos-tv-provider-youtube.png" width="44"> | **[ovos-tv-provider-youtube](https://github.com/emkay-voice/ovos-tv-provider-youtube)** | YouTube channels you follow and live news channels, in YouTube's own player. Nothing to accept. |
+| <img src="../images/icons/ovos-tv-provider-peertube.png" width="44"> | **[ovos-tv-provider-peertube](https://github.com/emkay-voice/ovos-tv-provider-peertube)** | Channels and playlists you follow on any PeerTube server, in the server's own player. Nothing to accept. |
+| <img src="../images/icons/ovos-tv-provider-twitch.png" width="44"> | **[ovos-tv-provider-twitch](https://github.com/emkay-voice/ovos-tv-provider-twitch)** | Twitch channels you follow, live, in Twitch's own player. You turn it on yourself. |
+| <img src="../images/icons/ovos-tv-provider-dr.png" width="44"> | **[ovos-tv-provider-dr](https://github.com/emkay-voice/ovos-tv-provider-dr)** | DR1, DR2 and DR Ramasjang, live, in Denmark. You turn it on yourself. |
+| <img src="../images/icons/ovos-tv-provider-dk-regions.png" width="44"> | **[ovos-tv-provider-dk-regions](https://github.com/emkay-voice/ovos-tv-provider-dk-regions)** | Five of Denmark's regional TV stations, live, in Denmark. You turn it on yourself. |
+
+| | For the radio (you turn each of them on yourself) | What it has |
+|---|---|---|
+| <img src="../images/icons/ovos-radio-provider-dr.png" width="44"> | **[ovos-radio-provider-dr](https://github.com/emkay-voice/ovos-radio-provider-dr)** | Danmarks Radio, P1 to P8 |
+| <img src="../images/icons/ovos-radio-provider-freeview.png" width="44"> | **[ovos-radio-provider-freeview](https://github.com/emkay-voice/ovos-radio-provider-freeview)** | The programmes of British and Irish stations; you add the stations yourself |
+| <img src="../images/icons/ovos-radio-provider-rnz.png" width="44"> | **[ovos-radio-provider-rnz](https://github.com/emkay-voice/ovos-radio-provider-rnz)** | RNZ National and RNZ Concert, New Zealand |
+| <img src="../images/icons/ovos-radio-provider-kexp.png" width="44"> | **[ovos-radio-provider-kexp](https://github.com/emkay-voice/ovos-radio-provider-kexp)** | KEXP, Seattle |
+| <img src="../images/icons/ovos-radio-provider-ebc.png" width="44"> | **[ovos-radio-provider-ebc](https://github.com/emkay-voice/ovos-radio-provider-ebc)** | Rádio MEC and Rádio Nacional, Brazil |
+| <img src="../images/icons/ovos-radio-provider-camara.png" width="44"> | **[ovos-radio-provider-camara](https://github.com/emkay-voice/ovos-radio-provider-camara)** | Rádio Câmara, the radio of Brazil's Chamber of Deputies |
+| <img src="../images/icons/ovos-radio-provider-fro.png" width="44"> | **[ovos-radio-provider-fro](https://github.com/emkay-voice/ovos-radio-provider-fro)** | Radio FRO, the free radio of Linz, Austria |
+
+[ovos-broadcast-guide](https://github.com/emkay-voice/ovos-broadcast-guide) is the library both skills read a guide with (XMLTV). To make a provider:
+[for the TV](https://github.com/emkay-voice/ovos-skill-tv/blob/main/docs/providers.md), [for the radio](https://github.com/emkay-voice/ovos-skill-radio/blob/main/docs/providers.md).
 
 ## Building instructions
 

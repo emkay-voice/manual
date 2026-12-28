@@ -21,6 +21,7 @@ A small dictionary of the words this manual uses.
 | **fallback** | what answers when nobody understood |
 | **OCP** | OVOS Common Play – playing music, radio, podcasts |
 | **media provider** | a plugin that finds things to play |
+| **TV provider**, **radio provider** | a plugin with one source's channels or stations, and what is on them ([chapter 13](13-skills.md#radio-and-television)) |
 | **reading provider** | a skill that finds texts to read aloud, for the common reading pipeline |
 | **plugin** | changes how OVOS itself works |
 | **PHAL plugin** | does the part that depends on the device – volume, sensors, the home |
