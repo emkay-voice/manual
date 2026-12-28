@@ -95,6 +95,10 @@ Where the [TV and radio skills](13-skills.md#radio-and-television) get their cha
 plugin for each source, so you choose which to have. The providers don't work around logins, borders or copy protection, and
 a broadcaster that says no has no provider.
 
+The television's channels are in <img src="../images/icons/ovos-media-provider-tv.png" width="22">
+**[ovos-media-provider-tv](https://github.com/emkay-voice/ovos-media-provider-tv)**, a media provider: *"play UN TV"*, with or without the TV
+skill. It keeps the providers below, their terms, the channels you add yourself and the control panel's page. The skill comes with it.
+
 | | For the TV | What it has |
 |---|---|---|
 | <img src="../images/icons/ovos-tv-provider-archive.png" width="44"> | **[ovos-tv-provider-archive](https://github.com/emkay-voice/ovos-tv-provider-archive)** | Old films and cartoons from the Internet Archive, chosen by hand and free to show. Nothing to accept. |
@@ -120,7 +124,7 @@ skill. It keeps the providers below, their terms, the stations you add yourself 
 | <img src="../images/icons/ovos-radio-provider-fro.png" width="44"> | **[ovos-radio-provider-fro](https://github.com/emkay-voice/ovos-radio-provider-fro)** | Radio FRO, the free radio of Linz, Austria |
 
 [ovos-broadcast-guide](https://github.com/emkay-voice/ovos-broadcast-guide) is the library both skills read a guide with (XMLTV). To make a provider:
-[for the TV](https://github.com/emkay-voice/ovos-skill-tv/blob/main/docs/providers.md), [for the radio](https://github.com/emkay-voice/ovos-media-provider-radio/blob/main/docs/providers.md).
+[for the TV](https://github.com/emkay-voice/ovos-media-provider-tv/blob/main/docs/providers.md), [for the radio](https://github.com/emkay-voice/ovos-media-provider-radio/blob/main/docs/providers.md).
 
 ## Building instructions
 

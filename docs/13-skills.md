@@ -163,10 +163,11 @@ provider is **off until you turn it on**: the control panel shows the terms firs
 right for you. You can add your own channels, stations and guide (XMLTV) there too. Without a control panel, the READMEs tell what
 to write in the settings.
 
-**Do you only want to hear the radio?** Then you don't need the skill. The stations are in a media provider,
-[ovos-media-provider-radio](https://github.com/emkay-voice/ovos-media-provider-radio), which comes with the skill and also works
-without it: install it with the providers you want, and *"play P1"* plays. The skill is for asking what is on, and for the speaker in
-another room. Everything plays through the same player (OCP), so *"pause"*, *"stop"* and the volume are as for music.
+**Do you only want to play them?** Then you don't need the skills. The channels and stations are in two media providers,
+[ovos-media-provider-tv](https://github.com/emkay-voice/ovos-media-provider-tv) and
+[ovos-media-provider-radio](https://github.com/emkay-voice/ovos-media-provider-radio), which come with the skills and also work
+without them: install one with the providers you want, and *"play UN TV"* or *"play P1"* plays. The skills are for asking what is on, and
+for the screen or the speaker in another room; the TV skill also has *"next channel"*, and title cards and subtitles for the films. Everything plays through the same player (OCP), so *"pause"*, *"stop"* and the volume are as for music.
 
 ## Home and everyday
 
