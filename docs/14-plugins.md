@@ -122,6 +122,7 @@ skill. It keeps the providers below, their terms, the stations you add yourself 
 | <img src="../images/icons/ovos-radio-provider-ebc.png" width="44"> | **[ovos-radio-provider-ebc](https://github.com/emkay-voice/ovos-radio-provider-ebc)** | Rádio MEC and Rádio Nacional, Brazil |
 | <img src="../images/icons/ovos-radio-provider-camara.png" width="44"> | **[ovos-radio-provider-camara](https://github.com/emkay-voice/ovos-radio-provider-camara)** | Rádio Câmara, the radio of Brazil's Chamber of Deputies |
 | <img src="../images/icons/ovos-radio-provider-fro.png" width="44"> | **[ovos-radio-provider-fro](https://github.com/emkay-voice/ovos-radio-provider-fro)** | Radio FRO, the free radio of Linz, Austria |
+| <img src="../images/icons/ovos-radio-provider-abc.png" width="44"> | **[ovos-radio-provider-abc](https://github.com/emkay-voice/ovos-radio-provider-abc)** | ABC, Australia: Radio National, triple j, Classic, NewsRadio and the local stations |
 
 [ovos-broadcast-guide](https://github.com/emkay-voice/ovos-broadcast-guide) is the library both skills read a guide with (XMLTV). To make a provider:
 [for the TV](https://github.com/emkay-voice/ovos-media-provider-tv/blob/main/docs/providers.md), [for the radio](https://github.com/emkay-voice/ovos-media-provider-radio/blob/main/docs/providers.md).
