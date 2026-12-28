@@ -160,12 +160,13 @@ install them in [Emkay Terminal](16-terminal.md) with `pip install`, and restart
 **Neither comes with any channels or stations.** Each source is a small *provider* of its own
 ([chapter 14](14-plugins.md#radio-and-television)), because each has its own terms. Is there something to accept, the
 provider is **off until you turn it on**: the control panel shows the terms first, and you judge yourself whether it is all
-right for you. You can add your own channels, stations and guide (XMLTV) there too. Without a control panel, the README of
-each skill tells what to write in its settings.
+right for you. You can add your own channels, stations and guide (XMLTV) there too. Without a control panel, the READMEs tell what
+to write in the settings.
 
-**How are they different from the media providers?** A media provider, such as OpenVoiceOS' for internet radio, finds a
-station by its name and plays it. The radio skill also knows what the station is sending, and when. They work side by side,
-and everything plays through the same player (OCP), so *"pause"*, *"stop"* and the volume are as for music.
+**Do you only want to hear the radio?** Then you don't need the skill. The stations are in a media provider,
+[ovos-media-provider-radio](https://github.com/emkay-voice/ovos-media-provider-radio), which comes with the skill and also works
+without it: install it with the providers you want, and *"play P1"* plays. The skill is for asking what is on, and for the speaker in
+another room. Everything plays through the same player (OCP), so *"pause"*, *"stop"* and the volume are as for music.
 
 ## Home and everyday
 

@@ -105,6 +105,10 @@ a broadcaster that says no has no provider.
 | <img src="../images/icons/ovos-tv-provider-dr.png" width="44"> | **[ovos-tv-provider-dr](https://github.com/emkay-voice/ovos-tv-provider-dr)** | DR1, DR2 and DR Ramasjang, live, in Denmark. You turn it on yourself. |
 | <img src="../images/icons/ovos-tv-provider-dk-regions.png" width="44"> | **[ovos-tv-provider-dk-regions](https://github.com/emkay-voice/ovos-tv-provider-dk-regions)** | Five of Denmark's regional TV stations, live, in Denmark. You turn it on yourself. |
 
+The radio's stations are in <img src="../images/icons/ovos-media-provider-radio.png" width="22">
+**[ovos-media-provider-radio](https://github.com/emkay-voice/ovos-media-provider-radio)**, a media provider: *"play P1"*, with or without the radio
+skill. It keeps the providers below, their terms, the stations you add yourself and the control panel's page. The skill comes with it.
+
 | | For the radio (you turn each of them on yourself) | What it has |
 |---|---|---|
 | <img src="../images/icons/ovos-radio-provider-dr.png" width="44"> | **[ovos-radio-provider-dr](https://github.com/emkay-voice/ovos-radio-provider-dr)** | Danmarks Radio, P1 to P8 |
@@ -116,7 +120,7 @@ a broadcaster that says no has no provider.
 | <img src="../images/icons/ovos-radio-provider-fro.png" width="44"> | **[ovos-radio-provider-fro](https://github.com/emkay-voice/ovos-radio-provider-fro)** | Radio FRO, the free radio of Linz, Austria |
 
 [ovos-broadcast-guide](https://github.com/emkay-voice/ovos-broadcast-guide) is the library both skills read a guide with (XMLTV). To make a provider:
-[for the TV](https://github.com/emkay-voice/ovos-skill-tv/blob/main/docs/providers.md), [for the radio](https://github.com/emkay-voice/ovos-skill-radio/blob/main/docs/providers.md).
+[for the TV](https://github.com/emkay-voice/ovos-skill-tv/blob/main/docs/providers.md), [for the radio](https://github.com/emkay-voice/ovos-media-provider-radio/blob/main/docs/providers.md).
 
 ## Building instructions
 
