@@ -232,8 +232,9 @@ whole screen, with no face over it.
 Video goes through [ovos-media](https://github.com/OpenVoiceOS/ovos-media), as
 on any device. In Emkay the screen is the video player – the plugin
 `ovos-media-video-plugin-screen` in
-[ovos-audio-plugin-browser](14-plugins.md#sound-and-media) – so a skill that
-finds a video only has to play it.
+[ovos-video-plugin-browser](14-plugins.md#sound-and-media) – so a skill that
+finds a video only has to play it. It also shows a station's own player, which
+is a web page.
 
 ## How it works
 
