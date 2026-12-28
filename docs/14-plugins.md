@@ -122,7 +122,8 @@ skill. It keeps the providers below, their terms, the stations you add yourself 
 | <img src="../images/icons/ovos-radio-provider-ebc.png" width="44"> | **[ovos-radio-provider-ebc](https://github.com/emkay-voice/ovos-radio-provider-ebc)** | Rádio MEC and Rádio Nacional, Brazil |
 | <img src="../images/icons/ovos-radio-provider-camara.png" width="44"> | **[ovos-radio-provider-camara](https://github.com/emkay-voice/ovos-radio-provider-camara)** | Rádio Câmara, the radio of Brazil's Chamber of Deputies |
 | <img src="../images/icons/ovos-radio-provider-fro.png" width="44"> | **[ovos-radio-provider-fro](https://github.com/emkay-voice/ovos-radio-provider-fro)** | Radio FRO, the free radio of Linz, Austria |
-| <img src="../images/icons/ovos-radio-provider-freie-radios.png" width="44"> | **[ovos-radio-provider-freie-radios](https://github.com/emkay-voice/ovos-radio-provider-freie-radios)** | Free radios in Austria: Radio AGORA, CR 94.4 and Radio Helsinki (Graz) |
+| <img src="../images/icons/ovos-radio-provider-freie-radios.png" width="44"> | **[ovos-radio-provider-freie-radios](https://github.com/emkay-voice/ovos-radio-provider-freie-radios)** | Free radios in Austria: Radio AGORA, CR 94.4, Radio Helsinki (Graz) and FREIRAD |
+| <img src="../images/icons/ovos-radio-provider-err.png" width="44"> | **[ovos-radio-provider-err](https://github.com/emkay-voice/ovos-radio-provider-err)** | ERR, Estonia: Vikerraadio, Raadio 2, Klassikaraadio, Raadio 4 and Raadio Tallinn |
 | <img src="../images/icons/ovos-radio-provider-abc.png" width="44"> | **[ovos-radio-provider-abc](https://github.com/emkay-voice/ovos-radio-provider-abc)** | ABC, Australia: Radio National, triple j, Classic, NewsRadio and the local stations |
 
 [ovos-broadcast-guide](https://github.com/emkay-voice/ovos-broadcast-guide) is the library both skills read a guide with (XMLTV). To make a provider:
