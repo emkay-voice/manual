@@ -125,6 +125,10 @@ skill. It keeps the providers below, their terms, the stations you add yourself 
 | <img src="../images/icons/ovos-radio-provider-freie-radios.png" width="44"> | **[ovos-radio-provider-freie-radios](https://github.com/emkay-voice/ovos-radio-provider-freie-radios)** | Free radios in Austria: Radio AGORA, CR 94.4, Radio Helsinki (Graz) and FREIRAD |
 | <img src="../images/icons/ovos-radio-provider-err.png" width="44"> | **[ovos-radio-provider-err](https://github.com/emkay-voice/ovos-radio-provider-err)** | ERR, Estonia: Vikerraadio, Raadio 2, Klassikaraadio, Raadio 4 and Raadio Tallinn |
 | <img src="../images/icons/ovos-radio-provider-abc.png" width="44"> | **[ovos-radio-provider-abc](https://github.com/emkay-voice/ovos-radio-provider-abc)** | ABC, Australia: Radio National, triple j, Classic, NewsRadio and the local stations |
+| <img src="../images/icons/ovos-radio-provider-rtbf.png" width="44"> | **[ovos-radio-provider-rtbf](https://github.com/emkay-voice/ovos-radio-provider-rtbf)** | RTBF, Belgium: La Première, VivaCité, Musiq3, Classic 21 and Tipik |
+| <img src="../images/icons/ovos-radio-provider-rts.png" width="44"> | **[ovos-radio-provider-rts](https://github.com/emkay-voice/ovos-radio-provider-rts)** | RTS, French-speaking Switzerland: RTS Première, Espace 2, Option Musique and Couleur 3 |
+| <img src="../images/icons/ovos-radio-provider-vatican.png" width="44"> | **[ovos-radio-provider-vatican](https://github.com/emkay-voice/ovos-radio-provider-vatican)** | Vatican Radio in fourteen languages |
+| <img src="../images/icons/ovos-radio-provider-romania.png" width="44"> | **[ovos-radio-provider-romania](https://github.com/emkay-voice/ovos-radio-provider-romania)** | Radio România: Actualități, Cultural, Muzical, Antena Satelor and more |
 
 [ovos-broadcast-guide](https://github.com/emkay-voice/ovos-broadcast-guide) is the library both skills read a guide with (XMLTV). To make a provider:
 [for the TV](https://github.com/emkay-voice/ovos-media-provider-tv/blob/main/docs/providers.md), [for the radio](https://github.com/emkay-voice/ovos-media-provider-radio/blob/main/docs/providers.md).
