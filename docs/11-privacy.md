@@ -104,11 +104,14 @@ would neither hear nor speak – unless you say that is really what you want.
 ## Things that listen to the room
 
 Three audio plugins listen to the room, **on the device only** – nothing is
-recorded or sent, and the listening menu says so:
+recorded or sent, and the listening menu says so. All three come with Emkay and
+are **on from the start**. Each has its own page in the control panel (⚙ →
+Control panel), where you can change it or turn it off. (On another OpenVoiceOS
+you turn them on yourself.)
 
 - <img src="../images/icons/ovos-audio-transformer-plugin-autovolume.png" width="24"> **Auto volume** – speaks up when the room is noisy, softly when it is quiet.
 - <img src="../images/icons/ovos-audio-transformer-plugin-noise-level.png" width="24"> **Noise level** – how loud it is, one number a second, for Inside Voice.
-- <img src="../images/icons/ovos-audio-transformer-plugin-overheard-manners.png" width="24"> **Overheard manners** – reacts, kindly, to swearing it overhears.
+- <img src="../images/icons/ovos-audio-transformer-plugin-overheard-manners.png" width="24"> **Overheard manners** – reacts, kindly, to swearing it overhears. It needs speech recognition on the device, as Emkay has from the start; with a server chosen instead, it stays off.
 
 ## Camera and sensors
 
