@@ -35,6 +35,24 @@ said like the English letters M K, in every language.
 | **Free as in open** | Everything is on GitHub under Apache-2.0. Anyone can see how it works. |
 | **The devices you have** | An old tablet works. A newer phone or a PC is faster. |
 
+## Everything here is an alpha
+
+Emkay, Emkay Home and almost everything around them are **early alphas**. Most
+of it works, something new arrives all the time, and now and then something
+breaks. While it is so:
+
+- an update can change how a thing looks or works, and a setting may have to be
+  chosen again;
+- some skills are further along than others – a version number with an *a* in it
+  (`0.1.0a5`) is an alpha, one without is a real release;
+- Emkay runs OpenVoiceOS' own alpha channel, on purpose
+  ([chapter 3](03-emkay-in-a-browser.md#versions)). When a new version doesn't
+  work for you, [app.emkay.ai/boot](https://app.emkay.ai/boot/) has the earlier ones.
+
+Tell us when something breaks, in
+[Emkay Help](https://github.com/orgs/emkay-voice/discussions/categories/emkay-help).
+That is how it gets better.
+
 ## How Emkay is built: close to OpenVoiceOS
 
 Emkay is not a new assistant. It is **stock OpenVoiceOS** – the same core,
