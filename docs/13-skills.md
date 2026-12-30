@@ -149,8 +149,8 @@ Facts and practice that work without servers wherever possible. The *tile* icons
 ## Radio and television
 
 A radio guide and a television you can ask. They know the *programmes*, not only the stations: *"what is on TV tonight?"*,
-*"when is Barnaby on TV?"*, *"what is on P1?"* – and then you can see or hear it. Both are alphas, and not in the store yet:
-install them in [Emkay Terminal](16-terminal.md) with `pip install`, and restart Emkay.
+*"when is Barnaby on TV?"*, *"what is on P1?"* – and then you can see or hear it. Both are alphas, and don't come
+with Emkay: get them from the [store](https://store.emkay.ai).
 
 | | Skill | What it does |
 |---|---|---|
