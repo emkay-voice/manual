@@ -214,6 +214,12 @@ Assistant finds it under ESPHome by itself, with no integration to install
 its sensors. While OpenVoiceOS runs on it, also its voice: what it heard and
 said, the volume, the microphone, and *Say* and *Ask* to type to it.
 
+The connection is encrypted, and Home Assistant asks for a key when you add the
+device. You find it on the device's page under **Device → In Home Assistant**,
+with a button to copy it. If the device was in Home Assistant before it had a
+key, Home Assistant asks for it after the update. You can make a new key in the
+same place, or turn the encryption off on a network you trust.
+
 ### With the house: what stays on the device
 
 A display that thinks with the house keeps the skills that are about itself and
