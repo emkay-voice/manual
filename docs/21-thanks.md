@@ -58,8 +58,9 @@ Two more pieces, and the people behind them:
 | [onnxruntime-web](https://onnxruntime.ai) and [transformers.js](https://github.com/huggingface/transformers.js) | the small AI models on the device |
 | [Whisper](https://github.com/openai/whisper) | hearing, on the device |
 | [Røst](https://huggingface.co/CoRal-project) from the CoRal project | hearing Danish |
-| [Piper](https://github.com/rhasspy/piper) by Michael Hansen, with piper-wasm and [espeak-ng](https://github.com/espeak-ng/espeak-ng) | speaking, on the device |
-| [Alan Pope](https://blog.popey.com/2022/10/blog-to-speech-in-my-voice/), who read 3,488 sentences aloud for Mycroft | Emkay's English voice. The voice is © 2022 Mycroft AI, all rights reserved, and not licensed for commercial use ([the voices' licences](https://github.com/emkay-voice/ovos-tts-plugin-piper-browser#the-voices)) |
+| [phoonnx](https://github.com/TigreGotico/phoonnx) by TigreGotico, with espyak | speaking, on the device and in the house |
+| Miro and Dii, OpenVoiceOS' voices by TigreGotico | Emkay's and Emkayla's voices, CC BY-NC-ND 4.0 ([the voices' licences](03-emkay-in-a-browser.md#the-voices-licences)) |
+| [Piper](https://github.com/rhasspy/piper) by Michael Hansen, with piper-wasm and [espeak-ng](https://github.com/espeak-ng/espeak-ng), and the people who recorded its free voices | the free voices, and speaking on a phone whose brain is a house |
 | [openWakeWord](https://github.com/dscripka/openWakeWord) by David Scripka | *"Hey Emkay"* |
 | [OpenCV](https://opencv.org)'s YuNet | *someone is there*, from the camera |
 | [Blockly](https://developers.google.com/blockly) | Emkay Blocks |

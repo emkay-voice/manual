@@ -76,7 +76,7 @@ give OVOS its ears, voice and hands.
 | Kind | What it does | Examples in Emkay |
 |---|---|---|
 | **STT** | speech to text | Whisper in the browser, the browser's own recognition |
-| **TTS** | text to speech | Piper in the browser, the browser's own voices |
+| **TTS** | text to speech | phoonnx in the browser, the browser's own voices |
 | **Wake word** | hears *"Hey Emkay"* | openWakeWord |
 | **PHAL** | the device: volume, sensors, network, power … | the browser plugin, MIDI, peers, the home |
 | **Pipeline** | a step in "who should answer?" | common reading, Home Assistant's Assist |
