@@ -42,7 +42,7 @@ A new Emkay starts like this, with no questions asked:
 | Language | the device's, if Emkay has it – else English | any of Emkay's thirteen |
 | Wake word | *"Hey Emkay"* (openWakeWord) | *"Hey Mycroft"* and others |
 | Hears with | **on the device**: Whisper (for Danish: the Røst model; a light model on small devices) | the browser's own recognition, OpenVoiceOS' servers, the house |
-| Speaks with | **on the device**: Piper (English: *Alan*) | the browser's own voices, OpenVoiceOS' servers, the house |
+| Speaks with | **on the device**: OpenVoiceOS' phoonnx, as *Emkay* (Miro's voice) | *Emkayla* (Dii's voice), a free voice, the browser's own voices, OpenVoiceOS' servers, the house |
 | Thinks | here on the device | Emkay Home, Home Assistant |
 | Updates | skills installed in Emkay are kept up to date | off in the settings |
 
@@ -125,6 +125,29 @@ The full list, with the reasons, is in the
 - **Speaking** goes through ovos-audio's own steps: dialog transformers, the
   TTS plugin, TTS transformers – then the page plays the sound, moves the
   face's mouth and writes the words in a speech bubble.
+- **The voice** is OpenVoiceOS' own TTS, [phoonnx](https://github.com/TigreGotico/phoonnx),
+  the same as on an OpenVoiceOS device. *Emkay* is Miro, one man in every
+  language, and *Emkayla* is Dii, where she has the language. Choose in
+  *Setup* → *Emkay's voice and ears*. The first time, the voice downloads
+  (about 64 MB), and the page says so while it opens.
+
+### The voices' licences
+
+A voice is trained on someone's recordings, and it has a licence of its own,
+apart from Emkay's code. Emkay shows it next to the voice in *Setup* →
+*Emkay's voice and ears*, and on the house page for the house's voice.
+
+| Voice | Languages | Licence | What it means |
+|---|---|---|---|
+| Miro (*Emkay*) | 13 of Emkay's 14, not Norwegian | CC BY-NC-ND 4.0 | Free for private use, and for schools and clubs that don't charge. Anyone who charges for it, or sells it, asks [TigreGotico](https://huggingface.co/OpenVoiceOS), who made it, first – for a small fee. |
+| Dii (*Emkayla*) | English, German, Spanish, Italian, Dutch, Portuguese, Basque | CC BY-NC-ND 4.0 | The same as Miro. |
+| The free voices | all 14 | mostly CC0; French (Pierre) CC BY-SA 4.0, Italian (Giorgio) and Basque (Antton) CC BY 4.0, Catalan (Pau) Apache-2.0, Galician (Brais) MIT | Anyone may use them, a business too. |
+
+That is how TigreGotico has explained the licence for Emkay: a teacher in a class, or a club that doesn't take money, needs to ask nobody.
+
+Norwegian has no Miro yet, so a free voice (talesyntese, CC0) speaks there.
+Each voice's own page on Hugging Face has the last word. The part of phoonnx
+that turns letters into sounds (espyak, espeak in Python) is GPL-3.0.
 - **Microphone and speaker** can be chosen in Emkay's menu and in the control panel.
 
 ## Installing skills
