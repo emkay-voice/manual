@@ -139,9 +139,11 @@ apart from Emkay's code. Emkay shows it next to the voice in *Setup* →
 
 | Voice | Languages | Licence | What it means |
 |---|---|---|---|
-| Miro (*Emkay*) | 13 of Emkay's 14, not Norwegian | CC BY-NC-ND 4.0 | Free to use. A business has to ask [TigreGotico](https://huggingface.co/OpenVoiceOS), who made it, first. |
+| Miro (*Emkay*) | 13 of Emkay's 14, not Norwegian | CC BY-NC-ND 4.0 | Free for private use, and for schools and clubs that don't charge. Anyone who charges for it, or sells it, asks [TigreGotico](https://huggingface.co/OpenVoiceOS), who made it, first – for a small fee. |
 | Dii (*Emkayla*) | English, German, Spanish, Italian, Dutch, Portuguese, Basque | CC BY-NC-ND 4.0 | The same as Miro. |
 | The free voices | all 14 | mostly CC0; French (Pierre) CC BY-SA 4.0, Italian (Giorgio) and Basque (Antton) CC BY 4.0, Catalan (Pau) Apache-2.0, Galician (Brais) MIT | Anyone may use them, a business too. |
+
+That is how TigreGotico has explained the licence for Emkay: a teacher in a class, or a club that doesn't take money, needs to ask nobody.
 
 Norwegian has no Miro yet, so a free voice (talesyntese, CC0) speaks there.
 Each voice's own page on Hugging Face has the last word. The part of phoonnx
